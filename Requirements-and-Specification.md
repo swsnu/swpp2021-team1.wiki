@@ -281,13 +281,13 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Trigger
 
-1) User clicks on the “Fork” button of the post of other person on the `/[:user_id]/explore/posts` page.
-2) User clicks on the “Create” button on the `/[:user_id]/repositories` page.
+1) User clicks on the “Fork” button of the post of other person on the post page.
+2) User clicks on the “Create” button on the repository list page.
    Scenario:
-3) Repository create page(`[:user_id]/repositories/create`) contains collaborators, repository name, fork, route field.
+3) Repository create page contains collaborators, repository name, fork, route field.
 4) User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
 5) If the user arrived this page by clicking on the fork button of the post of other person, the route field should be the forked route by default, and the fork field should specify the name of that repository. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty. User can search for the routes by repository name or places when clicking the + button on the ‘Fork’ field. When the user checks the route, the route is displayed on the ‘Route’ field.
-6) There is a back create button and a create button. User goes to the `/[:user_id]/repositories/[:repository_id]/group` page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
+6) There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
@@ -340,13 +340,14 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Trigger
 
-- User clicks on the “invite” button on the Collaborators field on the `/[:user_id]/repositories/[:repository_id]/group` page.
+- User clicks on the “invite” button on the Collaborators field on the repository-group page.
 
 #### Scenario
 
 - User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
 
 #### Exceptions
+- Concurrency issues: the other group member has already invited A just at the time when the user was trying to add A
 
 #### Acceptance Test
 
@@ -365,7 +366,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Trigger
 
-- User clicks on the “Change” button on the route field on the `/[:user_id]/repositories/[:repository_id]/group` page.
+- User clicks on the “Change” button on the route field on the repository-group page.
 
 #### Scenario
 
@@ -417,12 +418,12 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Trigger
 
-- User clicks on the “Create” button on the discussion field on the `/[:user_id]/repositories/[:repository_id]/group` page.
+- User clicks on the “Create” button on the discussion field on the repository-group page.
 
 #### Scenario
 
-1) Discussion create page(`/[:user_id]/repositories/[:repository_id]/group/discussion`) contains title, content field.
-2) There is a back create button and a create button. User goes to the `/[:user_id]/repositories/[:repository_id]/group/discussion/[:discussion_id]` page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
+1) Discussion create page contains title, content field.
+2) There is a back create button and a create button. User goes to the newly created discussion page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
@@ -446,16 +447,16 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Trigger
 
-- User clicks on the “Edit”/”Delete” button on the `/[:user_id]/repositories/[:repository_id]/group/[:discussion_id] ` page.
+- User clicks on the “Edit”/”Delete” button on the specific discussion page.
 
 ##### Scenario
 
-1) Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the /[:user_id]/repositories/[:repository_id]/group/discussion/[:discussion_id] page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
-2) Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the /[:user_id]/repositories/[:repository_id]/group/discussion page by clicking the confirm button.
+1) Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the edited discussion page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
+2) Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
    Exceptions: Edit - The user does not fill out all the required fields.
    Acceptance test: 
 3) Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
-4) Delete: Given the user confirmed the alert message. The user is redirected to the /[:user_id]/repositories/[:repository_id]/group/discussion page. The user should not see the discussion that has just been deleted.
+4) Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
 
 ### Post Comments to the Discussion
 
@@ -471,7 +472,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Trigger
 
-- User fill in the input field of the new comment on the `/[:user_id]/repositories/[:repository_id]/group/[:discussion_id]` page.
+- User fill in the input field of the new comment on the specific discussion page.
 
 #### Scenario
 
