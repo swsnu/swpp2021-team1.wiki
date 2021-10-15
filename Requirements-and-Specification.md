@@ -1,6 +1,6 @@
 # 이거 수정하지말고 https://demo.hedgedoc.org/GEHhek0JSSuwZRls-1vQeg 여기서 수정할것!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-**ReJourN - team1**
+~~**ReJourN - team1**
 
 **Requirements and Specification Document**
 
@@ -997,3 +997,6 @@ The repository does not allow to see the statistics : the statistics part in the
 ## User Interface Requirements
 
 - Attached on the next page.
+
+***
+~~
