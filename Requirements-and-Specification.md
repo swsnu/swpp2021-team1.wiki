@@ -995,4 +995,3 @@ The repository does not allow to see the statistics : the statistics part in the
 ## User Interface Requirements
 
 - Attached on the next page.
-/Users/yuna/Downloads/ReJourN_UserInterface.pdf
