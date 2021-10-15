@@ -353,33 +353,6 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The invited user should be added to the repository members right after the “invite” button is clicked.
 
-### Change the Main Map
-
-#### Actors
-
-- a member in the same group travelers that has been invited to the corresponding repository
-
-#### Precondition
-
-- The member has to be a registered user and logged in. 
-- The member has to be invited to the repository and therefore a member of that group travelers.
-
-#### Trigger
-
-- User clicks on the “Change” button on the route field on the repository-group page.
-
-#### Scenario
-
-- User can search for the new route by repository name or places. When the user checks the route, the alert message “Are you sure to change the route? All of the informations contained in the route will be deleted together”. If the user checks the confirm button, the new route is displayed on the ‘Route’ field.
-
-#### Exceptions
-
-- When no route us selected, it should not change the route. Original route is maintained without any alert.
-
-#### Acceptance Test
-
-- New route should be displayed right after the user confirms the change.
-
 ### See Repository Members Posts
 
 #### Actors
