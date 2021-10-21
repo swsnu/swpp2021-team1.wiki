@@ -1,30 +1,34 @@
-# 이거 수정하지말고 https://demo.hedgedoc.org/GEHhek0JSSuwZRls-1vQeg 여기서 수정할것!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-~~**ReJourN - team1**
+**ReJourN - team1**
 
 **Requirements and Specification Document**
 
 **10/15/2021, version 1.0**
 
+
 ## Project Abstract
 
-ReJourN is a social networking service for travelling, which focuses on storing travel records in a highly customizable and collaborative way. With ReJourN, users can upload and store their travel photos, comment on them, and categorize them with labels in a way that satisfies them. Also, they can share photos, discussions, and posts with other travel members, with a feature called ‘Repository’. It is also possible to fork travel routes from other repositories and use them as a base reference for planning a new route. Users can plan travel routes before journey, compare the planned route and actual route after journey, and record their route with posts corresponding to each place. Social networking is ReJourN’s another core feature: Users can follow/be followed by other users, and view their repositories and posts. This can give some sort of indirect experience to the viewer, even if they haven’t actually been to that place. They can also discover new posts/users through the ‘Explore’ feature, like any other social networking service. ReJourN focuses on storing travel memories and assets(photos, text, route). Meanwhile, it considers user experience important as well — the main motto of ReJourN is letting users to manage their data in their own way(Categorizing, commenting on photos, setting visibility range, etc.) while keeping the UI simple.
+&nbsp;ReJourN is a **social networking service for travelling, which focuses on storing travel records in a highly customizable and collaborative way**. With ReJourN, users can upload and store their travel photos, comment on them, and categorize them with labels in a way that satisfies users. Also, they can share photos, discussions, and posts with other travel members, with a feature called ‘Repository’. It is also possible to fork travel routes from other repositories and use them as a base reference for planning a new route. Users can plan travel routes before journey, compare the planned route and actual route after journey, and record their route with posts corresponding to each place. Social networking is ReJourN’s another core feature: Users can follow/be followed by other users, and view their repositories and posts. This can give some sort of indirect experience to the viewer, even if they haven’t actually been to that place. They can also discover new posts/users through the ‘Explore’ feature, like any other social networking service. ReJourN focuses on storing travel memories and assets(photos, text, route). Meanwhile, it considers user experience important as well — the main motto of ReJourN is letting users to manage their data in their own way(Categorizing, commenting on photos, setting visibility range, etc.) while keeping the UI simple. --- _218 words_
+
 
 ## Document Revision History
 
 Rev. 1.0 2021-10-15 - initial version
 
+
 ## Customer
 
-ReJourN targets the customer who wants to ‘ReJourney’ the shining moments of the journey. To be specific, our main customers will be,
+&nbsp;ReJourN targets the customers who want to ‘ReJourney’ the shining moments of the journey. To be specific, our main customers will be,
 
 1) Those who are looking for the SNS, specialized for sharing journey.
+
 2) Those who want to plan, discuss, and recall the journey with their travel-mates in a sense of a travel group.
+
 3) Those who are looking for the way to store and cherish the journey throughout their lifetime.
+
 
 ## Competitive Landscape
 
-We investigated an existing travel social networking service ‘Worldee(https://www.worldee.com/)’ and compared it with the service we are planning to implement. Also, we thought of ways to supplement things that Worldee doesn’t cover enough. Our investigation is as follows:
+&nbsp;We investigated an existing travel social networking service ‘Worldee(https://www.worldee.com/)’ and compared it with the service we are planning to implement. Also, we thought about ways to supplement things that Worldee doesn’t cover enough. Our investigation is as follows:
 
 #### Similarities of ‘Worldee’ with ‘ReJourN’
 
@@ -42,7 +46,7 @@ We investigated an existing travel social networking service ‘Worldee(https://
 
 #### **Differences of ‘Worldee’ with ‘ReJourN’**
 
-1. Worldee does not focus on functioning as SNS
+1. Worldee doesn't focus on functioning as SNS
 
    Worldee contains extremely many functions and the complexity of its website hierarchy is enormous. Therefore, users have to be prepared, and take their time to explore or post something to the site. It is the big obstacle for the users to freely access the website. Considering this fact, Worldee does not focus on functioning as SNS. Instead, it targets the customers who want to manage their travel in a systematic way.
 
@@ -50,15 +54,48 @@ We investigated an existing travel social networking service ‘Worldee(https://
 
    Worldee doesn’t provide group repository, which means that the user can not plan or memorize their trip within a group. People usually go on a trip with their close friends. Using the group repository page of ReJourN, group members can edit their travel route together and make discussions on various topics regarding their journey. Moreover, they can share their posts within a repository and recall their trip together whenever they want.
 
-3. ReJourN provides several labels for the photos, so that the user can classify the photos by their needs. It boosts the secondary usage of the photos. Users can simply write or edit the comment of each photo any time they want. They can also create the new post in a form(post, diary, v-log, etc) that bestly captures their journey.
+3. Worldee doesn't provide methods for classify photos
 
-To summarize, existing websites that deal with traveling management mainly focuses on the travel site itself and the detailed information about the traveling. ReJourN mainly focuses on, \<SNS specialized for shraring the journey\>, \<emotionally ‘ReJourning’ one’s trip\>, and \<group repository for the group travelers\>. Thoughout our implementation, we will continuously keep these three main concepts and ReJourN will definitely be the most appropriate and touching place for the users to memorize their journey.
+   ReJourN provides several labels for the photos, so that the user can classify the photos by their needs. It boosts the secondary usage of the photos. Users can simply write or edit the comment of each photo any time they want. They can also create the new post in a form(post, diary, v-log, etc) that bestly captures their journey.
+
+&nbsp;To summarize, existing websites that deal with traveling management mainly focuses on the travel site itself and the detailed information about the traveling. ReJourN mainly focuses on, \<SNS specialized for sharing the journey\>, \<emotionally ‘ReJourning’ one’s trip\>, and \<group repository for the group travelers\>. Thoughout our implementation, we will continuously keep these three main concepts and ReJourN will definitely be the most appropriate and touching place for the users to memorize their journey.
 
 ## User Stories
 
 ### 1. Storage for Travel Record
 
-### Upload travel photos
+### Sign up <span style="color:#0080B0">[sprint 2]</span>
+#### Actor
+- A person who wants to start using the ReJourN service
+#### Precondition
+- The user should not be in a signed-in state.
+#### Scenario
+1. The actor enters the login page (`/login`)
+2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window promprting user info shows up.
+3. The actor enters their email address, desired password, username, display name, and bio.
+4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page. (`/[:user_name]`)
+#### Exceptions
+- The user tries to sign up with an existing email or username.
+    - Alert 'Existing email', or 'Existing username'
+#### Acceptance Test
+- The user should be able to sign up without any error alert, and be redirected to the main page with 'Welcome to ReJourN!' alert.
+### Sign in <span style="color:#0080B0">[sprint 2]</span>
+#### Actor
+- A person who wants sign in to ReJourN and take advantage of the service 
+#### Precondition
+- The user should have an available ReJourN account.
+- The user should not be in a signed-in state.
+#### Scenario
+1. The user enters the login page (`/login`)
+2. The user enters their email address and password in the fields.
+3. The user hits 'Sign in', then the user is redirected to the main page(`/[:user_name]`)
+#### Exceptions
+- The entered email or password is wrong
+    - Alert 'Email or password is wrong.'
+#### Acceptance Test
+- The user should be able to sign in without any error alert, and be redirected to the main page. In the main page, they should be able to see their profile info on the left sidebar.
+
+### Upload travel photos <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -83,7 +120,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 - The file size is too big.
   - Limit single uploadable file size to 50MB
 
-### View an existing photo
+#### Acceptance test
+
+ * to be added
+
+### View an existing photo <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -101,7 +142,13 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Exceptions
 
-### Edit a comment of an existing photo
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Edit a comment of an existing photo <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -123,7 +170,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 - There is no existing comment in the photo.
   - Instead of a comment, show a placeholder text(‘Add a comment…’) and make sure the user can add a comment in the same way via clicking on the placeholder.
 
-### Delete an existing photo
+#### Acceptance test
+
+ * to be added
+
+### Delete an existing photo <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -140,7 +191,15 @@ To summarize, existing websites that deal with traveling management mainly focus
 3. An alert — ‘Are you sure to delete this photo? Proceed / Cancel’ — pops up. The user clicks on ‘Proceed’.
 4. The photo is deleted. Focus view is closed, and the photo disappears from the grid.
 
-### Delete multiple photos from the repo
+#### Exceptions
+
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Delete multiple photos from the repo <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -160,7 +219,15 @@ To summarize, existing websites that deal with traveling management mainly focus
 6. A context menu appears. The user selects 'Delete all' from the menu.
 7. The selected photos are deleted, and they disappear from the photos section.
 
-### Assign a custom label to existing photos
+#### Exceptions
+
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Assign a custom label to existing photos <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -182,7 +249,13 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Exceptions
 
-### Upload a post
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Upload a post <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -215,7 +288,13 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 #### Exceptions
 
-### View a post
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### View a post <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -242,7 +321,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 - The user tries to access a post they have no access permission.
   - Show an alert: ‘You have no permission to view this post.’ and redirect to previous page
 
-### Add a label to a repo & set icon of label
+#### Acceptance test
+
+ * to be added
+
+### Add a label to a repo & set icon of label <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -269,9 +352,13 @@ To summarize, existing websites that deal with traveling management mainly focus
 - The icon image dimension is too big.
   - Limit the icon size to at most 256*256.
 
+#### Acceptance test
+
+ * to be added
+
 ### 2. Storage Management with Travel Mates
 
-### Create Repository
+### Create Repository <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actors
 
@@ -281,11 +368,10 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The member has to be a registered user and logged in
 
-#### Trigger
+#### Scenario
 
 1) User clicks on the “Fork” button of the post of other person on the post page.
 2) User clicks on the “Create” button on the repository list page.
-   Scenario:
 3) Repository create page contains collaborators, repository name, fork, route field.
 4) User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
 5) If the user arrived this page by clicking on the fork button of the post of other person, the route field should be the forked route by default, and the fork field should specify the name of that repository. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty. User can search for the routes by repository name or places when clicking the + button on the ‘Fork’ field. When the user checks the route, the route is displayed on the ‘Route’ field.
@@ -300,7 +386,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - Given the user has filled out all the required fields to create the repository. When the user clicks on the “create” button, the user is successfully redirected to the newly created repository page.
 
-### Attach Place label to the Photo
+### Attach Place label to the Photo <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actors
 
@@ -312,14 +398,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The member has to be invited to the repository and therefore a member of that group travelers.
 
-#### Trigger
-
-- User clicks on the + button of one places label.
-
 #### Scenario
 
-1) All of the photos have empty circle on the right side. The user can check the photos to add to the corresponding label by clicking on the photos. After user choose all the photos, he/she clicks + button once again, and then the photos are successfully added to the place label.
-2) User can register the new place label by clicking on the “new” button on the places field.
+1) User clicks on the + button of one places label.
+2) All of the photos have empty circle on the right side. The user can check the photos to add to the corresponding label by clicking on the photos. After user choose all the photos, he/she clicks + button once again, and then the photos are successfully added to the place label.
+3) User can register the new place label by clicking on the “new” button on the places field.
 
 #### Exceptions
 
@@ -329,7 +412,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - Given the user has clicked + button after he/she has checked the photos. Then the user should see the newly added photos in the corresponding place label field.
 
-### Invite Additional Group Member
+### Invite Additional Group Member <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actors
 
@@ -340,12 +423,9 @@ To summarize, existing websites that deal with traveling management mainly focus
 - The member has to be a registered user and logged in. 
 - The member has to be invited to the repository and therefore a member of that group travelers.
 
-#### Trigger
-
-- User clicks on the “invite” button on the Collaborators field on the repository-group page.
-
 #### Scenario
 
+- User clicks on the “invite” button on the Collaborators field on the repository-group page.
 - User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
 
 #### Exceptions
@@ -355,7 +435,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The invited user should be added to the repository members right after the “invite” button is clicked.
 
-### See Repository Members Posts
+### See Repository Members Posts <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
@@ -367,21 +447,20 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The member has to be invited to the repository and therefore a member of that group travelers.
 
-#### Trigger
-
-- User clicks on one of the posts.
-
 #### Scenario
 
+- User clicks on one of the posts.
 - The user is redirected to the post page.
 
 #### Exceptions
+
+ * to be added
 
 #### Acceptance test
 
 - The user should see the post detail page.
 
-### Post Discussion
+### Post Discussion <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
@@ -391,14 +470,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The member has to be a registered user and logged in. The member has to be invited to the repository and therefore a member of that group travelers.
 
-#### Trigger
-
-- User clicks on the “Create” button on the discussion field on the repository-group page.
-
 #### Scenario
 
-1) Discussion create page contains title, content field.
-2) There is a back create button and a create button. User goes to the newly created discussion page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
+1) User clicks on the “Create” button on the discussion field on the repository-group page.
+2) Discussion create page contains title, content field.
+3) There is a back create button and a create button. User goes to the newly created discussion page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
@@ -408,7 +484,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - Given the user has filled out all the required fields to post the discussion. When the user clicks on the “create” button, the user is successfully redirected to the newly posted discussion page.
 
-### Edit/Delete Discussion
+### Edit/Delete Discussion <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
@@ -420,20 +496,25 @@ To summarize, existing websites that deal with traveling management mainly focus
 - The member has to be invited to the repository and therefore a member of that group travelers. 
 - The user is the author of the discussion.
 
-#### Trigger
-
-- User clicks on the “Edit”/”Delete” button on the specific discussion page.
-
 ##### Scenario
 
-1) Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the edited discussion page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
-2) Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
+1) User clicks on the “Edit”/”Delete” button on the specific discussion page.
+2) Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the edited discussion page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
+3) Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
    Exceptions: Edit - The user does not fill out all the required fields.
    Acceptance test: 
-3) Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
-4) Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
+4) Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
+5) Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
 
-### Post Comments to the Discussion
+#### Exceptions
+
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Post Comments to the Discussion <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
@@ -445,12 +526,9 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - The member has to be invited to the repository and therefore a member of that group travelers.
 
-#### Trigger
-
-- User fill in the input field of the new comment on the specific discussion page.
-
 #### Scenario
 
+- User fill in the input field of the new comment on the specific discussion page.
 - User clicks on the “Post” button after writing some comment.
 
 #### Exceptions
@@ -461,7 +539,7 @@ To summarize, existing websites that deal with traveling management mainly focus
 
 - Given the user has filled out the new comment field to post the comment. When the user clicks on the “Post” button, the user should see the comment added on the comment lists.
 
-### Edit/Delete Comment
+### Edit/Delete Comment <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
@@ -473,22 +551,27 @@ To summarize, existing websites that deal with traveling management mainly focus
 - The member has to be invited to the repository and therefore a member of that group travelers. 
 - The user is the author of the comment.
 
-#### Trigger
-
-- User clicks on the “Edit”/”Delete” button of the comment.
-
 #### Scenario
 
-1) Edit: User sees the prompt for editing comment, with the initial content of the original comment. User clicks on the confirm button after changing some content and the comment is edited.
-2) Delete: User clicks on the “Delete” button and the comment is simply deleted.
+1) User clicks on the “Edit”/”Delete” button of the comment.
+2) Edit: User sees the prompt for editing comment, with the initial content of the original comment. User clicks on the confirm button after changing some content and the comment is edited.
+3) Delete: User clicks on the “Delete” button and the comment is simply deleted.
    Exceptions: Edit - The user does not fill out the comment input field.
    Acceptance test: 
-3) Edit: Given the user has edited the content in prompt. When the user clicks on the “confirm” button, the user sees the discussion page again, with the edited comment.
-4) Delete: Given the user clicked on the “Delete” button. The comment is immediatly deleted and the user should not see the comment.
+4) Edit: Given the user has edited the content in prompt. When the user clicks on the “confirm” button, the user sees the discussion page again, with the edited comment.
+5) Delete: Given the user clicked on the “Delete” button. The comment is immediatly deleted and the user should not see the comment.
+
+#### Exceptions
+
+ * to be added
+
+#### Acceptance test
+
+ * to be added
 
 ### 3. Visualization and Treating the Travel Route
 
-### Add New Place on Travel Route that Already Visited.
+### Add New Place on Travel Route that Already Visited. <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -519,7 +602,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 - User clicks "+" button with invalid place name.
   - System alert 'Cannot find such place' and search bar cleared.
 
-### Add New Place on Travel Route that Want to Visit.
+#### Acceptance test
+
+ * to be added
+
+### Add New Place on Travel Route that Want to Visit. <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -550,7 +637,11 @@ To summarize, existing websites that deal with traveling management mainly focus
 - User clicks "+" button with invalid place name.
   - System alert 'Cannot find such place' and search bar cleared.
 
-### Edit New Place on Travel Route on Specific Tab.
+#### Acceptance test
+
+ * to be added
+
+### Edit New Place on Travel Route on Specific Tab. <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -577,7 +668,15 @@ To summarize, existing websites that deal with traveling management mainly focus
 - Other user already modified path before the user complete modifying path.
   - System alert 'Travel route had been modified. Refresh the page please.' and route not be modified.
 
-### Fork Other Repository's Travel Route
+#### Exceptions
+
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Fork Other Repository's Travel Route <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -602,7 +701,11 @@ To summarize, existing websites that deal with traveling management mainly focus
     Owner of the repository modified the travel route before clicking fork.
   - System alert 'Travel route had been modified. Please refresh the page." and doesn't redirect to other page.
 
-### Comparing Planned Travel Route and Real Travel Route
+#### Acceptance test
+
+ * to be added
+
+### Comparing Planned Travel Route and Real Travel Route <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -619,11 +722,15 @@ To summarize, existing websites that deal with traveling management mainly focus
 2. System indicates both routes from history tab and plan tab.
 3. Plan tab's travel route will be indicates with black lines and history tab's travel route will be indicates with thick hazy lines.
 
-#### Exception
+#### Exceptions
 
-None yet.
+ * to be added
 
-### Watching Classified Contents with Travel Routes of the Repository
+#### Acceptance test
+
+ * to be added
+
+### Watching Classified Contents with Travel Routes of the Repository <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -639,11 +746,15 @@ None yet.
 1. User clicks history tab.
 2. User can find travel route and representative photos of travel places float above the places.
 
-#### Exception
+#### Exceptions
 
-None yet.
+ * to be added
 
-### Experience the Travel
+#### Acceptance test
+
+ * to be added
+
+### Experience the Travel <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -671,9 +782,13 @@ None yet.
 - The repository does not contain sufficient photos of each travel place.
   - "Journey" button has been disabled.
 
+#### Acceptance test
+
+ * to be added
+
 ### 4. Function as SNS
 
-### Looking around feed while not logged-in
+### Looking around feed while not logged-in <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor
 
@@ -700,9 +815,13 @@ None yet.
 
 - There's no new posts anymore : user can just see the logo image and a warning message on the feed.
 
-### Looking around feed while logged-in
+#### Acceptance test
 
-#### Actor  
+ * to be added
+
+### Looking around feed while logged-in <span style="color:#B07000">[sprint 5]</span>
+
+#### Actor
 
 - User who wants to take a look at feed
 
@@ -729,7 +848,11 @@ None yet.
 
 - There's no new posts anymore : user can just see the logo image and a warning message on the feed.
 
-### Searching while not logged-in
+#### Acceptance test
+
+ * to be added
+
+### Searching while not logged-in <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor
 
@@ -758,7 +881,11 @@ None yet.
 
 There's no appropriate results: the search tab shows just empty each part: place (no results) / person (no results) / repository (no results)
 
-### Searching while logged-in
+#### Acceptance test
+
+ * to be added
+
+### Searching while logged-in <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor 
 
@@ -786,7 +913,11 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 - There's no appropriate results: the search tab shows just empty each part: place (no results) / person (no results) / repository (no results)
 
-### Being friend with another user
+#### Acceptance test
+
+ * to be added
+
+### Being friend with another user <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actor
 
@@ -808,7 +939,11 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 - That user declines the message: a notification lets the user know the friend ask was declined.
 
-### Checking my friends
+#### Acceptance test
+
+- Given the user has clicked the 'add' button, the notification is sent to the friend and is seen at the notification field of the friend's main page.
+
+### Checking my friends <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actor 
 
@@ -829,7 +964,11 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 - No friend exists: list says 'no friend'
 
-### Unfriending
+#### Acceptance test
+
+ * to be added
+
+### Unfriending <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actor
 
@@ -852,7 +991,11 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 - The friend is not a friend already: alert 'the friend is already unfriended' and then the page refreshes.
 
-### Checking common repository with friend
+#### Acceptance test
+
+- Given the user pressed 'unfriend' button, when the user clicks the 'friends' tab again, the unfriended friend is not shown in the list.
+
+### Checking common repository with friend <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actor
 
@@ -878,10 +1021,14 @@ There's no appropriate results: the search tab shows just empty each part: place
 3. The user can see repository list below the profile page (originally being friend button or notification box exists)
 4. If the user clicks one of the repositories, the user moves into the repository.
 
-- Exceptions
+#### Exceptions
   No common repository exists : shows '0 repository' and empty list and warning message.
 
-### Checking another user's friends
+#### Acceptance test
+
+- When the user clicks the 'n repositories(n>0)', the repository list is shown, and each repository has to be actually comment among the two users.
+
+### Checking another user's friends <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actor
 
@@ -906,7 +1053,9 @@ There's no appropriate results: the search tab shows just empty each part: place
 - Another user does not allow to show the friend list : shows empty list and warning message.
 - The user clicks private repository : an alert shows up and says the repository is private.
 
-### Checking how popular a repository is
+#### Acceptance test
+
+### Checking how popular a repository is <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -926,7 +1075,11 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 The repository does not allow to see the statistics : the statistics part in the page just not appears
 
-### Making a post with the travel route
+#### Acceptance test
+
+ * to be added
+
+### Making a post with the travel route <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor 
 
@@ -950,7 +1103,11 @@ The repository does not allow to see the statistics : the statistics part in the
 
 - The route changes while writing the post and then the create button is clicked : alert 'the route has been changed' appears and refresh with newly changed route and original text.
 
-### Seeing a travel route post in the feed
+#### Acceptance test
+
+ * to be added
+
+### Seeing a travel route post in the feed <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor
 
@@ -972,7 +1129,13 @@ The repository does not allow to see the statistics : the statistics part in the
 
 #### Exceptions
 
-### Checking my notifications
+ * to be added
+
+#### Acceptance test
+
+ * to be added
+
+### Checking my notifications <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor
 
@@ -994,9 +1157,11 @@ The repository does not allow to see the statistics : the statistics part in the
 
 - A notification does not exist anymore when clicked : alert "the notification does not exist anymore" and the page refreshes.
 
+#### Acceptance test
+
+ * to be added
+
 ## User Interface Requirements
 
-- Attached on the next page.
-
-***
-~~
+- [PDF(Individual pages)](https://www.dropbox.com/s/0sd7c1ikz12tjna/ReJourN-desktop.pdf?dl=0)
+- Full version with arrows has been attached on the next page.
