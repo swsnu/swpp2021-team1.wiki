@@ -372,17 +372,17 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1) User clicks on the “Fork” button of the post of other person on the post page.
-2) User clicks on the “Create” button on the repository list page.
-3) Repository create page contains collaborators, repository name, fork, route field.
-4) User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
-5) If the user arrived this page by clicking on the fork button of the post of other person, the route field should be the forked route by default, and the fork field should specify the name of that repository. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty. User can search for the routes by repository name or places when clicking the + button on the ‘Fork’ field. When the user checks the route, the route is displayed on the ‘Route’ field.
-6) There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
+1. User clicks on the “Fork” button of the post of other person on the post page.
+2. User clicks on the “Create” button on the repository list page.
+3. Repository create page contains collaborators, repository name, fork, route field.
+4. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
+5. If the user arrived this page by clicking on the fork button of the post of other person, the route field should be the forked route by default, and the fork field should specify the name of that repository. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty. User can search for the routes by repository name or places when clicking the + button on the ‘Fork’ field. When the user checks the route, the route is displayed on the ‘Route’ field.
+6. There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
-1) The user does not fill in the repository name field.
-2) No route is selected.
+- The user does not fill in the repository name field.
+- No route is selected.
 
 #### Acceptance Test
 
@@ -402,9 +402,9 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1) User clicks on the + button of one places label.
-2) All of the photos have empty circle on the right side. The user can check the photos to add to the corresponding label by clicking on the photos. After user choose all the photos, he/she clicks + button once again, and then the photos are successfully added to the place label.
-3) User can register the new place label by clicking on the “new” button on the places field.
+1. User clicks on the + button of one places label.
+2. All of the photos have empty circle on the right side. The user can check the photos to add to the corresponding label by clicking on the photos. After user choose all the photos, he/she clicks + button once again, and then the photos are successfully added to the place label.
+3. User can register the new place label by clicking on the “new” button on the places field.
 
 #### Exceptions
 
@@ -427,8 +427,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-- User clicks on the “invite” button on the Collaborators field on the repository-group page.
-- User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
+1. User clicks on the “invite” button on the Collaborators field on the repository-group page.
+2. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
 
 #### Exceptions
 - Concurrency issues: the other group member has already invited A just at the time when the user was trying to add A
@@ -451,8 +451,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-- User clicks on one of the posts.
-- The user is redirected to the post page.
+1. User clicks on one of the posts.
+2. The user is redirected to the post page.
 
 #### Exceptions
 
@@ -474,9 +474,9 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1) User clicks on the “Create” button on the discussion field on the repository-group page.
-2) Discussion create page contains title, content field.
-3) There is a back create button and a create button. User goes to the newly created discussion page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
+1. User clicks on the “Create” button on the discussion field on the repository-group page.
+2. Discussion create page contains title, content field.
+3. There is a back create button and a create button. User goes to the newly created discussion page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
@@ -500,21 +500,16 @@ Rev. 1.0 2021-10-15 - initial version
 
 ##### Scenario
 
-1) User clicks on the “Edit”/”Delete” button on the specific discussion page.
-2) Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the edited discussion page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
-3) Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
-   Exceptions: Edit - The user does not fill out all the required fields.
-   Acceptance test: 
-4) Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
-5) Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
-
+1. User clicks on the “Edit”/”Delete” button on the specific discussion page.
+2. Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the edited discussion page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
+3. Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
+   
 #### Exceptions
-
- * to be added
+- Edit: The user does not fill out all the required fields.
 
 #### Acceptance test
-
- * to be added
+- Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
+- Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
 
 ### Post Comments to the Discussion <span style="color:#00B000">[sprint 3]</span>
 
@@ -530,8 +525,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-- User fill in the input field of the new comment on the specific discussion page.
-- User clicks on the “Post” button after writing some comment.
+1. User fill in the input field of the new comment on the specific discussion page.
+2. User clicks on the “Post” button after writing some comment.
 
 #### Exceptions
 
@@ -555,21 +550,19 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1) User clicks on the “Edit”/”Delete” button of the comment.
-2) Edit: User sees the prompt for editing comment, with the initial content of the original comment. User clicks on the confirm button after changing some content and the comment is edited.
-3) Delete: User clicks on the “Delete” button and the comment is simply deleted.
-   Exceptions: Edit - The user does not fill out the comment input field.
-   Acceptance test: 
-4) Edit: Given the user has edited the content in prompt. When the user clicks on the “confirm” button, the user sees the discussion page again, with the edited comment.
-5) Delete: Given the user clicked on the “Delete” button. The comment is immediatly deleted and the user should not see the comment.
+1. User clicks on the “Edit”/”Delete” button of the comment.
+2. Edit: User sees the prompt for editing comment, with the initial content of the original comment. User clicks on the confirm button after changing some content and the comment is edited.
+3. Delete: User clicks on the “Delete” button and the comment is simply deleted.
 
 #### Exceptions
 
- * to be added
+- Edit: The user does not fill out the comment input field.
 
 #### Acceptance test
 
- * to be added
+- Edit: Given the user has edited the content in prompt. When the user clicks on the “confirm” button, the user sees the discussion page again, with the edited comment.
+
+- Delete: Given the user clicked on the “Delete” button. The comment is immediatly deleted and the user should not see the comment.
 
 ### 3. Visualization and Treating the Travel Route
 
@@ -581,9 +574,9 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in.
-2. User is on the repository page of the travel.
-3. User is the group member of the repository.
+- User has logged in.
+- User is on the repository page of the travel.
+- User is the group member of the repository.
 
 #### Scenario
 
@@ -616,9 +609,9 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in.
-2. User is on the repository page of the travel.
-3. User is the group member of the repository.
+- User has logged in.
+- User is on the repository page of the travel.
+- User is the group member of the repository.
 
 #### Scenario
 
@@ -651,10 +644,10 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in.
-2. User is on the repository page of the travel.
-3. User is on the tab what he/she will wants to modify.
-4. User is the group member of the repository.
+- User has logged in.
+- User is on the repository page of the travel.
+- User is on the tab what he/she will wants to modify.
+- User is the group member of the repository.
 
 #### Scenario
 
@@ -686,8 +679,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in.
-2. User is on the other's repository page that he/she want to copy.
+- User has logged in.
+- User is on the other's repository page that he/she want to copy.
 
 #### Scenario
 
@@ -715,8 +708,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in
-2. User is at the repository of the travel he/she want.
+- User has logged in
+- User is at the repository of the travel he/she want.
 
 #### Scenario
 
@@ -740,8 +733,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in.
-2. User is at the repository of the travel he/she want.
+- User has logged in.
+- User is at the repository of the travel he/she want.
 
 #### Scenario
 
@@ -765,8 +758,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-1. User has logged in.
-2. User is at the repository of the journey he/she want to experience.
+- User has logged in.
+- User is at the repository of the journey he/she want to experience.
 
 #### Scenario
 
@@ -1008,7 +1001,8 @@ There's no appropriate results: the search tab shows just empty each part: place
 - The user has to be signed in.
 - The user has to have a friend.
 
-#### Scenario 1
+#### Scenario
+##### Scenario 1
 
 1. The user enters the own profile page.
 2. The user moves into the 'friend' tab.
@@ -1016,7 +1010,7 @@ There's no appropriate results: the search tab shows just empty each part: place
 4. If the user clicks the text, a drop list with repositories rolls down.
 5. If the user clicks one of the repositories, the user moves into the repository.
 
-#### Scenario 2
+##### Scenario 2
 
 1. The user searches the friend's name in the search tab.
 2. The user clicks the friend and moves into the profile page.
@@ -1024,7 +1018,7 @@ There's no appropriate results: the search tab shows just empty each part: place
 4. If the user clicks one of the repositories, the user moves into the repository.
 
 #### Exceptions
-  No common repository exists : shows '0 repository' and empty list and warning message.
+- No common repository exists : shows '0 repository' and empty list and warning message.
 
 #### Acceptance test
 
@@ -1057,6 +1051,8 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 #### Acceptance test
 
+ * to be added
+
 ### Checking how popular a repository is <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
@@ -1075,7 +1071,7 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 #### Exceptions
 
-The repository does not allow to see the statistics : the statistics part in the page just not appears
+- The repository does not allow to see the statistics : the statistics part in the page just not appears
 
 #### Acceptance test
 
