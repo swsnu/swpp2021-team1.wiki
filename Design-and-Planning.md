@@ -36,6 +36,10 @@
 
 ### Actions
 
+## Views
+
+### /login
+
 ## Implementation Plan
 
 ### BackEnd Development Dependencies
