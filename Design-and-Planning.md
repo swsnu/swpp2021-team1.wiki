@@ -2,44 +2,44 @@
 **Design and Planning Document**  
 **10/24/2021, Version 1.0**  
   
-# System Architecture  
+## System Architecture  
 
-# Backend
+## Backend
 
-## Model ER-Diagram
+### Model ER-Diagram
 
-## Table Schema
+### Table Schema
 
-## API
+### API
 
-# Frontend
+## Frontend
 
-## User Interface
+### User Interface
 
-## Component List
+### Component List
 
-## Component Description
+### Component Description
 
-## Component Relation
+### Component Relation
 
-## Axios Design
+### Axios Design
 
-## States
+### States
 
-## Actions
+### Actions
 
-# Implementation Plan
+## Implementation Plan
 
-## BackEnd Development Dependencies
+### BackEnd Development Dependencies
 
-## FrontEnd Development Dependencies
+### FrontEnd Development Dependencies
 
-## Task Distribution Table
+### Task Distribution Table
 
-# Testing Plan
+## Testing Plan
 
-## Unit Testing
+### Unit Testing
 
-## Functional Testing
+### Functional Testing
 
-## Integration Testing
+### Integration Testing
