@@ -38,7 +38,7 @@
 
 ## Views
 
-### /login
+### Log In Pages (/login)
 
 ## Implementation Plan
 
