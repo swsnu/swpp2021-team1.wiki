@@ -68,6 +68,8 @@
 ### States
 |Model|State|Description|
 |------|-----|------------|
+|Auth|isLoading|Pending server's response.|
+||hasError|Occurs error during communicate with server.|
 |Repos|isLoading|Pending server's response.|
 ||hasError|Occurs error during communicate with server.|
 ||currentRepo|Currently viewing repository|
@@ -76,6 +78,7 @@
 ### Actions
 |Model|Action|Function|
 |------|-----|------------|
+|Auth|toBeLoaded|Set isLoading true to notify communication with the server is required.|
 |Repos|toBeLoaded|Set isLoading true to notify communication with the server is required.|
 ||getRepoList|Get repository list of `username`.|
 ||addRepo|Add new repository and put to the server database.|
