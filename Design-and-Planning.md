@@ -26,6 +26,39 @@
 
 ### Component Description
 
+#### Container
+
+1. LogIn (to be refactored to SignIn)
+
+2. Profile
+
+3. ProfileSettings
+
+4. RepositoryList
+
+5. RepostiroyDetail
+
+6. RepositoryCreate 
+
+#### PopUp
+
+1. SignUp
+
+2. FriendList
+
+3. AddCollaborators
+
+#### Component
+
+1. Sidebar (to be refactored to features folder?)
+
+2. Friend
+
+3. Post
+
+4. Repository
+
+
 ### Component Relation
 
 ## Services
@@ -52,6 +85,16 @@
 ## Views
 
 ### Log In Page (/login)
+
+### User Main Page (/main/:user)
+
+### User Setting Page (/main/:user/settings)
+
+### User Repository List Page (/main/:user/repos)
+
+### Repository Detail Page (/repos/:repoID)
+
+### Repository Create Page (/repos/create)
 
 ## Implementation Plan
 
