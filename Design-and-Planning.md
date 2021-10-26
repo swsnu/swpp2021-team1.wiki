@@ -20,8 +20,6 @@
 
 ## Frontend
 
-### User Interface
-
 ### Component List
 
 ### Component Description
