@@ -36,9 +36,24 @@
 
 4. RepositoryList
 
+Viewing `user`'s repository list.  
+`user` can be user him/herself or friends or someone else.  
+User can see `user`'s profile on the top of the page and `user`s repository below the profile.  
+User can click repository to redirect repository detail page.  
+If user is the owner of `user` account, user can click + button to create repository.  
+
 5. RepostiroyDetail
 
+Viewing detailed part of repository.  
+If user is one of the collaborator of the repository, user can edit collaborator list.  
+
 6. RepositoryCreate 
+
+Creating repository.  
+User can select repository name, travel period, collaborators.  
+User can invite collaborators by clicking add collaborator button to pops up AddCollaborator.  
+There is validation check for repository name, travel period.  
+Redirect to RepositoryDetail if confirm create.
 
 #### PopUp
 
@@ -47,6 +62,10 @@
 2. FriendList
 
 3. AddCollaborators
+
+Pop up for Adding collaborators.  
+User can search their friend by `username` to invite repository.  
+Easily delete or add collaborator list by searching and clicking.  
 
 #### Component
 
@@ -58,6 +77,9 @@
 
 4. Repository
 
+Repository representation component for specific `repository` data.  
+It has repository name, travel period, and collaborator `username`s.  
+Rendered by RepositoryList.  
 
 ### Component Relation
 
