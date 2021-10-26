@@ -28,7 +28,11 @@
 
 #### Container
 
-1. LogIn (to be refactored to SignIn)
+1. SignIn
+
+Sign in to access ReJourN service.  
+User should confirm email and password to sign in.  
+User can sign up if he/she doesn't have account by clicking Sign Up button.  
 
 2. Profile
 
@@ -58,6 +62,11 @@ Redirect to RepositoryDetail if confirm create.
 #### PopUp
 
 1. SignUp
+
+User can sign up with email, password, username, full name.  
+Username cannot be duplicated to other user.  
+User confirm form with validation check.  
+If user success to sign up, user redirect immediately to main page of account.  
 
 2. FriendList
 
@@ -92,6 +101,7 @@ Rendered by RepositoryList.
 |------|-----|------------|
 |Auth|isLoading|Pending server's response.|
 ||hasError|Occurs error during communicate with server.|
+||account|User's account info. `null` if user doesn't sign in|
 |Repos|isLoading|Pending server's response.|
 ||hasError|Occurs error during communicate with server.|
 ||currentRepo|Currently viewing repository|
@@ -101,6 +111,8 @@ Rendered by RepositoryList.
 |Model|Action|Function|
 |------|-----|------------|
 |Auth|toBeLoaded|Set isLoading true to notify communication with the server is required.|
+||signIn|Request server to user can sign in with email and password.|
+||signUp|Request server to user can sign up with the user informations.|
 |Repos|toBeLoaded|Set isLoading true to notify communication with the server is required.|
 ||getRepoList|Get repository list of `username`.|
 ||addRepo|Add new repository and put to the server database.|
