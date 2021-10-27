@@ -47,15 +47,25 @@ If user is the owner of `user` account, user can click + button to create reposi
 5. RepostiroyDetail
 
 Viewing detailed part of repository.  
-If user is one of the collaborator of the repository, user can edit collaborator list.  
+User can watch repository's name, travel period, place and collaborators.  
+There would be Group, Mine, Settings button.  
+Each button chages tab to Group/Mine/Settings.  
 
 6. RepositoryCreate 
 
 Creating repository.  
-User can select repository name, travel period, collaborators.  
+User can select repository name, travel period, place and collaborators.  
 User can invite collaborators by clicking add collaborator button to pops up AddCollaborator.  
 There is validation check for repository name, travel period.  
 Redirect to RepositoryDetail if confirm create.
+
+7. RepositorySettings
+
+Editing repository information.  
+User can edit repository name, travel period, place and collaborators.  
+Also user can edit visibility of repository.  
+User can delete repository if he/she is owner of the repository.  
+User can leave repository if he/she is collaborator of the repository.  
 
 #### PopUp
 
@@ -116,6 +126,9 @@ Rendered by RepositoryList.
 ||addRepo|Add new repository and put to the server database.|
 ||changeCollaborators|Modify collaborator list of `repoID`.|
 ||getRepo|Load repository info from server by `repoID` and set current repository.|
+||editRepo|Edit repository name, period, place of `repoID`.|
+||deleteRepo|Delete repository of `repoID`.|
+||editSettings|Edit repository settings(visibility) of `repoID`.|
 
 ## Views
 
