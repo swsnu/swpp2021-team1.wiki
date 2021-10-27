@@ -127,7 +127,7 @@ Rendered by RepositoryList.
 
 ### User Repository List Page (/main/:user/repos)
 
-### Repository Detail Page (/repos/:repoID)
+### Repository Detail Page (/repos/:id)
 
 ### Repository Create Page (/repos/create)
 
