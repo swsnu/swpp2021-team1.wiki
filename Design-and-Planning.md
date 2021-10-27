@@ -115,7 +115,7 @@ Rendered by RepositoryList.
 ||getRepoList|Get repository list of `username`.|
 ||addRepo|Add new repository and put to the server database.|
 ||changeCollaborators|Modify collaborator list of `repoID`.|
-||getRepo|Set current repository to `repository`.|
+||getRepo|Load repository info from server by `repoID` and set current repository.|
 
 ## Views
 
