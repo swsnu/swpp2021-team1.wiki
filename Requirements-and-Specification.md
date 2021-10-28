@@ -6,6 +6,7 @@
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
+- Rev. 1.1 2021-10-28 - add account setting story, delete writing bio in signup story.
 
 ## Project Abstract
 
@@ -74,13 +75,14 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 1. The actor enters the login page (`/login`)
 2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window promprting user info shows up.
-3. The actor enters their email address, desired password, username, display name, and bio.
+3. The actor enters their email address, desired password, username, and display name.
 4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page. (`/[:user_name]`)
 #### Exceptions
 - The user tries to sign up with an existing email or username.
     - Alert 'Existing email', or 'Existing username'
 #### Acceptance Test
 - The user should be able to sign up without any error alert, and be redirected to the main page with 'Welcome to ReJourN!' alert.
+
 ### Sign in <span style="color:#0080B0">[sprint 2]</span>
 #### Actor
 - A person who wants sign in to ReJourN and take advantage of the service 
@@ -96,6 +98,20 @@ Rev. 1.0 2021-10-15 - initial version
     - Alert 'Email or password is wrong.'
 #### Acceptance Test
 - The user should be able to sign in without any error alert, and be redirected to the main page. In the main page, they should be able to see their profile info on the left sidebar.
+
+### Change account information <span style="color:#0080B0">[sprint 2]</span>
+#### Actor
+- A person who wants to change account information
+#### Precondition
+- The user should be signed-in and at the main page.
+#### Scenario
+1. The actor click 'settings' in side bar of the page.
+2. The actor can see various buttons like change email, change password and change display name.
+3. The actor clicks one of them and corresponding text changes to input field.
+4. The actor writes text he/she want and clicks the button again to save the changes.
+#### Exceptions
+- The user tries to change to unvalid information.
+    - Alert 'You cannot change {field name} to {field value}'
 
 ### Upload travel photos <span style="color:#00B000">[sprint 3]</span>
 
