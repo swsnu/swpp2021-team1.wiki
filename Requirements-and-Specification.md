@@ -6,7 +6,7 @@
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
-- Rev. 1.1 2021-10-28 - add account setting story, delete writing bio in signup story, editing create repository story, editing to friend list should be pop up.
+- Rev. 1.1 2021-10-28 - add account setting story, add check my profile, delete writing bio in signup story, editing create repository story, editing to friend list should be pop up.
 
 ## Project Abstract
 
@@ -73,15 +73,15 @@ Rev. 1.0 2021-10-15 - initial version
 #### Precondition
 - The user should not be in a signed-in state.
 #### Scenario
-1. The actor enters the login page (`/login`)
+1. The actor enters the login page.
 2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window promprting user info shows up.
 3. The actor enters their email address, desired password, username, and display name.
-4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page. (`/[:user_name]`)
+4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page.
 #### Exceptions
 - The user tries to sign up with an existing email or username.
     - Alert 'Existing email', or 'Existing username'
 #### Acceptance Test
-- The user should be able to sign up without any error alert, and be redirected to the main page with 'Welcome to ReJourN!' alert.
+- The user should be able to sign up without any error alert, and be redirected to the main page.
 
 ### Sign in <span style="color:#0080B0">[sprint 2]</span>
 #### Actor
@@ -112,6 +112,22 @@ Rev. 1.0 2021-10-15 - initial version
 #### Exceptions
 - The user tries to change to unvalid information.
     - Alert 'You cannot change {field name} to {field value}'
+
+### Check user's profile.<span style="color:#0080B0">[sprint 2]</span>
+#### Actor
+- A person who wants to watch his/her profile or other user's profile.
+#### Precondition
+- The user is at the main page of the user. (Other stories let you know how to get to another user's main page.) 
+#### Scenario
+1. The actor can watch profile at the top of the page.
+2. The actor can watch the user's post lists.
+3. The actor can watch '+' button if the user is himself/herself.
+4. The actor can also enter the same page by clicking `posts` tab at the side bar if he/she want to enter his/her profile page. 
+#### Exceptions
+- None
+#### Acceptance Test
+- Check there is profile and posts correctly.
+- Check there is profile and posts of the actor if clicks `posts` tab at the side bar.
 
 ### Upload travel photos <span style="color:#00B000">[sprint 3]</span>
 
