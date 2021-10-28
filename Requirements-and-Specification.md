@@ -6,7 +6,7 @@
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
-- Rev. 1.1 2021-10-28 - add account setting story, delete writing bio in signup story, editing create repository story.
+- Rev. 1.1 2021-10-28 - add account setting story, delete writing bio in signup story, editing create repository story, editing to friend list should be pop up.
 
 ## Project Abstract
 
@@ -90,9 +90,9 @@ Rev. 1.0 2021-10-15 - initial version
 - The user should have an available ReJourN account.
 - The user should not be in a signed-in state.
 #### Scenario
-1. The user enters the login page (`/login`)
+1. The user enters the login page.
 2. The user enters their email address and password in the fields.
-3. The user hits 'Sign in', then the user is redirected to the main page(`/[:user_name]`)
+3. The user hits 'Sign in', then the user is redirected to the main page.
 #### Exceptions
 - The entered email or password is wrong
     - Alert 'Email or password is wrong.'
@@ -968,9 +968,9 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Scenario
 
 1. The user enters the own profile page.
-2. The user clicks the 'friends' tab.
-3. Then friends list show up.
-4. The user can also search a friend among friends in the friend tab.
+2. The user clicks the link like '100 friends' in his/her profile.
+3. Then friends list pops up.
+4. The user can also search a friend at the friends list.
 
 #### Exceptions
 
@@ -993,10 +993,10 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Scenario
 
 1. The user enters the own profile page.
-2. The user clicks the 'friends' tab.
-3. Then friends list show up.
+2. The user clicks the link like '100 friends' in his/her profile page.
+3. Then friends list pops up.
 4. The user can press 'unfriend' button on the right side of each friend item.
-5. The user can also search a friend among friends in the friend tab.
+5. The user can also search a friend at friends list.
 6. Then the user can press 'unfriend' button on the right side of friend item shown up after searching.
 
 #### Exceptions
@@ -1017,22 +1017,23 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 - The user has to be signed in.
 - The user has to have a friend.
+- The user is at the frined's profile.
 
 #### Scenario
-##### Scenario 1
+> ##### Scenario 1
 
-1. The user enters the own profile page.
-2. The user moves into the 'friend' tab.
-3. The friend list shows number of common repositories between unfriend button and the friend name like '10 repositories'.
-4. If the user clicks the text, a drop list with repositories rolls down.
-5. If the user clicks one of the repositories, the user moves into the repository.
+> 1. The user enters the own profile page.
+> 2. The user moves to the friends list.
+> 3. The poped-up friend list shows number of common repositories between unfriend button and the friend name like '10 repositories'.
+> 4. If the user clicks the text, a drop list with repositories rolls down.
+> 5. If the user clicks one of the repositories, the user moves into the repository.
+> 이거는 빼는게 좋을듯? 친구 목록이 pop-up 형태로 뜨기로 했고 그러면 작은 pop up에 상세한 정보는 보여주기 힘들 것 같아. 그리고 굳이 repo에 대한 drop-list까지 구현할 여력도 없을 것 같아...
+> 그래서 프로필로 들어갔을 때에 '10 repositories'같은 링크 눌러서 repo list 페이지로 리디렉션하는게 좋을듯.
 
 ##### Scenario 2
 
-1. The user searches the friend's name in the search tab.
-2. The user clicks the friend and moves into the profile page.
-3. The user can see repository list below the profile page (originally being friend button or notification box exists)
-4. If the user clicks one of the repositories, the user moves into the repository.
+1. The user can see link like '10 repositories' at the profile.
+2. If the user clicks the link, the user moves into the friend's repository list page.
 
 #### Exceptions
 - No common repository exists : shows '0 repository' and empty list and warning message.
@@ -1055,16 +1056,13 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Scenario
 
 1. The user enters another user's profile page.
-2. The user moves into 'friends' tab.
+2. The user pops up 'friends list'.
 3. Another user's friend list without unfriend button shows up.
-4. The user can see how many common repository the friend have.
-5. If the user clicks the number of common repository, a drop list with repositories rolls down.
-6. If the user clicks one of the repositories and it is not private, the user moves into the repository.
 
 #### Exceptions
 
-- Another user does not allow to show the friend list : shows empty list and warning message.
-- The user clicks private repository : an alert shows up and says the repository is private.
+- Another user does not allow to show the friend list
+  - Shows empty list and warning message.
 
 #### Acceptance test
 
