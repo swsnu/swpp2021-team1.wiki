@@ -7,6 +7,7 @@
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
 - Rev. 1.1 2021-10-28 - add account setting story, add check my profile, delete writing bio in signup story, editing create repository story, editing to friend list should be pop up.
+Note : 프로필 페이지가 따로 없고 이제 main 페이지가 프로필과 포스트 목록을 같이 보여주고 repo list 페이지가 프로필과 레포지토리 목록을 같이 보여줌.
 
 ## Project Abstract
 
