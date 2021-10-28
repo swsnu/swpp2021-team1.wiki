@@ -991,8 +991,9 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 1. The user enters the own profile page.
 2. The user clicks the link like '100 friends' in his/her profile.
-3. Then friends list pops up.
-4. The user can also search a friend at the friends list.
+3. Then friend list pops up.
+4. The user can also search a friend at the friend list.
+5. The user can click a friend's profile picture at friend list to moves to the friend's profile page.
 
 #### Exceptions
 
