@@ -164,7 +164,7 @@ In each sprint, we will maintain over 80% coverage of unit testing in every code
 
 
 ### Integration Testing
-In each sprint, we will test against complex requests for BackEnd API. After complete integration testing for BackEnd API, we will test the interaction of components for each url for FrontEnd web page. We will test each sides by following framework :
+In each sprint, we will test against complex requests for BackEnd API. Also, we will test the interaction of components for each url for FrontEnd web page. We will test each sides by following framework :
 
 - Jest/Enzyme for FrontEnd integration test
 - Django for BackEnd integration test
