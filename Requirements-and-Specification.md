@@ -6,7 +6,7 @@
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
-- Rev. 1.1 2021-10-28 - add account setting story, delete writing bio in signup story.
+- Rev. 1.1 2021-10-28 - add account setting story, delete writing bio in signup story, editing create repository story.
 
 ## Project Abstract
 
@@ -389,16 +389,17 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. User clicks on the “Fork” button of the post of other person on the post page.
-2. User clicks on the “Create” button on the repository list page.
-3. Repository create page contains collaborators, repository name, fork, route field.
-4. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
-5. If the user arrived this page by clicking on the fork button of the post of other person, the route field should be the forked route by default, and the fork field should specify the name of that repository. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty. User can search for the routes by repository name or places when clicking the + button on the ‘Fork’ field. When the user checks the route, the route is displayed on the ‘Route’ field.
+2. User clicks on the “+” button on user's repository list page.
+3. Repository create page contains collaborators, repository name, fork, place field and repository visibility.
+4. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field(corresponding page pops up). When the user checks the user, the user is added to the repository.
+5-1. If the user arrived this page by clicking on the fork button of the post of other person, the fork field is visible and place field should be the forked place. The fork field should specify the name of that repository. 
+5-2. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty and fork field is invisible. User can search for the place by clicking button next to the place input.
 6. There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
-- The user does not fill in the repository name field.
-- No route is selected.
+- The user does not fill every fields.
+  - Corresponding fields turn to red and some messages appear below the fields.
 
 #### Acceptance Test
 
