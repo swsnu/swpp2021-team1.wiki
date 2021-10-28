@@ -157,7 +157,19 @@ Rendered by RepositoryList.
 ## Testing Plan
 
 ### Unit Testing
+In each sprint, we will maintain over 80% coverage of unit testing in every code fragments. We will test FrontEnd and BackEnd codes by following framework :
 
-### Functional Testing
+- Jest/Enzyme for FrontEnd unit test
+- Django for BackEnd unit test
+
 
 ### Integration Testing
+In each sprint, we will test against complex requests for BackEnd API. After complete integration testing for BackEnd API, we will test the interaction of components for each url for FrontEnd web page. We will test each sides by following framework :
+
+- Jest/Enzyme for FrontEnd integration test
+- Django for BackEnd integration test
+
+### Acceptance Testing
+In each sprint, we will mock client-side actions to check that the implemented service conforms to the specification. Those tests are only done on the frontend. We will test by following framework :
+
+- Jest/Nightmare for acceptance test
