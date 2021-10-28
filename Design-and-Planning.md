@@ -100,6 +100,8 @@ Rendered by RepositoryList.
 
 ### Component Relation
 
+[View Detail](https://app.moqups.com/lKxvXrZUaaJxWTiS75hmSxT134ner2GU/edit/page/a1d1341ad)
+
 ## Services
 
 ### Axios Design
