@@ -100,20 +100,6 @@ Rev. 1.0 2021-10-15 - initial version
 #### Acceptance Test
 - The user should be able to sign in without any error alert, and be redirected to the main page. In the main page, they should be able to see their profile info on the left sidebar.
 
-### Change account information <span style="color:#0080B0">[sprint 2]</span>
-#### Actor
-- A person who wants to change account information
-#### Precondition
-- The user should be signed-in and at the main page.
-#### Scenario
-1. The actor click 'settings' in side bar of the page.
-2. The actor can see various buttons like change email, change password and change display name.
-3. The actor clicks one of them and corresponding text changes to input field.
-4. The actor writes text he/she want and clicks the button again to save the changes.
-#### Exceptions
-- The user tries to change to unvalid information.
-    - Alert 'You cannot change {field name} to {field value}'
-
 ### Check user's profile.<span style="color:#0080B0">[sprint 2]</span>
 #### Actor
 - A person who wants to watch his/her profile or other user's profile.
@@ -129,6 +115,21 @@ Rev. 1.0 2021-10-15 - initial version
 #### Acceptance Test
 - Check there is profile and posts correctly.
 - Check there is profile and posts of the actor if clicks `posts` tab at the side bar.
+
+
+### Change account information <span style="color:#0080B0">[sprint 2]</span>
+#### Actor
+- A person who wants to change account information
+#### Precondition
+- The user should be signed-in and at the main page.
+#### Scenario
+1. The actor click 'settings' in side bar of the page.
+2. The actor can see various buttons like change email, change password and change display name.
+3. The actor clicks one of them and corresponding text changes to input field.
+4. The actor writes text he/she want and clicks the button again to save the changes.
+#### Exceptions
+- The user tries to change to unvalid information.
+    - Alert 'You cannot change {field name} to {field value}'
 
 ### Upload travel photos <span style="color:#00B000">[sprint 3]</span>
 
