@@ -110,9 +110,10 @@ Rev. 1.0 2021-10-15 - initial version
 - The user is at the main page of the user. (Other stories let you know how to get to another user's main page.) 
 #### Scenario
 1. The actor can watch profile at the top of the page.
-2. The actor can watch the user's post lists.
+2. The actor can watch the user's post list.
 3. The actor can watch '+' button if the user is himself/herself.
-4. The actor can also enter the same page by clicking `posts` tab at the side bar if he/she want to enter his/her profile page. 
+4-1. The actor can also enter the same page by clicking `posts` tab at the side bar if he/she want to enter his/her profile page. 
+4-2. If the actor is at the user's repository list page so can watch the user's profile but cannot watch the user's post list, the actor click link at the user's profile like '25 posts' and simply moves to the main page of the user.
 #### Exceptions
 - None
 #### Acceptance Test
