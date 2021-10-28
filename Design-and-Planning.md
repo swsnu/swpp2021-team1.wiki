@@ -119,9 +119,11 @@ Rendered by RepositoryList.
 |Model|Action|Function|
 |------|-----|------------|
 |Auth|toBeLoaded|Set isLoading true to notify communication with the server is required.|
+||handleError|Set hasError false after handling errors.|
 ||signIn|Request server to user can sign in with email and password.|
 ||signUp|Request server to user can sign up with the user informations.|
 |Repos|toBeLoaded|Set isLoading true to notify communication with the server is required.|
+||handleError|Set hasError false after handling errors.|
 ||getRepoList|Get repository list of `username`.|
 ||addRepo|Add new repository and put to the server database.|
 ||changeCollaborators|Modify collaborator list of `repoID`.|
