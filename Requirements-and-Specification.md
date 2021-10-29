@@ -6,11 +6,7 @@
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
-- Rev. 1.1 2021-10-28 - add account setting story, add check user's profile, delete writing bio in signup story, editing create repository story, editing all of friends story. (friend list should be **pop up**, change viewing repository)  
-
-Note : 프로필 페이지가 따로 없고 이제 main 페이지가 프로필과 포스트 목록을 같이 보여주고 repo list 페이지가 프로필과 레포지토리 목록을 같이 보여줌.  
-Note2 : Tab이 Sidebar로 변경됨. 이 Sidebar은 자기 자신의 프로필만 관리(예전 Tab은 조작하면 '그 프로필'의 레포 목록이나 포스트 목록을 보여주지만, Sidebar은 클릭하면 '자신의' 레포 목록, '자신의' 포스트 목록으로 감)  
-Note3 : 그러면 다른 사람의 레포목록이나 포스트 목록으로 어떻게 왔다갔다 하느냐, 아래 유저 스토리에 반영하긴 했지만 프로필이 보유 레포 수와 보유 포스트 수를 표시해줘서 그걸 클릭해야만 '그 프로필'의 레포 목록이나 포스트 목록으로 갈 수 있음.  
+- Rev. 1.1 2021-10-28 - add account setting story, add check user's profile, editing create repository story, editing all of friends story.
 
 ## Project Abstract
 
