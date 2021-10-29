@@ -157,17 +157,15 @@ Rendered by RepositoryList.
 
 ## Views
 
-### Log In Page (/login)
+### Sign In Page (/signin)
+
+### Sign Up Page (/signin - popup)
 
 ### User Main Page (/main/:user)
 
 ### User Setting Page (/main/:user/settings)
 
 ### User Repository List Page (/main/:user/repos)
-
-### Repository Detail Page (/repos/:id)
-
-### Repository Create Page (/repos/create)
 
 ## Implementation Plan
 
