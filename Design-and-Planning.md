@@ -188,12 +188,12 @@ Field | Features | Difficulties | Sprint | Assignee
 **Main(Profile)** | Redirect to user’s main page when logged in | 3 | 2 | 송수빈, 이유나
 _Note_|FrontEnd : Profile(main, settings), Friends & BackEnd : /api/users/, /api/users/:username/friends
 **Sign Up** | Sign up | 2 | 2 | 김진영, 이유나
-**Sign In **| Sign in | 2 | 2 | 김도현, 송수빈
-**Repository **| Managing repository create, list, detail part | 3 | 2 | 김도현,김진영
+**Sign In**| Sign in | 2 | 2 | 김도현, 송수빈
+**Repository**| Managing repository create, list, detail part | 3 | 2 | 김도현,김진영
 _Note_|FrontEnd : Repository page(create, list, detail, setting) & BackEnd : /api/repositories
-**Post **| Managing post create, list, detail part | 4 | 3 |  
+**Post**| Managing post create, list, detail part | 4 | 3 |  
 _Note_|FrontEnd : Post page(create, list, detail) & BackEnd : /api/posts
-**Photos **| Uploading, saving, loading photos(optional: editing photo) | 5 | 3 |  
+**Photos**| Uploading, saving, loading photos(optional: editing photo) | 5 | 3 |  
 _Note_|FrontEnd : PhotoList, FocusedPhoto & BackEnd : /api/photos
 **Discussion** | Managing discussion create, list detail part | 3 | 3 |  
 _Note_|FrontEnd : Detail page(create, list, detail) & BackEnd :/api/discussions
@@ -202,13 +202,13 @@ _Note_|FrontEnd : Comment(create, list), Likes(do, undo, counts) & BackEnd : /ap
 **Label** | Creating labels and attaching labels to photos / Providing short flip comment for each photos | 5 | 4 |  
 _Note_|FrontEnd : Label(list, detail), Place(list, detail) & BackEnd : /api/labels/mine, /api/labels/places
 **Route** | Using external map API / Providing drag&drop route editor for travel plan / Route presentation **Challenging** | 5 | 4 |  
-**Fork **| Fork other repo’s route | 3 | 4 |  
+**Fork**| Fork other repo’s route | 3 | 4 |  
 **Feed** | Feed content | 4 | 5 |  
-**Search **| ExploreTab for searching others’ posts and repositories | 4 | 5 |  
+**Search**| ExploreTab for searching others’ posts and repositories | 4 | 5 |  
 _Note_|FrontEnd : ExploreTab, Search & BackEnd : /api/explore
-**Notification **| Managing notifications | 4 | 5 |  
+**Notification**| Managing notifications | 4 | 5 |  
 _Note_|FrontEnd : NoticeList(sending, approving) & BackEnd : /api/notifications
-**Wrap-up **| Design, Testing, Report, Presentation | - | 1~5 |  
+**Wrap-up**| Design, Testing, Report, Presentation | - | 1~5 |  
  
 
 
