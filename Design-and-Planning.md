@@ -41,6 +41,10 @@ url | method | parameter | result
 
 ## Frontend
 
+### Component Relation
+
+[View Detail](https://app.moqups.com/lKxvXrZUaaJxWTiS75hmSxT134ner2GU/edit/page/a1d1341ad)
+
 ### Component Description
 
 #### Container
@@ -132,10 +136,6 @@ If user click this component, user will be redirected to main page of the friend
 This component represent a repository summary.  
 It has repository name, travel period, and collaborator `username`s.  
 Rendered by RepositoryList.  
-
-### Component Relation
-
-[View Detail](https://app.moqups.com/lKxvXrZUaaJxWTiS75hmSxT134ner2GU/edit/page/a1d1341ad)
 
 ## Services
 
