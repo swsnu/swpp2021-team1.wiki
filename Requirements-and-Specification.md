@@ -75,7 +75,7 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 1. The actor enters the login page.
 2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window promprting user info shows up.
-3. The actor enters their email address, desired password, username, and display name.
+3. The actor enters their email address, desired password, username, display name, and bio.
 4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page.
 #### Exceptions
 - The user tries to sign up with an existing email or username.
@@ -124,7 +124,7 @@ Rev. 1.0 2021-10-15 - initial version
 - The user should be signed-in and at the main page.
 #### Scenario
 1. The actor click 'settings' in side bar of the page.
-2. The actor can see various buttons like change email, change password and change display name.
+2. The actor can see various buttons like change email, change password, change display name and bio.
 3. The actor clicks one of them and corresponding text changes to input field.
 4. The actor writes text he/she want and clicks the button again to save the changes.
 #### Exceptions
@@ -1039,17 +1039,6 @@ There's no appropriate results: the search tab shows just empty each part: place
 - The user is at the frined's profile.
 
 #### Scenario
-> ##### Scenario 1
-
-> 1. The user enters the own profile page.
-> 2. The user moves to the friends list.
-> 3. The poped-up friend list shows number of common repositories between unfriend button and the friend name like '10 repositories'.
-> 4. If the user clicks the text, a drop list with repositories rolls down.
-> 5. If the user clicks one of the repositories, the user moves into the repository.
-> 이거는 빼는게 좋을듯? 친구 목록이 pop-up 형태로 뜨기로 했고 그러면 작은 pop up에 상세한 정보는 보여주기 힘들 것 같아. 그리고 굳이 repo에 대한 drop-list까지 구현할 여력도 없을 것 같아...
-> 그래서 프로필로 들어갔을 때에 '10 repositories'같은 링크 눌러서 repo list 페이지로 리디렉션하는게 좋을듯.
-
-##### Scenario 2
 
 1. The user can see link like '10 repositories' at the profile.
 2. If the user clicks the link, the user moves into the friend's repository list page.
