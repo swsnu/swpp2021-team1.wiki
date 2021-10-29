@@ -174,7 +174,7 @@ Rendered by RepositoryList.
 Field | Features | Difficulties | Sprint | Assignee
 -- | -- | -- | -- | --
 Main(Profile | Redirect to user’s main page when logged in | 3 | 2 | 송수빈, 이유나
-front:Profile page | back:/api/users/
+| |front:Profile page back:/api/users/
 Sign Up | Sign up | 2 | 2 | 송수빈, 이유나
 Sign In | Sign in | 2 | 2 | 김도현, 김진영
 Repository | Managing repository create, list, detail part | 3 | 2 | 김도현,김진영
