@@ -15,6 +15,7 @@
 ### Model ER-Diagram
 
 ### Table Schema
+[View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
 
 ### API
 url | method | parameter | result
@@ -144,15 +145,15 @@ Rendered by RepositoryList.
 ||handleError|Set hasError false after handling errors.|
 ||signIn|Request server to user can sign in with email and password.|
 ||signUp|Request server to user can sign up with the user informations.|
+||fetchUser||
 |Repos|toBeLoaded|Set isLoading true to notify communication with the server is required.|
 ||handleError|Set hasError false after handling errors.|
-||getRepoList|Get repository list of `username`.|
-||addRepo|Add new repository and put to the server database.|
-||changeCollaborators|Modify collaborator list of `repoID`.|
-||getRepo|Load repository info from server by `repoID` and set current repository.|
-||editRepo|Edit repository name, period, place of `repoID`.|
-||deleteRepo|Delete repository of `repoID`.|
-||editSettings|Edit repository settings(visibility) of `repoID`.|
+||fetchRepositories|Get repository list of `username`.|
+||createRepository|Add new repository and put to the server database.|
+||editRepository|Edit repository name, period, place, settings of `repoID`.|
+||removeRepository|Delete repository of `repoID`.|
+||addCollaborators|Modify collaborator list of `repoID`.|
+||fetchRepository|Load repository info from server by `repoID` and set current repository.|
 
 ## Views
 
