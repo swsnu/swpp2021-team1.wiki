@@ -37,7 +37,6 @@ url | method | parameter | result
 | /repositories/\<int:repo_id\>/collaborators/ | GET | - | user가 Collaborators인 경우, 공개 범위가 Public인 경우, 공개 범위가 Friends이고 user가 friend인 경우: collaborators Friends(not friend), 공개 범위가 Private인 경우: 403 response
 | /repositories/\<int:repo_id\>/collaborators/\<str:username\>/ | POST | - | 초대 가능한 경우: - , user가 해당 repository의 collaborator가 아니어서 초대 불가능한 경우: 403 response
 | | DELETE | - | 본인인 경우: - , 본인이 아닌 경우: 403 response
-</html>
 
 ## Frontend
 
