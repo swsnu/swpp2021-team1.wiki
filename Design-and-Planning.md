@@ -17,6 +17,27 @@
 ### Table Schema
 
 ### API
+url | method | parameter | result
+-- | -- | -- | --
+/signin/ | POST | { username : string(max_length=150), password : string } | -
+/signout/ | GET | - | -
+/users/ | POST | { username : string(max_length=150), bio : string(max_length=500), profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string(max_length=150), email : string, password : string } | -
+/users/\<str:username\>/ | DELETE | - | -
+| | PUT | { username : string(max_length=150), bio : string(max_length=500), profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string(max_length=150), email : string, password : string } | { username : string, bio : string, profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string, email : string, password : string }
+| | GET | - | User 본인 여부, Public, Friends, Private에 따른 정보만 선별해서 담은 User { username : string, bio : string, profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name? : string, email? : string, password? : string, friends? : list( {username : string, bio : string, profile_picture? : string} ) }
+/users/\<str:username\>/friends/ | GET | - | User 본인이거나, 공개 범위가 Public이거나, 공개 범위가  Friends이고 본인이 friend일 때 -> list( { username, bio, profile_picture, visibility } ) \n 공개 범위가 Friends이고 본인이 friend가 아닐 때, 공개 범위가 friend일 때: 403 response
+/users/\<str:username\>/friends/\<str:friend_username\>/  |POST(friending) | - | -
+| |DELETE(unfriending) | - | -
+/repositories/ | POST | Repository object{repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators} | -
+| /repositories/?username={username} | GET | - | Collaborators 여부, 공개 범위에 따라 공개 가능한 정보만 담은 특정 user의 Repository list { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators }
+| /repositories/?owner={username} | GET | - | Collaborators 여부, 공개 범위에 따라 공개 가능한 정보만 담은 특정 user가 owner인 Repository list { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators }
+/repositories/\<int:repo_id\>/ | GET | - | user가 Collaborators인 경우, 공개 범위가 Public인 경우, 공개 범위가 Friends이고 user가 friend인 경우: 완전한 repository 정보 Friends(not friend), 공개 범위가 Private인 경우: 403 response
+| | DELETE | - | -
+| | PUT | Repository object{repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility} | edited repository
+| /repositories/\<int:repo_id\>/collaborators/ | GET | - | user가 Collaborators인 경우, 공개 범위가 Public인 경우, 공개 범위가 Friends이고 user가 friend인 경우: collaborators Friends(not friend), 공개 범위가 Private인 경우: 403 response
+| /repositories/\<int:repo_id\>/collaborators/\<str:username\>/ | POST | - | 초대 가능한 경우: - , user가 해당 repository의 collaborator가 아니어서 초대 불가능한 경우: 403 response
+| | DELETE | - | 본인인 경우: - , 본인이 아닌 경우: 403 response
+</html>
 
 ## Frontend
 
