@@ -41,8 +41,6 @@ url | method | parameter | result
 
 ## Frontend
 
-### Component List
-
 ### Component Description
 
 #### Container
