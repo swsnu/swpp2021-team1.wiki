@@ -51,11 +51,24 @@ Sign in to access ReJourN service.
 User should confirm email and password to sign in.  
 User can sign up if he/she doesn't have account by clicking Sign Up button.  
 
-2. Profile
+2. Sidebar
 
-3. ProfileSettings
+# 수빈아 이것만 좀 채워줘.
 
-4. RepositoryList
+3. Profile
+
+Display profile information such as profile image, bio, username, display name, repository number, post number and friends number.
+Post list or repository list will be placed below this component depending on user presses repository number or post number.
+User can click friends number and FriendList will pops up.
+
+4. ProfileSettings
+
+Editing user's information.  
+User can edit profile image, bio, username, display name, email and password.
+Also, user can edit visibility of account.
+User can leave ReJourN service if he/she want.
+
+5. RepositoryList
 
 Viewing `user`'s repository list.  
 `user` can be user him/herself or friends or someone else.  
@@ -63,14 +76,14 @@ User can see `user`'s profile on the top of the page and `user`s repository belo
 User can click repository to redirect repository detail page.  
 If user is the owner of `user` account, user can click + button to create repository.  
 
-5. RepostiroyDetail
+6. RepostiroyDetail
 
 Viewing detailed part of repository.  
 User can watch repository's name, travel period, place and collaborators.  
 There would be Group, Mine, Settings button.  
 Each button chages tab to Group/Mine/Settings.  
 
-6. RepositoryCreate 
+7. RepositoryCreate 
 
 Creating repository.  
 User can select repository name, travel period, place and collaborators.  
@@ -78,7 +91,7 @@ User can invite collaborators by clicking add collaborator button to pops up Add
 There is validation check for repository name, travel period.  
 Redirect to RepositoryDetail if confirm create.
 
-7. RepositorySettings
+8. RepositorySettings
 
 Editing repository information.  
 User can edit repository name, travel period, place and collaborators.  
@@ -90,12 +103,15 @@ User can leave repository if he/she is collaborator of the repository.
 
 1. SignUp
 
-User can sign up with email, password, username, full name.  
+User can sign up with email, password, username, profile image, display name and bio.  
 Username cannot be duplicated to other user.  
-User confirm form with validation check.  
+User must confirm form with validation check.  
 If user success to sign up, user redirect immediately to main page of account.  
 
 2. FriendList
+
+List of friends component.
+When user clicks friends number in profile, this will be pop-up.
 
 3. AddCollaborators
 
@@ -105,15 +121,15 @@ Easily delete or add collaborator list by searching and clicking.
 
 #### Component
 
-1. Sidebar (to be refactored to features folder?)
+1. Friend
 
-2. Friend
+This component represent a user's friend's profile summary.
+It has username, display name and profile picture.
+If user click this component, user will be redirected to main page of the friend.
 
-3. Post
+2. Repository
 
-4. Repository
-
-Repository representation component for specific `repository` data.  
+This component represent a repository summary.  
 It has repository name, travel period, and collaborator `username`s.  
 Rendered by RepositoryList.  
 
