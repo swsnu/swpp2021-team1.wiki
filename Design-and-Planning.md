@@ -192,7 +192,7 @@ Label | Creating labels and attaching labels to photos / Providing short flip co
 Route | Using external map API / Providing drag&drop route editor for travel plan / Route presentation **Challenging** | 5 | 4 |  
 Fork | Fork other repo’s route | 3 | 4 |  
 Feed | Feed content | 4 | 5 |  
-Search | ExploreTab for searching others’ posts and repositores | 4 | 5 |  
+Search | ExploreTab for searching others’ posts and repositories | 4 | 5 |  
 | |front: ExploreTab, Search back:/api/explore
 Notification | Managing notifications | 4 | 5 |  
 | |front:NoticeList(sending, approving) back:/api/notifications
