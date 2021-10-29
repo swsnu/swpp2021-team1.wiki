@@ -208,8 +208,7 @@ _Note_|FrontEnd : Label(list, detail), Place(list, detail) & BackEnd : /api/labe
 _Note_|FrontEnd : ExploreTab, Search & BackEnd : /api/explore
 **Notification**| Managing notifications | 4 | 5 |  
 _Note_|FrontEnd : NoticeList(sending, approving) & BackEnd : /api/notifications
-**Wrap-up**| Design, Testing, Report, Presentation | - | 1~5 |  
- 
+**Wrap-up**| Design, Testing, Report, Presentation | - | 1~5 |
 
 
 ## Testing Plan
