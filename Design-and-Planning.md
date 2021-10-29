@@ -186,28 +186,28 @@ Rendered by RepositoryList.
 Field | Features | Difficulties | Sprint | Assignee
 -- | -- | -- | -- | --
 Main(Profile | Redirect to user’s main page when logged in | 3 | 2 | 송수빈, 이유나
-| |front:Profile page back:/api/users/
-Sign Up | Sign up | 2 | 2 | 송수빈, 이유나
-Sign In | Sign in | 2 | 2 | 김도현, 김진영
+| |FrontEnd : Profile(main, settings), Friends & BackEnd : /api/users/, /api/users/:username/friends
+Sign Up | Sign up | 2 | 2 | 김진영, 이유나
+Sign In | Sign in | 2 | 2 | 김도현, 송수빈
 Repository | Managing repository create, list, detail part | 3 | 2 | 김도현,김진영
-| |front:Repository page(create, list, detail) back:/api/repositories
+| |FrontEnd : Repository page(create, list, detail, setting) & BackEnd : /api/repositories
 Post | Managing post create, list, detail part | 4 | 3 |  
-| |front:Post page(create, list, detail) back:/api/posts
+| |FrontEnd : Post page(create, list, detail) & BackEnd : /api/posts
 Photos | Uploading, saving, loading photos(optional: editing photo) | 5 | 3 |  
-| |front:PhotoList, FocusedPhoto back:/api/photos
+| |FrontEnd : PhotoList, FocusedPhoto & BackEnd : /api/photos
 Discussion | Managing discussion create, list detail part | 3 | 3 |  
-| |front:Detail page(create, list, detail) back:/api/discussions
+| |FrontEnd : Detail page(create, list, detail) & BackEnd :/api/discussions
 Comment | Managing comment for both posts and discussions / Managing ‘Likes’ | 2 | 3 |  
-| |front:Comment(create, list), Likes(do, undo, counts) back:/api/comments/
+| |FrontEnd : Comment(create, list), Likes(do, undo, counts) & BackEnd : /api/comments/
 Label | Creating labels and attaching labels to photos / Providing short flip comment for each photos | 5 | 4 |  
-| |front:LabelList, LabelDetail, PlaceList, PlaceDetail back:/api/labels/mine, /api/labels/places
+| |FrontEnd : Label(list, detail), Place(list, detail) & BackEnd : /api/labels/mine, /api/labels/places
 Route | Using external map API / Providing drag&drop route editor for travel plan / Route presentation **Challenging** | 5 | 4 |  
 Fork | Fork other repo’s route | 3 | 4 |  
 Feed | Feed content | 4 | 5 |  
 Search | ExploreTab for searching others’ posts and repositories | 4 | 5 |  
-| |front: ExploreTab, Search back:/api/explore
+| |FrontEnd : ExploreTab, Search & BackEnd : /api/explore
 Notification | Managing notifications | 4 | 5 |  
-| |front:NoticeList(sending, approving) back:/api/notifications
+| |FrontEnd : NoticeList(sending, approving) & BackEnd : /api/notifications
 Wrap-up | Design, Testing, Report, Presentation | - | 1~5 |  
  
 
