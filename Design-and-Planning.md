@@ -165,8 +165,8 @@ Rendered by RepositoryList.
 ### Axios Design
 - [View Detail](https://app.moqups.com/efVsXIPkglTpgBq1CCzBp14jq9iHxK93/view/page/ad64222d5)
 
-![Axios Diagram](https://i.imgur.com/fRoovFb.png)
-> Screenshot last updated on 10/30 Sat
+![Axios Diagram](https://i.imgur.com/qegATtX.png)
+> Screenshot last updated on 10/30 Sat 11:39 AM
 
 ### States
 |Model|State|Description|
