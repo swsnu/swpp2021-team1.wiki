@@ -10,6 +10,8 @@
   
 ## System Architecture  
 
+![image](https://user-images.githubusercontent.com/62324495/139525315-2f090be4-1e0a-48bc-b82d-6f82d0104b35.png)
+
 ## Backend
 
 ### Model ER-Diagram
