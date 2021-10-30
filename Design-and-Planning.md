@@ -57,19 +57,19 @@ url | method | parameter | result
 
 #### status code
 
- * 200 : GET 요청에 대한 정상적인 응답.
- * 201 : PUT, POST 요청에 대한 정상적인 데이터 수정/추가.
- * 202 : DELETE 요청에 대한 정상적인 데이터 삭제.
- * 204 : GET /api/token/ 에 대한 정상적인 응답.
- * 400 ( HttpResponseBadRequest() ) : 요청에 포함된 데이터에 꼭 필요한 속성이 존재하지 않는 경우에 대한 응답.
- * 401 ( HttpResponseNotLoggedIn() ) : 로그인이 필요한 요청을 로그인하지 않은 상태에서 보냈을 때의 응답.
- * 403 ( HttpResponseNoPermission() ) : 권한이 없는 요청에 대한 응답.
- * 404 ( HttpResponseNotExist() ) : GET 요청에 알맞은 데이터가 존재하지 않을 경우에 대한 응답.
- * 405 ( HttpResponseNotAllowed() ) : 허용되지 않는 method 요청에 대한 응답.
- * 410 ( HttpResponseInvalidInput() ) : POST 또는 PUT 요청과 함께 전달된 json에 사용 불가능한 값이 포함되어 있을 때의 응답.
- * 411 ( HttpResponseAlreadyProcessed() ): 동시성 문제로 인해 해당 요청이 이미 수행되었을 때의 응답.
+ * 200 : Normal response for GET request.
+ * 201 : Normal data add / modify for PUT, POST request.
+ * 202 : Normal data delete for DELETE request.
+ * 204 : Normal response for GET /api/token/.
+ * 400 ( HttpResponseBadRequest() ) : When essential attribute does not exist in request data.
+ * 401 ( HttpResponseNotLoggedIn() ) : When a not logged-in client requests for log-in needed service.
+ * 403 ( HttpResponseNoPermission() ) : Response for requests that has no permission.
+ * 404 ( HttpResponseNotExist() ) : When appropriate data for the request does not exist.
+ * 405 ( HttpResponseNotAllowed() ) : Response for not allowed methods.
+ * 410 ( HttpResponseInvalidInput() ) : When data with POST / PUT request include an invalid value.
+ * 411 ( HttpResponseAlreadyProcessed() ) : When the request is already operated because of concurrency problem.
 
-status_code 우선순위: 405 > 401 > 403 > 404 > 400 > 410 > 411
+status_code priority : 405 > 401 > 403 > 404 > 400 > 410 > 411
 
 ## Frontend
 
