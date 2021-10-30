@@ -140,7 +140,7 @@ Rendered by RepositoryList.
 ## Services
 
 ### Axios Design
-- [Link](https://app.moqups.com/efVsXIPkglTpgBq1CCzBp14jq9iHxK93/view/page/ad64222d5)
+- [View Detail](https://app.moqups.com/efVsXIPkglTpgBq1CCzBp14jq9iHxK93/view/page/ad64222d5)
 
 ![Axios Diagram](https://i.imgur.com/fRoovFb.png)
 > Screenshot last updated on 10/30 Sat
