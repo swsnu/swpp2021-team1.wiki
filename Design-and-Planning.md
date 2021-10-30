@@ -140,9 +140,6 @@ Rendered by RepositoryList.
 ## Services
 
 ### Axios Design
-- [Axios Diagram: Moqup](https://app.moqups.com/efVsXIPkglTpgBq1CCzBp14jq9iHxK93/view/page/ad64222d5)
-
-- Image
 ![Axios Diagram](https://i.imgur.com/fRoovFb.png)
 
 ### States
