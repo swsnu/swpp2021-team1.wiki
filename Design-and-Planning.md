@@ -24,7 +24,7 @@
 #### table
 
 url | method | parameter | result
-|---|:---:|---|---|
+|:---|:---:|:---:|:---:|
 /api/token/ | GET | - | -
 /api/session/| GET | - | { username, bio, profile_picture?, visibility, real_name, email }
 /api/signin/ | POST | { username, password } | { username, bio, profile_picture?, visibility, real_name, email }
