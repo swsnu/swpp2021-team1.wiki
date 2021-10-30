@@ -21,6 +21,7 @@
 
 ### API
 
+#### table
 
 url | method | parameter | result
 -- | -- | -- | --
@@ -33,7 +34,7 @@ url | method | parameter | result
 | | PUT | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 | | GET | - | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) }
 /api/users/\<str:username\>/friends/ | GET | - | list( { username, profile_picture?, bio } )
-/api/users/\<str:username\>/friends/\<str:username\>/  | POST | - | -
+/api/users/\<str:username\>/<\br>friends/\<str:username\>/  | POST | - | -
 | | DELETE | - | -
 /api/repositories/ | POST | { repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username } ) } |  { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | /api/repositories/?username={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
@@ -44,6 +45,8 @@ url | method | parameter | result
 | /api/repositories/\<int:repo_id\>/collaborators/ | GET | - | list( { username, profile_image?, bio } )
 | | POST | list ( { username } ) | - 
 | /api/repositories/\<int:repo_id\>/collaborators/\<str:username\>/ | DELETE | - | - 
+
+#### status code
 
  * 200 : GET 요청에 대한 정상적인 응답.
  * 201 : PUT, POST 요청에 대한 정상적인 데이터 수정/추가.
