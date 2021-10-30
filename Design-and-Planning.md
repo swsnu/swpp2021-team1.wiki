@@ -80,7 +80,9 @@ User can sign up if he/she doesn't have account by clicking Sign Up button.
 
 2. `Sidebar`
 
-# 수빈아 이것만 좀 채워줘.
+The sidebar offers navigation between pages. The user can move to posts, repositories, explore, notifications via the sidebar menu.
+At the bottom of the sidebar, it shows the current logged-in user's full name and their profile picture in a small area. The sidebar saves the login session here, and therefore works as a global session manager for the app.
+When clicking on the user info, a dropdown menu containing 'Settings' and 'Sign out' shows up. By clicking on 'Settings', the user can move to the Account Settings page. Also, they can sign out of the app by clicking on 'Sign out'.
 
 3. `Profile`
 
