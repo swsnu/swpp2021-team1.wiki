@@ -13,6 +13,9 @@
 ## Backend
 
 ### Model ER-Diagram
+[View Detail] (https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/aebb67364)
+
+
 
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
