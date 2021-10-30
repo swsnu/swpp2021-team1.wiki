@@ -13,7 +13,7 @@
 ## Backend
 
 ### Model ER-Diagram
-[View Detail] (https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/aebb67364)
+[View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/aebb67364)
 
 
 
