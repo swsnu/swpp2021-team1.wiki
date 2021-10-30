@@ -179,7 +179,7 @@ Rendered by RepositoryList.
 ![Sign In Page](https://i.imgur.com/bu4XqRH.png)
 
 ### Sign Up Page (`/signin` - popup)
-[Sign Up Page](https://i.imgur.com/7QPMsSV.png)
+![Sign Up Page](https://i.imgur.com/7QPMsSV.png)
 
 ### User Main Page (`/main/:user`)
 
