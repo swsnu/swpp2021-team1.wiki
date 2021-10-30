@@ -12,6 +12,10 @@
 
 ![image](https://user-images.githubusercontent.com/62324495/139525315-2f090be4-1e0a-48bc-b82d-6f82d0104b35.png)
 
+ * client-server pattern : proxy를 통한 frontend와 backend의 통신이 client-server pattern을 따르고 있음.
+ * MVT pattern : django model이 데이터베이스(SQLite)의 스키마를 정해주고, django view가 정보 처리 역할을 함. template에 해당하는 역할은 frontend가 전체적으로 맡아줌. 이렇게 MVT pattern을 따르고 있음.
+ * Flux pattern : Redux가 상태 갱신과 관리 역할을 하여 frontend 내부의 구현이 Flux pattern을 따르고 있음.
+
 ## Backend
 
 ### Model ER-Diagram
