@@ -210,6 +210,7 @@ Rendered by RepositoryList.
 ![User Main Page](https://i.imgur.com/Chd7oN0.png)
 
 ### User Setting Page (`/main/:user/settings`)
+![Userr Setting Page](https://i.imgur.com/1Rwxd9z.png)
 
 ### User Repository List Page (`/main/:user/repos`)
 ![User Repository List Page](https://i.imgur.com/sighWi6.png)
