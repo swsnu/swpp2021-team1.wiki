@@ -207,10 +207,12 @@ Rendered by RepositoryList.
 ![Sign Up Page](https://i.imgur.com/7QPMsSV.png)
 
 ### User Main Page (`/main/:user`)
+![User Main Page](https://i.imgur.com/Chd7oN0.png)
 
 ### User Setting Page (`/main/:user/settings`)
 
 ### User Repository List Page (`/main/:user/repos`)
+![User Repository List Page](https://i.imgur.com/sighWi6.png)
 
 ## Implementation Plan
 
