@@ -17,6 +17,8 @@
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
 
+![Django Model Diagram] (https://imgur.com/a/AdnTRwp.png)
+
 ### API
 url | method | parameter | result
 -- | -- | -- | --
