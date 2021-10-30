@@ -1,1 +1,0 @@
-/Users/yuna/Downloads/ReJourN_UserInterface.pdf
