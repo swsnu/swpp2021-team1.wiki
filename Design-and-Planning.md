@@ -176,8 +176,10 @@ Rendered by RepositoryList.
 ## Views
 
 ### Sign In Page (`/signin`)
+![Sign In Page](https://i.imgur.com/bu4XqRH.png)
 
 ### Sign Up Page (`/signin` - popup)
+[Sign Up Page](https://i.imgur.com/7QPMsSV.png)
 
 ### User Main Page (`/main/:user`)
 
