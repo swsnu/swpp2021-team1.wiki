@@ -24,7 +24,7 @@
 #### table
 
 url | method | parameter | result
--- | -- | -- | --
+-- |: -- :| -- | --
 /api/token/ | GET | - | -
 /api/session/| GET | - | { username, bio, profile_picture?, visibility, real_name, email }
 /api/signin/ | POST | { username, password } | { username, bio, profile_picture?, visibility, real_name, email }
@@ -42,9 +42,9 @@ url | method | parameter | result
 /api/repositories/\<int:repo_id\>/ | GET | - | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | | DELETE | - | -
 | | PUT | { repo_name, owner, travel_start_date, travel_end_date, visibility } | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators, profile_picture?, bio } ) }
-| /api/repositories/<br/>\<int:repo_id\>/collaborators/ |: GET :| - | list( { username, profile_image?, bio } )
+| /api/repositories/<br/>\<int:repo_id\>/collaborators/ | GET | - | list( { username, profile_image?, bio } )
 | | POST | list ( { username } ) | - 
-| /api/repositories/\<int:repo_id\>/<br/>collaborators/\<str:username\>/ |: DELETE :| - | - 
+| /api/repositories/\<int:repo_id\>/<br/>collaborators/\<str:username\>/ | DELETE | - | - 
 
 #### status code
 
