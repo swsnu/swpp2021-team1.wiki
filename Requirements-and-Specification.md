@@ -2,8 +2,6 @@
 
 **Requirements and Specification Document**
 
-**10/15/2021, Version 1.0**
-
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
 - Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story.
