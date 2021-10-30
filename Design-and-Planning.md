@@ -30,21 +30,21 @@ url | method | parameter | result
 /api/signin/ | POST | { username, password } | { username, bio, profile_picture?, visibility, real_name, email }
 /api/signout/ | GET | - | -
 /api/users/ | POST | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
-/api/users/\<str:username\>/ | DELETE | - | -
+/api/users/:username/ | DELETE | - | -
 | | PUT | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 | | GET | - | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) }
-/api/users/\<str:username\>/friends/ | GET | - | list( { username, profile_picture?, bio } )
-/api/users/\<str:username\>/<br/>friends/\<str:username\>/  | POST | - | -
+/api/users/:username/friends/ | GET | - | list( { username, profile_picture?, bio } )
+/api/users/:username/<br/>friends/:username/  | POST | - | -
 | | DELETE | - | -
 /api/repositories/ | POST | { repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username } ) } |  { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | /api/repositories/<br/>?username={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
 | /api/repositories/<br/>?owner={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
-/api/repositories/\<int:repo_id\>/ | GET | - | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
+/api/repositories/:repo_id/ | GET | - | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | | DELETE | - | -
 | | PUT | { repo_name, owner, travel_start_date, travel_end_date, visibility } | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators, profile_picture?, bio } ) }
-| /api/repositories/<br/>\<int:repo_id\>/collaborators/ | GET | - | list( { username, profile_image?, bio } )
+| /api/repositories/<br/>:repo_id/collaborators/ | GET | - | list( { username, profile_image?, bio } )
 | | POST | list ( { username } ) | - 
-| /api/repositories/\<int:repo_id\>/<br/>collaborators/\<str:username\>/ | DELETE | - | - 
+| /api/repositories/:repo_id/<br/>collaborators/:username/ | DELETE | - | - 
 
 #### status code
 
