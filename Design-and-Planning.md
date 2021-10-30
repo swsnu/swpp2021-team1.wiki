@@ -34,7 +34,7 @@ url | method | parameter | result
 | | PUT | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 | | GET | - | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) }
 /api/users/\<str:username\>/friends/ | GET | - | list( { username, profile_picture?, bio } )
-/api/users/\<str:username\>/<\br>friends/\<str:username\>/  | POST | - | -
+/api/users/\<str:username\>/<br/>friends/\<str:username\>/  | POST | - | -
 | | DELETE | - | -
 /api/repositories/ | POST | { repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username } ) } |  { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | /api/repositories/?username={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
