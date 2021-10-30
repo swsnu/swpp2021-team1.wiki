@@ -49,30 +49,30 @@ url | method | parameter | result
 
 #### Container
 
-1. SignIn
+1. `SignIn`
 
 Sign in to access ReJourN service.  
 User should confirm email and password to sign in.  
 User can sign up if he/she doesn't have account by clicking Sign Up button.  
 
-2. Sidebar
+2. `Sidebar`
 
 # 수빈아 이것만 좀 채워줘.
 
-3. Profile
+3. `Profile`
 
 Display profile information such as profile image, bio, username, display name, repository number, post number and friends number.
 Post list or repository list will be placed below this component depending on user presses repository number or post number.
 User can click friends number and FriendList will pops up.
 
-4. ProfileSettings
+4. `ProfileSettings`
 
 Editing user's information.  
 User can edit profile image, bio, username, display name, email and password.
 Also, user can edit visibility of account.
 User can leave ReJourN service if he/she want.
 
-5. RepositoryList
+5. `RepositoryList`
 
 Viewing `user`'s repository list.  
 `user` can be user him/herself or friends or someone else.  
@@ -80,14 +80,14 @@ User can see `user`'s profile on the top of the page and `user`s repository belo
 User can click repository to redirect repository detail page.  
 If user is the owner of `user` account, user can click + button to create repository.  
 
-6. RepostiroyDetail
+6. `RepositoryDetail`
 
 Viewing detailed part of repository.  
 User can watch repository's name, travel period, place and collaborators.  
 There would be Group, Mine, Settings button.  
 Each button chages tab to Group/Mine/Settings.  
 
-7. RepositoryCreate 
+7. `RepositoryCreate`
 
 Creating repository.  
 User can select repository name, travel period, place and collaborators.  
@@ -95,7 +95,7 @@ User can invite collaborators by clicking add collaborator button to pops up Add
 There is validation check for repository name, travel period.  
 Redirect to RepositoryDetail if confirm create.
 
-8. RepositorySettings
+8. `RepositorySettings`
 
 Editing repository information.  
 User can edit repository name, travel period, place and collaborators.  
@@ -105,19 +105,19 @@ User can leave repository if he/she is collaborator of the repository.
 
 #### PopUp
 
-1. SignUp
+1. `SignUp`
 
 User can sign up with email, password, username, profile image, display name and bio.  
 Username cannot be duplicated to other user.  
 User must confirm form with validation check.  
 If user success to sign up, user redirect immediately to main page of account.  
 
-2. FriendList
+2. `FriendList`
 
 List of friends component.
 When user clicks friends number in profile, this will be pop-up.
 
-3. AddCollaborators
+3. `AddCollaborators`
 
 Pop up for Adding collaborators.  
 User can search their friend by `username` to invite repository.  
@@ -125,13 +125,13 @@ Easily delete or add collaborator list by searching and clicking.
 
 #### Component
 
-1. Friend
+1. `Friend`
 
 This component represent a user's friend's profile summary.
 It has username, display name and profile picture.
 If user click this component, user will be redirected to main page of the friend.
 
-2. Repository
+2. `Repository`
 
 This component represent a repository summary.  
 It has repository name, travel period, and collaborator `username`s.  
