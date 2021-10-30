@@ -24,37 +24,37 @@
 
 url | method | parameter | result
 -- | -- | -- | --
-/api/token/ | GET | - | 쿠키의 'csrftoken' 속성 값에 csrf token 값이 저장됨.
-/api/session/| GET | - | 해당 session이 로그인 상태일 때 -> { username : string(max_length=150), bio : string(max_length=500), profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string(max_length=150), email : string } / 해당 session이 로그인 상태가 아닐 때 -> 401 response
-/api/signin/ | POST | { username : string(max_length=150), password : string } | { username : string(max_length=150), bio : string(max_length=500), profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string(max_length=150), email : string }
+/api/token/ | GET | - | -
+/api/session/| GET | - | { username, bio, profile_picture?, visibility, real_name, email }
+/api/signin/ | POST | { username, password } | { username, bio, profile_picture?, visibility, real_name, email }
 /api/signout/ | GET | - | -
-/api/users/ | POST | { username : string(max_length=150), bio : string(max_length=500), profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string(max_length=150), email : string, password : string } | { username : string, bio : string, profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string, email : string }
+/api/users/ | POST | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 /api/users/\<str:username\>/ | DELETE | - | -
-| | PUT | { username : string(max_length=150), bio : string(max_length=500), profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string(max_length=150), email : string, password : string } | { username : string, bio : string, profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name : string, email : string}
-| | GET | - | User 본인 여부, Public, Friends, Private에 따른 정보만 선별해서 담은 User -> { username : string, bio : string, profile_picture? : string, visibility : enum(public:0, friends_only:1, private:2), real_name? : string, email? : string, friends? : list( { username : string, profile_picture? : string, bio : string } ) }
-/api/users/\<str:username\>/friends/ | GET | - | User 본인이거나, 공개 범위가 Public이거나, 공개 범위가  Friends이고 본인이 friend일 때 -> list( { username : string, profile_picture? : string, bio : string } ) / 공개 범위가 Friends이고 본인이 friend가 아닐 때, 공개 범위가 friend일 때 -> 403 response
+| | PUT | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
+| | GET | - | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) }
+/api/users/\<str:username\>/friends/ | GET | - | list( { username, profile_picture?, bio } )
 /api/users/\<str:username\>/friends/\<str:username\>/  | POST | - | -
 | | DELETE | - | -
-/api/repositories/ | POST | { repo_name : string(max_length=120), owner : string(max_length=150), travel_start_date : string("{년도}-{월}-{일}"), travel_end_date : string("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2), collaborators : list( { username : string(max_length=150) }) } |  { repo_id : int, repo_name : string, owner : string, travel_start_date : string("{년도}-{월}-{일}"), travel_end_date : string("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2), collaborators : list( { username : string, profile_picture? : string, bio : string } ) }
-| /api/repositories/?username={username} | GET | - | Collaborators 여부, 공개 범위에 따라 공개 가능한 repository만 담은 특정 user의 Repository list -> list( { repo_id : int, repo_name : string, owner : string, travel_start_date : string("{년도}-{월}-{일}"), travel_end_date : string("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2), collaborators : list( { username : string, profile_picture? : string, bio : string } ) )
-| /api/repositories/?owner={username} | GET | - | Collaborators 여부, 공개 범위에 따라 공개 가능한 repository만 담은 특정 user가 owner인 Repository list -> list( { repo_id : int, repo_name : string, owner : string, travel_start_date : ("{년도}-{월}-{일}"), travel_end_date : ("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2), collaborators : list( { username : string, profile_picture? : string, bio : string } ) )
-/api/repositories/\<int:repo_id\>/ | GET | - | user가 Collaborators인 경우, 공개 범위가 Public인 경우, 공개 범위가 Friends이고 user가 friend인 경우 -> { repo_id : int, repo_name : string, owner : string, travel_start_date : string("{년도}-{월}-{일}"), travel_end_date : string("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2), collaborators : list( { username : string(max_length=150), profile_picture? : string, bio : string } ) } / 공개 범위가 Friends이고 user가 friend가 아닌 경우, 공개 범위가 Private인 경우 -> 403 response
+/api/repositories/ | POST | { repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username } ) } |  { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
+| /api/repositories/?username={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
+| /api/repositories/?owner={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
+/api/repositories/\<int:repo_id\>/ | GET | - | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | | DELETE | - | -
-| | PUT | { repo_name : string(max_length=120), owner : string(max_length=150), string("{년도}-{월}-{일}"), travel_end_date : string("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2) } | { repo_id: int, repo_name : string(max_length=120), owner : string(max_length=150), string("{년도}-{월}-{일}"), travel_end_date : string("{년도}-{월}-{일}"), visibility : enum(public:0, friends_only:1, private:2), collaborators : list( { username : string(max_length=150), profile_picture? : string, bio : string } ) }
-| /api/repositories/\<int:repo_id\>/collaborators/ | GET | - | user가 Collaborators인 경우, 공개 범위가 Public인 경우, 공개 범위가 Friends이고 user가 friend인 경우 -> list( { username : string, profile_image? : string, bio : string } ) / 공개 범위가 Friends이고 유저가 friend가 아닌 경우, 공개 범위가 Private인 경우 -> 403 response
-| | POST | list ( { username : string(max_length=150) } ) | 초대 가능한 경우 -> - , user가 해당 repository의 collaborator가 아니어서 초대 불가능한 경우 -> 403 response
-| /api/repositories/\<int:repo_id\>/collaborators/\<str:username\>/ | DELETE | - | 본인인 경우: - , 본인이 아닌 경우: 403 response
+| | PUT | { repo_name, owner, travel_start_date, travel_end_date, visibility } | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators, profile_picture?, bio } ) }
+| /api/repositories/\<int:repo_id\>/collaborators/ | GET | - | list( { username, profile_image?, bio } )
+| | POST | list ( { username } ) | - 
+| /api/repositories/\<int:repo_id\>/collaborators/\<str:username\>/ | DELETE | - | - 
 
  * 200 : GET 요청에 대한 정상적인 응답.
  * 201 : PUT, POST 요청에 대한 정상적인 데이터 수정/추가.
  * 202 : DELETE 요청에 대한 정상적인 데이터 삭제.
  * 204 : GET /api/token/ 에 대한 정상적인 응답.
  * 400 ( HttpResponseBadRequest() ) : 요청에 포함된 데이터에 꼭 필요한 속성이 존재하지 않는 경우에 대한 응답.
- * 401 ( HttpResponseNotLoggedIn() ) : 로그인이 필요한 요청을 로그인하지 않은 상태에서 보냈을 때의 응답. 대부분의 비로그인 상태의 GET 요청은 이에 해당하지 않고, 비로그인 상태의 PUT, DELETE, POST 등이 이에 해당함.
- * 403 ( HttpResponseNoPermission() ) : 권한이 없는 요청에 대한 응답. 로그인은 되어 있지만, 해당 계정이 데이터 열람 / 데이터 삭제 / 데이터 수정 / 데이터 추가를 할 권한이 없을 때에 해당함.
- * 404 ( HttpResponseNotExist() ) : GET 요청에 알맞은 데이터가 존재하지 않을 경우에 대한 응답. 주로 URL에 <int: id>가 포함되어 있는데 그에 해당하는 id가 존재하지 않을 경우에 해당함. 쿼리 스트링 (?owner={username} 같은 것) 으로 특정 쿼리에 대한 검색을 요청할 때 결과가 존재하지 않는 경우는 빈 결과로 응답할 뿐, 404 응답 코드를 보내지 않음.
- * 405 ( HttpResponseNotAllowed( 허용하는 METHOD 리스트 ) ) : 허용되지 않는 method 요청에 대한 응답.
- * 410 ( HttpResponseInvalidInput( ) ) : POST 또는 PUT 요청과 함께 전달된 json에 사용 불가능한 값이 포함되어 있을 때의 응답. 속성의 자료형 / 형식이 맞지 않거나 존재하지 않는 객체를 가리키는 정보 (username, repo_id 등등)가 속성으로 포함되어 있을 때에 해당함.
+ * 401 ( HttpResponseNotLoggedIn() ) : 로그인이 필요한 요청을 로그인하지 않은 상태에서 보냈을 때의 응답.
+ * 403 ( HttpResponseNoPermission() ) : 권한이 없는 요청에 대한 응답.
+ * 404 ( HttpResponseNotExist() ) : GET 요청에 알맞은 데이터가 존재하지 않을 경우에 대한 응답.
+ * 405 ( HttpResponseNotAllowed() ) : 허용되지 않는 method 요청에 대한 응답.
+ * 410 ( HttpResponseInvalidInput() ) : POST 또는 PUT 요청과 함께 전달된 json에 사용 불가능한 값이 포함되어 있을 때의 응답.
  * 411 ( HttpResponseAlreadyProcessed() ): 동시성 문제로 인해 해당 요청이 이미 수행되었을 때의 응답.
 
 status_code 우선순위: 405 > 401 > 403 > 404 > 400 > 410 > 411
