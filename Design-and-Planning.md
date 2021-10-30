@@ -175,15 +175,15 @@ Rendered by RepositoryList.
 
 ## Views
 
-### Sign In Page (/signin)
+### Sign In Page (`/signin`)
 
-### Sign Up Page (/signin - popup)
+### Sign Up Page (`/signin` - popup)
 
-### User Main Page (/main/:user)
+### User Main Page (`/main/:user`)
 
-### User Setting Page (/main/:user/settings)
+### User Setting Page (`/main/:user/settings`)
 
-### User Repository List Page (/main/:user/repos)
+### User Repository List Page (`/main/:user/repos`)
 
 ## Implementation Plan
 
