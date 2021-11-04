@@ -9,9 +9,14 @@ Location: @105, SNU Building 302
  3. Q&A Session ( 3 min, 2 people )
 
 ## Introduction
-
- 
-
+ 1. Brief description of our service
+ - 
+ 2. How we are working
+ -
+ 3. Implementation timeline 
+ -
+ 4. Current features
+ -
 ## Live Demo
 
 
