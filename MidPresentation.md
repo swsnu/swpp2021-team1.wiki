@@ -19,5 +19,7 @@ Location: @105, SNU Building 302
 ## Schedule to Prepare
  
  11/10 ~ 7 pm Implementation Feedback
+
  11/10 7 pm ~ 11 pm Making Presentation Materials
+
  11/11 11 am ~ 13 pm Final Preparation & Rehearsal
