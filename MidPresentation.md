@@ -14,13 +14,9 @@ Location: @105, SNU Building 302
  - Who we are, our service name
  1. Brief description of our service ( 45 seconds )
  - 'Project Abstract' part of 'Requirements and Specification' document
- 2. How we are working ( 1 minute )
- - Task assignment and feedback
- - Zoom meeting twice a week
- - Offline coding as a group once a sprint
- 3. Implementation timeline ( 30 seconds )
+ 2. Implementation timeline ( 45 seconds )
  - What we did and what we will do in order
- 4. Current features ( 30 seconds )
+ 3. Current features ( 45 seconds )
  - Already implemented features with UI views
 ## Live Demo
 ### Would show how our service operates with fake users and fake repositories.
