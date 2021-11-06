@@ -43,8 +43,8 @@ url | method | parameter | result
 | | PUT | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 | | GET | - | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) }
 /api/users/:username/friends/ | GET | - | list( { username, profile_picture?, bio } )
-/api/users/:username/<br/>friends/:username/  | POST | - | -
-| | DELETE | - | -
+/api/users/:username/<br/>friends/:username/  | POST | - | list( { username, profile_picture?, bio } )
+| | DELETE | - | list( { username, profile_picture?, bio } )
 /api/repositories/ | POST | { repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username } ) } |  { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) }
 | /api/repositories/<br/>?username={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
 | /api/repositories/<br/>?owner={username} | GET | - | list( { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators : list( { username, profile_picture?, bio } ) )
@@ -52,8 +52,8 @@ url | method | parameter | result
 | | DELETE | - | -
 | | PUT | { repo_name, owner, travel_start_date, travel_end_date, visibility } | { repo_id, repo_name, owner, travel_start_date, travel_end_date, visibility, collaborators, profile_picture?, bio } ) }
 | /api/repositories/<br/>:repo_id/collaborators/ | GET | - | list( { username, profile_image?, bio } )
-| | POST | list ( { username } ) | - 
-| /api/repositories/:repo_id/<br/>collaborators/:username/ | DELETE | - | - 
+| | POST | list ( { username } ) | list( { username, profile_image?, bio } )
+| /api/repositories/:repo_id/<br/>collaborators/:username/ | DELETE | - | list( { username, profile_image?, bio } )
 
 #### status code
 
