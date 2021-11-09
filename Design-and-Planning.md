@@ -38,9 +38,9 @@ url | method | parameter | result
 /api/session/| GET | - | { username, bio, profile_picture?, visibility, real_name, email }
 /api/signin/ | POST | { username, password } | { username, bio, profile_picture?, visibility, real_name, email }
 /api/signout/ | GET | - | -
-/api/users/ | POST | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
+/api/users/ | POST | { username, bio, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 /api/users/:username/ | DELETE | - | -
-| | PUT | { username, bio, profile_picture?, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
+| | PUT | { username, bio, visibility, real_name, email, password } | { username, bio, profile_picture?, visibility, real_name, email }
 | | GET | - | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) }
 /api/users/:username/friends/ | GET | - | list( { username, profile_picture?, bio } )
 /api/users/:username/<br/>friends/:username/  | POST | - | list( { username, profile_picture?, bio } )
