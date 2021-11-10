@@ -14,10 +14,10 @@ Location: @105, SNU Building 302
  - Who we are, our service name
  1. Brief description of our service ( 35 seconds )
  - 'Project Abstract' part of 'Requirements and Specification' document (vs well-known SNS, vs travel service)
- 2. Description about repository and post. ( 25 seconds )
- - 'What is repository?' & 'How to make post with it'
- 3. Current features ( 20 seconds )
- - Already implemented features with UI views
+ 2. General service flow. ( 40 seconds )
+ - Be sure to explain 'What is repository?' & 'How to make post with it' (at least)
+ 3. Current features ( 10 seconds )
+ - Already implemented features.
 ## Live Demo ( < 210 seconds )
 ### Would show how our service operates with fake users and fake repositories.
  1. Add collaborator to repository (repository is already made & repository was private). ( 40 seconds )
