@@ -8,25 +8,25 @@ Location: @105, SNU Building 302
  2. Live Demo ( 5 min, 1 person )
  3. Q&A Session ( 3 min, all )
 
-## Introduction
+## Introduction ( < 90 seconds )
 ### Would explain while showing the presentation material.
- 0. Intro ( 15 seconds )
+ 0. Intro ( 5 seconds )
  - Who we are, our service name
- 1. Brief description of our service ( 45 seconds )
- - 'Project Abstract' part of 'Requirements and Specification' document
- 2. Implementation timeline ( 45 seconds )
- - What we did and what we will do in order
- 3. Current features ( 45 seconds )
+ 1. Brief description of our service ( 35 seconds )
+ - 'Project Abstract' part of 'Requirements and Specification' document (vs well-known SNS, vs travel service)
+ 2. Description about repository and post. ( 25 seconds )
+ - 'What is repository?' & 'How to make post with it'
+ 3. Current features ( 20 seconds )
  - Already implemented features with UI views
-## Live Demo
+## Live Demo ( < 210 seconds )
 ### Would show how our service operates with fake users and fake repositories.
- 1. Sign up and sign in ( 30 seconds )
- 2. Be friends with other user ( 30 seconds )
- 3. Get a look around the repository and leave a comment and likes ( 1 minute )
- 4. Make a repository ( 30 seconds )
- 5. Upload a photo ( 1 minute )
- 6. Upload a post ( 1 minute )
- 7. Check the statistics of own repository and other repository ( 30 seconds )
+ 1. Add collaborator to repository (repository is already made & repository was private). ( 40 seconds )
+ 2. Upload photos to repository. ( 20 seconds )
+ 3. Memo on photos. ( 10 seconds )
+ 4. Upload post to repository. ( 60 seconds )
+ 5. Hanging around repository and main page. (Find uploaded post) ( 20 seconds )
+ 6. Comment on the post. ( 20 seconds )
+ 7. Make discussion on the repository. ( 30 seconds, flexible )
 
 ## Q&A
 ### The one who can answer will answer immediately.
