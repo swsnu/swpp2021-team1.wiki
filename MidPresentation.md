@@ -4,9 +4,9 @@ Location: @105, SNU Building 302
 
 ## Contents Structure
 
- 1. Introduction ( 3 min, 1 person )
- 2. Live Demo ( 5 min, 1 person )
- 3. Q&A Session ( 3 min, all )
+ 1. Introduction ( 1.5 min, 1 person )
+ 2. Live Demo ( 3.5 min, 1 person )
+ 3. Q&A Session ( 5 min, all )
 
 ## Introduction ( < 90 seconds )
 ### Would explain while showing the presentation material.
