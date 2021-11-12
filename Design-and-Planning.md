@@ -9,6 +9,7 @@
 - Rev. 1.0 2021-10-24 - initial version
 
 state/action for sprint 3 추가
+Component relation 수정
   
 ## System Architecture  
 
