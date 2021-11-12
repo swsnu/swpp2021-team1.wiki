@@ -7,6 +7,8 @@
   
 ### Document Revision History  
 - Rev. 1.0 2021-10-24 - initial version
+
+action photo 추가
   
 ## System Architecture  
 
@@ -189,6 +191,10 @@ Rendered by RepositoryList.
 ||hasError|Occurs error during communicate with server.|
 ||currentRepo|Currently viewing repository|
 ||repoList|Currently viewing user's repository list|
+|Photo|isLoading|Pending server's response.|
+||hasError|Occurs error during communicate with server.|
+||currentPhoto|Currently viewing photo. (없어질 수도 있는 state.)|
+||photoList|Currently viewing repository's photo list|
 
 ### Actions
 |Model|Action|Function|
@@ -206,6 +212,12 @@ Rendered by RepositoryList.
 ||removeRepository|Delete repository of `repoID`.|
 ||addCollaborators|Modify collaborator list of `repoID`.|
 ||fetchRepository|Load repository info from server by `repoID` and set current repository.|
+
+|Photo|fetchPhotos|fetch `repo_id`'s photo list.|
+||uploadPhotos|upload `repo_id`'s photos. (`username` is automatically assigned at `request.user`.) - API must return all `photo` list object.|
+||editPhotos|change list of `photo_id`s' photo tag (or label or place - next sprint). - API must return all `repo_id`'s `photo` list.|
+||removePhotos|delete list of `photo_id`s' photos. - API must return all `repo_id`'s `photo`|
+
 
 ## Views
 
