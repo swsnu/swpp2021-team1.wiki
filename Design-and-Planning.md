@@ -195,6 +195,10 @@ Rendered by RepositoryList.
 ||hasError|Occurs error during communicate with server.|
 ||currentPhoto|Currently viewing photo. |
 ||photoList|Currently viewing repository's photo list.|
+|Discussion|isLoading|Pending server's response.|
+||hasError|Occurs error during communicate with server.|
+||currentDiscussion|Currently viewing discussion.|
+||discussionList|Currently viewing user's / repository's discussion list|
 |Post|isLoading|Pending server's response.|
 ||hasError|Occurs error during communicate with server.|
 ||currentPost|Currently viewing post.|
@@ -220,6 +224,14 @@ Rendered by RepositoryList.
 ||uploadPhotos|upload `repo_id`'s photos.|
 ||editPhotos|change list of `photo_id`s' photo tag.|
 ||removePhotos|delete list of `photo_id`s' photos.|
+|Discussion|fetchDiscussions|fetch `repo_id`'s discussion list.|
+||createDiscussion|create `repo_id`'s discussion.|
+||fetchDiscussion|fetch `discussion_id`'s discussion.|
+||editDiscussion|change `discussion_id`'s discussion to `discussion` object.|
+||removeDiscussion|delete `discussion_id`'s discussion.|
+||createComment|create `discussion_id`'s comment.|
+||editComment|edit `comment_id`'s comment.|
+||removeComment|delete `comment_id`'s comment.|
 |Post|fetchPostsByUser|fetch `username`'s post list.|
 ||fetchPostsByRepo|fetch `repo_id`'s post list.|
 ||createPost|create `repo_id`'s post.|
