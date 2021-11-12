@@ -8,7 +8,7 @@
 ### Document Revision History  
 - Rev. 1.0 2021-10-24 - initial version
 
-action photo 추가
+state/action for sprint 3 추가
   
 ## System Architecture  
 
@@ -193,8 +193,12 @@ Rendered by RepositoryList.
 ||repoList|Currently viewing user's repository list|
 |Photo|isLoading|Pending server's response.|
 ||hasError|Occurs error during communicate with server.|
-||currentPhoto|Currently viewing photo. (없어질 수도 있는 state.)|
-||photoList|Currently viewing repository's photo list|
+||currentPhoto|Currently viewing photo. |
+||photoList|Currently viewing repository's photo list.|
+|Post|isLoading|Pending server's response.|
+||hasError|Occurs error during communicate with server.|
+||currentPost|Currently viewing post.|
+||postList|Currently viewing user's / repository's post list.|
 
 ### Actions
 |Model|Action|Function|
@@ -212,12 +216,19 @@ Rendered by RepositoryList.
 ||removeRepository|Delete repository of `repoID`.|
 ||addCollaborators|Modify collaborator list of `repoID`.|
 ||fetchRepository|Load repository info from server by `repoID` and set current repository.|
-
 |Photo|fetchPhotos|fetch `repo_id`'s photo list.|
-||uploadPhotos|upload `repo_id`'s photos. (`username` is automatically assigned at `request.user`.) - API must return all `photo` list object.|
-||editPhotos|change list of `photo_id`s' photo tag (or label or place - next sprint). - API must return all `repo_id`'s `photo` list.|
-||removePhotos|delete list of `photo_id`s' photos. - API must return all `repo_id`'s `photo`|
-
+||uploadPhotos|upload `repo_id`'s photos.|
+||editPhotos|change list of `photo_id`s' photo tag.|
+||removePhotos|delete list of `photo_id`s' photos.|
+|Post|fetchPostsByUser|fetch `username`'s post list.|
+||fetchPostsByRepo|fetch `repo_id`'s post list.|
+||createPost|create `repo_id`'s post.|
+||fetchPost|fetch `post_id`'s post.|
+||editPost|change `post_id`'s post to `post` object.|
+||removePost|delete `post_id`'s post.|
+||createComment|create `post_id`'s post.|
+||editComment|edit `comment_id`'s comment.|
+||removeComment|delete `comment_id`'s comment.|
 
 ## Views
 
