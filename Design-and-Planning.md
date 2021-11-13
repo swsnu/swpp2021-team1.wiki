@@ -64,7 +64,7 @@ url | method | parameter | result
   | PUT | list( { photo_id : int, tag : string, # label #, # place # } ) | list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string, # label #, # place # } )
   | DELETE | list( { photo_id : int } ) | list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string, # label #, # place # } )
 /api/repositories/:repo_id/photos/<br/>?criteria={"post_time"/"label"/"place"} | GET | - | list( list ( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string, # label #, # place # } ) )
-/api/repositories/:repo_id/photos/<br/>?post_time={post_time}&label={label}&place={place} | GET | - | list ( photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string, # label #, # place # } )
+/api/repositories/:repo_id/photos/<br/>?post_time={post_time}<br/>&label={label}&place={place} | GET | - | list ( photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string, # label #, # place # } )
 /api/repositories/:repo_id/discussions/ | GET | - | list( { discussion_id : int, repo_id : int, author : { username : string, bio : string, profile_picture? : string }, title : string, post_time : string("YYYY-MM-DD hh:mm:ss") } )
   | POST | { title : string(max_length=120), text : string(max_length=1000) } | { discussion_id : int, repo_id : int, author : { username : string, bio : string, profile_picture? : string }, title : string, text : string, post_time : string("YYYY-MM-DD hh:mm:ss"), comments: empty list }
 /api/discussions/:discussion_id/ | GET | - | { discussion_id : int, repo_id : int, author : { username : string, bio : string, profile_picture? : string }, title : string, text : string, post_time : string, comments : list( { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") } ) }
@@ -83,7 +83,7 @@ url | method | parameter | result
   | DELETE | - | -
 /api/posts/:post_id/comments/ | GET | - | list( { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") } )
   | POST | { text : string } | list( { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") } )
-/api/posts/:post_id/comments/:post_comment_id/ | GET | - | { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") }
+/api/posts/:post_id/<br/>comments/:post_comment_id/ | GET | - | { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") }
   | PUT | { text : string } | list( { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") } )
   | DELETE | - | list( { comment_id : int, parent_id : int, author : { username : string, bio : string, profile_picture? : string }, text : string, post_time : string("YYYY-MM-DD hh:mm:ss") } )
 
