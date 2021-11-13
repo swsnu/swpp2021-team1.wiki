@@ -275,19 +275,58 @@ Rendered by RepositoryList.
 ## Views
 
 ### Sign In Page (`/signin`)
-![Sign In Page](https://i.imgur.com/bu4XqRH.png)
+
+![Imgur](https://i.imgur.com/DHWls1z.png)
 
 ### Sign Up Page (`/signin` - popup)
-![Sign Up Page](https://i.imgur.com/7QPMsSV.png)
 
-### User Main Page (`/main/:user`)
-![User Main Page](https://i.imgur.com/Chd7oN0.png)
+![Imgur](https://i.imgur.com/t4peCck.png)
 
-### User Setting Page (`/main/:user/settings`)
+### User Main Page (`/main/:username`)
+
+![Imgur](https://i.imgur.com/HQkUHHn.png)
+
+### User Setting Page (`/main/:username/settings`)
+
 ![Userr Setting Page](https://i.imgur.com/1Rwxd9z.png)
 
-### User Repository List Page (`/main/:user/repos`)
-![User Repository List Page](https://i.imgur.com/sighWi6.png)
+### Friend List
+
+![Imgur](https://i.imgur.com/4tecj3x.png)
+
+### User Repository List Page (`/main/:username/repos`)
+
+![Imgur](https://i.imgur.com/wat66qc.png)
+
+### Create Repository Page (`/repos/create`)
+
+![Imgur](https://i.imgur.com/G5RNUum.png)
+
+![Imgur](https://i.imgur.com/2Pmr5RQ.png)
+
+### Repository Detail Page (`/repos/:repo_id`)
+
+![Imgur](https://i.imgur.com/Pfevqvs.png)
+
+### Post Detail Page
+
+![Imgur](https://i.imgur.com/exWvFmr.png)
+
+### Create Post Page
+
+- `/main/:username/create` : When entered from the user main page
+- `/repos/:repo_id/posts/create` : When entered from the repository detail page
+
+![Imgur](https://i.imgur.com/6tgz6od.png)
+
+### Discussion Detail Page (`/repos/:repo_id/discussion/:discussion_id`)
+
+![Imgur](https://i.imgur.com/j3MjgzC.png)
+
+### Create Discussion Page (`/repos/:repo_id/discussion/create`)
+
+![Imgur](https://i.imgur.com/0aIg8Jw.png)
+
 
 ## Implementation Plan
 
