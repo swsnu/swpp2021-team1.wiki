@@ -6,6 +6,14 @@
 - Rev. 1.0 2021-10-15 - initial version
 - Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story.
 
+Edit viewing exist photo : don't show uploader & date taken  
+Change wording : photo comment -> photo tag  
+Change photo delete scenario : can delete multiple photos  
+Delete multiple photo delete scenario  
+Change discussion edit scenario  
+
+
+
 ## Project Abstract
 
 &nbsp;ReJourN is a **social networking service for travelling, which focuses on storing travel records in a highly customizable and collaborative way**. With ReJourN, users can upload and store their travel photos, comment on them, and categorize them with labels in a way that satisfies users. Also, they can share photos, discussions, and posts with other travel members, with a feature called ‘Repository’. It is also possible to fork travel routes from other repositories and use them as a base reference for planning a new route. Users can plan travel routes before journey, compare the planned route and actual route after journey, and record their route with posts corresponding to each place. Social networking is ReJourN’s another core feature: Users can follow/be followed by other users, and view their repositories and posts. This can give some sort of indirect experience to the viewer, even if they haven’t actually been to that place. They can also discover new posts/users through the ‘Explore’ feature, like any other social networking service. ReJourN focuses on storing travel memories and assets(photos, text, route). Meanwhile, it considers user experience important as well — the main motto of ReJourN is letting users to manage their data in their own way(Categorizing, commenting on photos, setting visibility range, etc.) while keeping the UI simple. --- _218 words_
@@ -172,7 +180,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 1. The user browses between existing photos by scrolling up and down in the ‘Photos’ section.
 2. The user finds an interesting photo, and clicks on that photo to zoom it up.
-3. Then the user enters the focus view — The background goes darker, and the selected photo is zoomed in and placed in the center. The user can view details of the photo at below — comment(description on photo), the uploader of the photo, date taken, date uploaded, place taken
+3. Then the user enters the focus view — The background goes darker, and the selected photo is zoomed in and placed in the center. The user can view details of the photo at below — comment(description on photo), date uploaded, place taken
 
 #### Exceptions
 
@@ -182,7 +190,7 @@ Rev. 1.0 2021-10-15 - initial version
 
  * to be added
 
-### Edit a comment of an existing photo <span style="color:#00B000">[sprint 3]</span>
+### Edit a tag of an existing photo <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
 
@@ -190,14 +198,14 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Precondition
 
-- The user has to be a member of the repo which contains the photo they want to comment on.
+- The user has to be a member of the repo which contains the photo they want to tag on.
 
 #### Scenario
 
 1. The user clicks on the photo from the grid on the ‘repository page > Photos’ section, and enters the focus mode.
-2. The user clicks on the existing comment in the details field.
-3. The comment text changes into an input field. Then the user can edit the content of the comment.
-4. The user hits the `Enter` key. Then the input field turns again into a plain text, containing the new version of the comment.
+2. The user clicks on the existing tag in the details field.
+3. The tag text changes into an input field. Then the user can edit the content of the tag.
+4. The user hits the close button. Then the tag automatically save.
 
 #### Exceptions
 
@@ -220,38 +228,11 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. The user clicks on the photo, and enters the focus mode.
-2. At the most bottom, there is a button reading ‘Delete.’ The user clicks on this button.
-3. An alert — ‘Are you sure to delete this photo? Proceed / Cancel’ — pops up. The user clicks on ‘Proceed’.
-4. The photo is deleted. Focus view is closed, and the photo disappears from the grid.
-
-#### Exceptions
-
- * to be added
-
-#### Acceptance test
-
- * to be added
-
-### Delete multiple photos from the repo <span style="color:#00B000">[sprint 3]</span>
-
-#### Actor
-
-- An user who wants to delete multiple photos
-
-#### Precondition
-
-- The user has to be a member of the repo.
-
-#### Scenario
-
-1. The user enters the repo they want.
-2. The user right-clicks on one of the photos they want to delete.
-3. A context menu appears, and the user selects 'Multiple Select' menu from it.
-4. On selecting 'Multiple Select' menu, the user can select as many photos as they want. On clicking each photo, a blue interlace appears around the photo as a sign that it is selected.
-5. When finished selecting, the user right-clicks again on one of the photos they've selected.
-6. A context menu appears. The user selects 'Delete all' from the menu.
-7. The selected photos are deleted, and they disappear from the photos section.
+1. The user clicks delete on photo secion, and enters the delete mode.
+2. The user can hit checkbox of the photos which he/she want to delete.
+3. The user hit commit button.
+4. An alert — ‘Are you sure to delete this photo? Proceed / Cancel’ — pops up. The user clicks on ‘Proceed’.
+5. The photo is deleted. Focus view is closed, and the photo disappears from the grid.
 
 #### Exceptions
 
@@ -534,7 +515,7 @@ Rev. 1.0 2021-10-15 - initial version
 ##### Scenario
 
 1. User clicks on the “Edit”/”Delete” button on the specific discussion page.
-2. Edit: User sees the title and content field with the initial state of the original discussion. The outlook is just as same as the discussion create page. There is a back edit button and a confirm button. User goes to the edited discussion page by clicking the confirm button. User is redirected to the discussion page that he/she was used to be by clicking the back button.
+2. Edit: User sees the title and content field change to the input field. There is a back edit button and a confirm button. User can commit the changes  by clicking the confirm button.
 3. Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
    
 #### Exceptions
