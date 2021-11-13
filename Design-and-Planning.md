@@ -301,65 +301,69 @@ Rendered by PostCreate.
 > Screenshot last updated on 10/30 Sat 11:39 AM
 
 ### States
-|Model|State|Description|
-|------|-----|------------|
-|Auth|isLoading|Pending server's response.|
-||hasError|Occurs error during communicate with server.|
-||account|User's account info. `null` if user doesn't sign in|
-|Repos|isLoading|Pending server's response.|
-||hasError|Occurs error during communicate with server.|
-||currentRepo|Currently viewing repository|
-||repoList|Currently viewing user's repository list|
-|Photo|isLoading|Pending server's response.|
-||hasError|Occurs error during communicate with server.|
-||currentPhoto|Currently viewing photo. |
-||photoList|Currently viewing repository's photo list.|
-|Discussion|isLoading|Pending server's response.|
-||hasError|Occurs error during communicate with server.|
-||currentDiscussion|Currently viewing discussion.|
-||discussionList|Currently viewing user's / repository's discussion list|
-|Post|isLoading|Pending server's response.|
-||hasError|Occurs error during communicate with server.|
-||currentPost|Currently viewing post.|
-||postList|Currently viewing user's / repository's post list.|
+
+| Model      | State             | Description                                                  |
+| ---------- | ----------------- | ------------------------------------------------------------ |
+| Auth       | isLoading         | Pending server's response.                                   |
+|            | hasError          | Occurs error during communicate with server.                 |
+|            | account           | User's account info. `null` if user doesn't sign in          |
+| Repos      | isLoading         | Pending server's response.                                   |
+|            | hasError          | Occurs error during communicate with server.                 |
+|            | currentRepo       | Currently viewing repository                                 |
+|            | repoList          | Currently viewing user's repository list                     |
+| Photo      | isLoading         | Pending server's response.                                   |
+|            | hasError          | Occurs error during communicate with server.                 |
+|            | currentPhoto      | Currently viewing photo.                                     |
+|            | photoList         | Currently viewing repository's photo list.                   |
+| Discussion | isLoading         | Pending server's response.                                   |
+|            | hasError          | Occurs error during communicate with server.                 |
+|            | currentDiscussion | Currently viewing discussion.                                |
+|            | discussionList    | Currently viewing user's / repository's discussion list      |
+| Post       | loading           | Loading Status (`"idle" | "pending" | "succeeded" | "failed"`) |
+|            | currentPost       | Post the user is currently viewing.                          |
+|            | entities          | List of posts of current user/repository.                    |
 
 ### Actions
-|Model|Action|Function|
-|------|-----|------------|
-|Auth|toBeLoaded|Set isLoading true to notify communication with the server is required.|
-||handleError|Set hasError false after handling errors.|
-||signIn|Request server to user can sign in with email and password.|
-||signUp|Request server to user can sign up with the user informations.|
-||fetchUser||
-|Repos|toBeLoaded|Set isLoading true to notify communication with the server is required.|
-||handleError|Set hasError false after handling errors.|
-||fetchRepositories|Get repository list of `username`.|
-||createRepository|Add new repository and put to the server database.|
-||editRepository|Edit repository name, period, place, settings of `repoID`.|
-||removeRepository|Delete repository of `repoID`.|
-||addCollaborators|Modify collaborator list of `repoID`.|
-||fetchRepository|Load repository info from server by `repoID` and set current repository.|
-|Photo|fetchPhotos|fetch `repo_id`'s photo list.|
-||uploadPhotos|upload `repo_id`'s photos.|
-||editPhotos|change list of `photo_id`s' photo tag.|
-||removePhotos|delete list of `photo_id`s' photos.|
-|Discussion|fetchDiscussions|fetch `repo_id`'s discussion list.|
-||createDiscussion|create `repo_id`'s discussion.|
-||fetchDiscussion|fetch `discussion_id`'s discussion.|
-||editDiscussion|change `discussion_id`'s discussion to `discussion` object.|
-||removeDiscussion|delete `discussion_id`'s discussion.|
-||createComment|create `discussion_id`'s comment.|
-||editComment|edit `comment_id`'s comment.|
-||removeComment|delete `comment_id`'s comment.|
-|Post|fetchPostsByUser|fetch `username`'s post list.|
-||fetchPostsByRepo|fetch `repo_id`'s post list.|
-||createPost|create `repo_id`'s post.|
-||fetchPost|fetch `post_id`'s post.|
-||editPost|change `post_id`'s post to `post` object.|
-||removePost|delete `post_id`'s post.|
-||createComment|create `post_id`'s post.|
-||editComment|edit `comment_id`'s comment.|
-||removeComment|delete `comment_id`'s comment.|
+
+| Model      | Action             | Function                                                     |
+| ---------- | ------------------ | ------------------------------------------------------------ |
+| Auth       | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
+|            | handleError        | Set hasError false after handling errors.                    |
+|            | signIn             | Request server to user can sign in with email and password.  |
+|            | signUp             | Request server to user can sign up with the user informations. |
+|            | fetchUser          |                                                              |
+| Repos      | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
+|            | handleError        | Set hasError false after handling errors.                    |
+|            | fetchRepositories  | Get repository list of `username`.                           |
+|            | createRepository   | Add new repository and put to the server database.           |
+|            | editRepository     | Edit repository name, period, place, settings of `repoID`.   |
+|            | removeRepository   | Delete repository of `repoID`.                               |
+|            | addCollaborators   | Modify collaborator list of `repoID`.                        |
+|            | fetchRepository    | Load repository info from server by `repoID` and set current repository. |
+| Photo      | fetchPhotos        | fetch `repo_id`'s photo list.                                |
+|            | uploadPhotos       | upload `repo_id`'s photos.                                   |
+|            | editPhotos         | change list of `photo_id`s' photo tag.                       |
+|            | removePhotos       | delete list of `photo_id`s' photos.                          |
+| Discussion | fetchDiscussions   | fetch `repo_id`'s discussion list.                           |
+|            | createDiscussion   | create `repo_id`'s discussion.                               |
+|            | fetchDiscussion    | fetch `discussion_id`'s discussion.                          |
+|            | editDiscussion     | change `discussion_id`'s discussion to `discussion` object.  |
+|            | removeDiscussion   | delete `discussion_id`'s discussion.                         |
+|            | createComment      | create `discussion_id`'s comment.                            |
+|            | editComment        | edit `comment_id`'s comment.                                 |
+|            | removeComment      | delete `comment_id`'s comment.                               |
+| Post       | fetchPostComments  | fetch comment list of `post_id`                              |
+|            | newPostComment     | create comment on `post_id`                                  |
+|            | postCommentEdited  | edit comment `comment_id`, on `post_id`                      |
+|            | postCommentDeleted | delete comment `comment_id` on `post_id`                     |
+|            | fetchUserPosts     | fetch post list of `username`                                |
+|            | fetchRepoPosts     | fetch post list of `repo_id`                                 |
+|            | newRepoPost        | create new post on `repo_id`                                 |
+|            | fetchSinglePost    | fetch detail of post `post_id`                               |
+|            | postEdited         | edit post `post_id`                                          |
+|            | postDeleted        | delete post `post_id`                                        |
+
+
 
 ## Views
 
