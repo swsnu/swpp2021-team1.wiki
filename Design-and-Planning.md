@@ -2,17 +2,13 @@
 
 **Design and Planning Document**  
 
-**10/24/2021, Version 1.0**  
+**11/13/2021, Version 1.1**  
   
   
 ### Document Revision History  
 - Rev. 1.0 2021-10-24 - initial version
+- Rev. 1.1 2021-11-13 - add states/actions for sprint 3, edit component relation, add API for sprint 3, edit ER-Diagram/Django Model Schema  
 
-state/action for sprint 3 추가
-Component relation 수정
-api for sprint 3 추가
-Model ER-Diagram, Django Model Schema 수정
-  
 ## System Architecture  
 
 ![image](https://user-images.githubusercontent.com/62324495/139525315-2f090be4-1e0a-48bc-b82d-6f82d0104b35.png)
