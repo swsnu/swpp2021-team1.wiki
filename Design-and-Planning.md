@@ -30,7 +30,8 @@ Component relation 수정
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
 
-<img width="728" alt="스크린샷 2021-11-13 오후 1 28 46" src="https://user-images.githubusercontent.com/69292777/141605844-a7d40acc-73f2-4baf-b7fc-7af7e7a8f489.png">
+<img width="781" alt="스크린샷 2021-11-13 오후 1 41 39" src="https://user-images.githubusercontent.com/69292777/141605908-c2402a0c-f793-4ed1-a402-cd072c0559e5.png">
+
 
 ### API
 
