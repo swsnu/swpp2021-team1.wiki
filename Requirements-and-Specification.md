@@ -2,17 +2,12 @@
 
 **Requirements and Specification Document**
 
+**11/13/2021, Version 1.2**
+
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
 - Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story.
-
-Edit viewing exist photo : don't show uploader & date taken  
-Change wording : photo comment -> photo tag  
-Change photo delete scenario : can delete multiple photos  
-Delete multiple photo delete scenario  
-Change discussion edit scenario  
-
-
+- Rev. 1.2 2021-11-13 - edit viewing exist photo not to show the uploader and date, change the term 'photo comment' into 'photo tag', change photo delete scenario to delete multiple photos, delete multiple photo delete scenario, change discussion edit scenario
 
 ## Project Abstract
 
