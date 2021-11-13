@@ -169,6 +169,59 @@ Also user can edit visibility of repository.
 User can delete repository if he/she is owner of the repository.  
 User can leave repository if he/she is collaborator of the repository.  
 
+9. `PhotoPreview`
+
+Viewing summary of repository's photo list.  
+User can add or delete photo by clicking buttons.  
+
+10. `DiscussionPreview`
+
+Viewing summary of repository's discussion list.  
+User can redirect to total list of the discussion or create discussion directly by clicking buttons.  
+
+11. `DiscussionCreate`
+
+Create discussions for repository.  
+User just fill the title, content and click create button to finish it.  
+Redirect to discussion detail page after finish creating.  
+
+12. `DiscussionDetail`
+
+Detailed page for discussion.  
+User can watch title and content of the discussion.  
+User can edit discussion title and content(only for author).  
+User can add comment or edit/delete comment.
+
+13. `DiscussionList`
+
+Total discussion list page.  
+Same as discussion preview page except it display all of the discussions for the repository.
+
+14. `PostPreview`
+
+Viewing summary of repository's post list.  
+User can redirect to total list of the post or create post directly by clicking buttons.  
+
+15. `PostCreate`
+
+Create posts for repository.  
+User need to fill the title, content and choose repository and photos.  
+User can click create button to finish it.  
+Redirect to post detail page after finish creating.  
+
+16. `PostDetail`
+
+Detailed page for post.  
+User can watch title, content and photos of the post.  
+User can edit post title and content(only for author).  
+User can add comment or edit/delete comment.
+
+17. `PostList`
+
+Total post list page.  
+Same as post preview page except it display all of the post for the repository.
+
+
 #### PopUp
 
 1. `SignUp`
@@ -180,28 +233,64 @@ If user success to sign up, user redirect immediately to main page of account.
 
 2. `FriendList`
 
-List of friends component.
-When user clicks friends number in profile, this will be pop-up.
+List of friends component.  
+When user clicks friends number in profile, this will be pop-up.  
 
 3. `AddCollaborators`
 
-Pop up for Adding collaborators.  
+Pop up for adding collaborators.  
 User can search their friend by `username` to invite repository.  
 Easily delete or add collaborator list by searching and clicking.  
+
+4. `AddPhotos`
+
+Pop up for adding photos.  
+User can browse their file directory and choose multiple image files.  
+User preview which photos he/she selected.  
+
+5. `FocusedPhoto`
+
+Pop up for focusing photos.  
+User can edit tags by writing on input fields below.  
 
 #### Component
 
 1. `Friend`
 
-This component represent a user's friend's profile summary.
-It has username, display name and profile picture.
-If user click this component, user will be redirected to main page of the friend.
+This component represent a user's friend's profile summary.  
+It has username, display name and profile picture.  
+If user click this component, user will be redirected to main page of the friend.  
 
 2. `Repository`
 
 This component represent a repository summary.  
 It has repository name, travel period, and collaborator `username`s.  
 Rendered by RepositoryList.  
+
+3. `Photo`
+
+This component represent a photo summary.  
+It has two modes : focus mode / checking mode.  
+Focus mode let user to be able to focus photos and edit tags.  
+Checking mode let user to be able to check photos and delete/add to posts them.  
+Rendered by PhotoPreview.
+
+4. `Discussion`
+
+This component represent a discussion summary.  
+It has discussion title, upload date and author.  
+Rendered by DiscussionPreview / DiscussionList.  
+
+5. `Post`
+
+This component represent a post summary.  
+It has post title, upload date, author and thumbnail.  
+Rendered by PostPreview / PostList.  
+
+6. `PCPhotoSelect`
+
+This component helps to select photos during creating post.  
+Rendered by PostCreate.  
 
 ## Services
 
