@@ -24,12 +24,13 @@ Component relation 수정
 ### Model ER-Diagram
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/aebb67364)
 
-<img width="651" alt="164205055" src="https://user-images.githubusercontent.com/62324495/139524787-6760db51-6e10-4e00-8c89-74129aab5960.png">
+<img width="728" alt="스크린샷 2021-11-13 오후 1 37 53" src="https://user-images.githubusercontent.com/69292777/141605849-494d08f3-38f1-4b10-9e17-61f042705e04.png">
+
 
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
 
-<img width="641" alt="KakaoTalk_20211030_095958437" src="https://user-images.githubusercontent.com/62324495/139515335-ebdc0b3b-a1fa-4eb4-8e52-6d0ab2e3e010.png">
+<img width="728" alt="스크린샷 2021-11-13 오후 1 28 46" src="https://user-images.githubusercontent.com/69292777/141605844-a7d40acc-73f2-4baf-b7fc-7af7e7a8f489.png">
 
 ### API
 
