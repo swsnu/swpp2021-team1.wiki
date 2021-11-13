@@ -297,15 +297,15 @@ Field | Features | Difficulties | Sprint | Assignee
 _Note_|FrontEnd : Profile(main, settings), Friends & BackEnd : /api/users/, /api/users/:username/friends
 **Sign Up** | Sign up | 2 | 2 | 김진영, 이유나
 **Sign In**| Sign in | 1 | 2 | 김도현, 송수빈
-**Repository**| Managing repository create, list, detail part | 3 | 2 | 김도현,김진영
+**Repository**| Managing repository create, list, detail part | 3 | 2 | 김도현, 김진영
 _Note_|FrontEnd : Repository page(create, list, detail, setting) & BackEnd : /api/repositories
-**Post**| Managing post create, list, detail part | 4 | 3 |  
+**Post**| Managing post create, list, detail part | 4 | 3 | 송수빈, 이유나 
 _Note_|FrontEnd : Post page(create, list, detail) & BackEnd : /api/posts
-**Photos**| Uploading, saving, loading photos(optional: editing photo) | 5 | 3 |  
+**Photos**| Uploading, saving, loading photos(optional: editing photo) | 5 | 3 |  김도현, 김진영
 _Note_|FrontEnd : PhotoList, FocusedPhoto & BackEnd : /api/photos
-**Discussion** | Managing discussion create, list detail part | 2 | 3 |  
+**Discussion** | Managing discussion create, list detail part | 2 | 3 | 김진영, 이유나  
 _Note_|FrontEnd : Detail page(create, list, detail) & BackEnd :/api/discussions
-**Comment** | Managing comment for both posts and discussions / Managing ‘Likes’ | 1 | 3 |  
+**Comment** | Managing comment for both posts and discussions / Managing ‘Likes’ | 1 | 3 |  김도현, 송수빈
 _Note_|FrontEnd : Comment(create, list), Likes(do, undo, counts) & BackEnd : /api/comments/
 **Label** | Creating labels and attaching labels to photos / Providing short flip comment for each photos | 5 | 4 |  
 _Note_|FrontEnd : Label(list, detail), Place(list, detail) & BackEnd : /api/labels/mine, /api/labels/places
