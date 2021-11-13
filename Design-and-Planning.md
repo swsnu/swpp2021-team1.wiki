@@ -10,6 +10,8 @@
 
 state/action for sprint 3 추가
 Component relation 수정
+api for sprint 3 추가
+Model ER-Diagram, Django Model Schema 수정
   
 ## System Architecture  
 
