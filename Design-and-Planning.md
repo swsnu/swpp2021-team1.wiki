@@ -295,9 +295,7 @@ Rendered by PostCreate.
 ## Services
 
 ### Axios Design
-- [View Detail](https://app.moqups.com/efVsXIPkglTpgBq1CCzBp14jq9iHxK93/view/page/ad64222d5)
-
-![Axios Diagram](https://i.imgur.com/R1op7Jf.png)
+![Axios Diagram](https://i.imgur.com/gxH1KRI.jpg)
 
 ### States
 
