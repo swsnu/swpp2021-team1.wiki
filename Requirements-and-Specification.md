@@ -335,11 +335,11 @@ Rev. 1.0 2021-10-15 - initial version
 
  * to be added
 
-### Add a label to a repo & set icon of label <span style="color:#B000B0">[sprint 4]</span>
+### Add a label to a repo <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
-- An user who wants to add a personal label to a repo in order to categorize the photos, and set its icon
+- An user who wants to add a personal label to a repo in order to categorize the photos
 
 #### Precondition
 
@@ -351,16 +351,9 @@ Rev. 1.0 2021-10-15 - initial version
 2. The user clicks on the '+ New Label' link on the 'Labels' section.
 3. A prompt shows up: 'Enter a new label name:', and the user inputs a new label name, and hits `Enter`.
 4. The new label name is added beside existing labels at the Labels section. Also, new row for the label appears at the bottom of existing rows for other labels.
-5. The user clicks on the label icon, and a file selector window pops up.
-6. The user selects an icon image from their local storage, and uploads it.
-7. The icon image is set to the image the user has selected.
 
 #### Exceptions
 
-- The icon image dimension is not a square.
-  - Prompt the user to select only a square-shaped image.
-- The icon image dimension is too big.
-  - Limit the icon size to at most 256*256.
 
 #### Acceptance test
 
