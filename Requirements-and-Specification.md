@@ -6,12 +6,13 @@
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
-- Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story.
+- Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story
 - Rev. 1.2 2021-11-13 - edit viewing exist photo not to show the uploader and date, change the term 'photo comment' into 'photo tag', change photo delete scenario to delete multiple photos, delete multiple photo delete scenario, change discussion edit scenario
+- Rev. 1.3 2021-11-16 - delete the feature comparing the plan route and the real route, delete the feature adding a icon image to a custom label. 
 
 ## Project Abstract
 
-&nbsp;ReJourN is a **social networking service for travelling, which focuses on storing travel records in a highly customizable and collaborative way**. With ReJourN, users can upload and store their travel photos, comment on them, and categorize them with labels in a way that satisfies users. Also, they can share photos, discussions, and posts with other travel members, with a feature called ‘Repository’. It is also possible to fork travel routes from other repositories and use them as a base reference for planning a new route. Users can plan travel routes before journey, compare the planned route and actual route after journey, and record their route with posts corresponding to each place. Social networking is ReJourN’s another core feature: Users can follow/be followed by other users, and view their repositories and posts. This can give some sort of indirect experience to the viewer, even if they haven’t actually been to that place. They can also discover new posts/users through the ‘Explore’ feature, like any other social networking service. ReJourN focuses on storing travel memories and assets(photos, text, route). Meanwhile, it considers user experience important as well — the main motto of ReJourN is letting users to manage their data in their own way(Categorizing, commenting on photos, setting visibility range, etc.) while keeping the UI simple. --- _218 words_
+&nbsp;ReJourN is a **social networking service for travelling, which focuses on storing travel records in a highly customizable and collaborative way**. With ReJourN, users can upload and store their travel photos, comment on them, and categorize them with labels in a way that satisfies users. Also, they can share photos, discussions, and posts with other travel members, with a feature called ‘Repository’. It is also possible to fork travel routes from other repositories and use them as a base reference for planning a new route. Users can plan travel routes before journey, and record their route with photos corresponding to each place. Social networking is ReJourN’s another core feature: Users can follow/be followed by other users, and view their repositories and posts. This can give some sort of indirect experience to the viewer, even if they haven’t actually been to that place. They can also discover new posts/users through the ‘Explore’ feature, like any other social networking service. ReJourN focuses on storing travel memories and assets(photos, text, route). Meanwhile, it considers user experience important as well — the main motto of ReJourN is letting users to manage their data in their own way(Categorizing, commenting on photos, setting visibility range, etc.) while keeping the UI simple. --- _218 words_
 
 
 ## Document Revision History
@@ -236,6 +237,34 @@ Rev. 1.0 2021-10-15 - initial version
 #### Acceptance test
 
  * to be added
+
+
+### Make a custom label <span style="color:#B000B0">[sprint 4]</span>
+
+#### Actor
+
+- An user who wants to make a custom label
+
+#### Precondition
+
+- The user has to be a member of the repo.
+- There is not the same label already.
+
+#### Scenario
+
+1. The user enters the repository page.
+2. From the ‘Labels’ section, the user clicks on the '+' button for adding a label.
+3. The user inputs the new label name and confirms.
+4. The new label appears.
+
+#### Exceptions
+
+ - A label with the same name is already existed : warn the user.
+
+#### Acceptance test
+
+ * to be added
+
 
 ### Assign a custom label to existing photos <span style="color:#B000B0">[sprint 4]</span>
 
@@ -702,31 +731,6 @@ Rev. 1.0 2021-10-15 - initial version
 
  * to be added
 
-### Comparing Planned Travel Route and Real Travel Route <span style="color:#B000B0">[sprint 4]</span>
-
-#### Actor
-
-- Those who want to compare planned travel route and real travel route.
-
-#### Precondition
-
-- User has logged in
-- User is at the repository of the travel he/she want.
-
-#### Scenario
-
-1. User clicks "Compare" tab next to the "Plan" button.
-2. System indicates both routes from history tab and plan tab.
-3. Plan tab's travel route will be indicates with black lines and history tab's travel route will be indicates with thick hazy lines.
-
-#### Exceptions
-
- * to be added
-
-#### Acceptance test
-
- * to be added
-
 ### Watching Classified Contents with Travel Routes of the Repository <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
@@ -1082,10 +1086,9 @@ There's no appropriate results: the search tab shows just empty each part: place
 1. The user enters a own repository main page.
 2. The user clicks the ‘upload as post’ button placed in the right side of the route.
 3. Then the page redirects to post create page with route component.
-4. The user can select to post planned route / real travel route / comparing two route in that page.
-5. The user can write a text below the route.
-6. If the user click create button, then a post containing the travel route is uploaded.
-7. If the user click back button, the page redirects to the repository main page.
+4. The user can write a text below the route.
+5. If the user click create button, then a post containing the travel route is uploaded.
+6. If the user click back button, the page redirects to the repository main page.
 
 #### Exceptions
 
