@@ -438,7 +438,7 @@ _Note_|FrontEnd : Detail page(create, list, detail) & BackEnd :/api/discussions
 _Note_|FrontEnd : Comment(create, list), Likes(do, undo, counts) & BackEnd : /api/comments/
 **Label** | Creating labels and attaching labels to photos / Providing short flip comment for each photos | 5 | 4 |  
 _Note_|FrontEnd : Label(list, detail), Place(list, detail) & BackEnd : /api/labels/mine, /api/labels/places
-**Route** | Using external map API / Providing drag&drop route editor for travel plan / Route presentation **Challenging** | 5 | 4 |  
+**Route** | Using external map API / Providing drag&drop route editor for travel route / Route presentation **Challenging** | 5 | 4 |  
 **Fork**| Fork other repo’s route | 2 | 4 |  
 **Feed** | Feed content | 4 | 5 |  
 **Search**| ExploreTab for searching others’ posts and repositories | 3 | 5 |  
