@@ -59,9 +59,9 @@ url | method | parameter | result
 | /api/repositories/<br/>:repo_id/collaborators/ | GET | - | list( { username, profile_image?, bio } )
 | | POST | list ( { username } ) | list( { username, profile_image?, bio } )
 | /api/repositories/:repo_id/<br/>collaborators/:username/ | DELETE | - | list( { username, profile_image?, bio } )
-/api/repositories/:repo_id/photos/ | GET | - | { list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string } )
-  | POST | FILES[image] : list(file) | list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string } )
-  | DELETE | list( { photo_id : int } ) | list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string } )
+/api/repositories/:repo_id/photos/ | GET | - | { list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string, labels: list({ label_id: int, label_name: string }) } )
+  | POST | FILES[image] : list(file) | list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string, labels: list({ label_id: int, label_name: string }) } )
+  | DELETE | list( { photo_id : int } ) | list( { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string, labels: list({ label_id: int, label_name: string }) } )
 /api/repositories/:repo_id/photos/:photo_id/ | PUT | { tag : string } | { photo_id : int, repo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader :string }
 /api/repositories/:repo_id/photos/<br/>?criteria={"post_time"/"label"/"place"} | GET | - | 	list ( { post_time? : string("YYYY-MM-DD"), label_name? : string, label_id? : int, place_name? : string, place_address? : string, photos : list ( { photo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string } ) } )
 /api/repositories/:repo_id/photos/<br/>?post_time={post_time}<br/>&label={label}&place={place} | GET | - | list ( photo_id : int, image : string, post_time : string("YYYY-MM-DD hh:mm:ss"), tag : string, uploader : string } )
