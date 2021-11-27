@@ -2,7 +2,7 @@
 
 **Requirements and Specification Document**
 
-**11/13/2021, Version 1.2**
+**11/27/2021, Version 1.4**
 
 ### Document Revision History
 - Rev. 1.0 2021-10-15 - initial version
