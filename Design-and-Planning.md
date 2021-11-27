@@ -24,8 +24,7 @@
 ### Model ER-Diagram
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/aebb67364)
 
-<img width="728" alt="스크린샷 2021-11-13 오후 1 37 53" src="https://user-images.githubusercontent.com/69292777/141605849-494d08f3-38f1-4b10-9e17-61f042705e04.png">
-
+![image](https://user-images.githubusercontent.com/62324495/143667878-07956692-871f-479a-ad02-9cb6b6a7eab1.png)
 
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
