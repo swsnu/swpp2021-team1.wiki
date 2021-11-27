@@ -319,6 +319,12 @@ Rendered by PostCreate.
 | Post       | loading           | Loading Status (`"idle" | "pending" | "succeeded" | "failed"`) |
 |            | currentPost       | Post the user is currently viewing.                          |
 |            | entities          | List of posts of current user/repository.                    |
+|Route       |isLoading          | Pending server's response.                                   |
+|            |isQueryLoading     |Pending server's query response.                              |
+|            |hasError           |Occurs error during communicate with server.                  |
+|            |hasConcurrentError |Occurs concurrent error during editing route.                 |
+|            |currentRoute       |Currently viewing route.                                      |
+|            |queryResult        |Result for place search.                                      |
 
 ### Actions
 
@@ -359,7 +365,13 @@ Rendered by PostCreate.
 |            | fetchSinglePost    | fetch detail of post `post_id`                               |
 |            | postEdited         | edit post `post_id`                                          |
 |            | postDeleted        | delete post `post_id`                                        |
-
+|Route       |fetchRoute          | fetch `repo_id`'s route.                                     |
+|            |addPlace            | add place_id to route.                                       |
+|            |editPlaces          | edit places to route.                                        |
+|            |searchRegion        | get region search result of `querystring`.                   |
+|            |searchPlace         | get place search result of `querystring`.                    |
+|            |editRegion          | set `repo_id`'s region to place_id.                          |
+|            |forkRoute           | set `repo_id`'s route to `forked_repo_id`'s route.           |
 
 
 ## Views
