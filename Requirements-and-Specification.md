@@ -5,6 +5,7 @@
 **11/27/2021, Version 1.4**
 
 ### Document Revision History
+
 - Rev. 1.0 2021-10-15 - initial version
 - Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story
 - Rev. 1.2 2021-11-13 - edit viewing exist photo not to show the uploader and date, change the term 'photo comment' into 'photo tag', change photo delete scenario to delete multiple photos, delete multiple photo delete scenario, change discussion edit scenario
@@ -71,68 +72,106 @@ Rev. 1.0 2021-10-15 - initial version
 ### 1. Storage for Travel Record
 
 ### Sign up <span style="color:#0080B0">[sprint 2]</span>
+
 #### Actor
+
 - A person who wants to start using the ReJourN service
+
 #### Precondition
+
 - The user should not be in a signed-in state.
+
 #### Scenario
+
 1. The actor enters the login page.
 2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window promprting user info shows up.
 3. The actor enters their email address, desired password, username, display name, and bio.
 4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page.
+
 #### Exceptions
+
 - The user tries to sign up with an existing email or username.
-    - Alert 'Existing email', or 'Existing username'
+  - Alert 'Existing email', or 'Existing username'
+
 #### Acceptance Test
+
 - The user should be able to sign up without any error alert, and be redirected to the main page.
 
 ### Sign in <span style="color:#0080B0">[sprint 2]</span>
+
 #### Actor
+
 - A person who wants sign in to ReJourN and take advantage of the service 
+
 #### Precondition
+
 - The user should have an available ReJourN account.
 - The user should not be in a signed-in state.
+
 #### Scenario
+
 1. The user enters the login page.
 2. The user enters their email address and password in the fields.
 3. The user hits 'Sign in', then the user is redirected to the main page.
+
 #### Exceptions
+
 - The entered email or password is wrong
-    - Alert 'Email or password is wrong.'
+  - Alert 'Email or password is wrong.'
+
 #### Acceptance Test
+
 - The user should be able to sign in without any error alert, and be redirected to the main page. In the main page, they should be able to see their profile info on the left sidebar.
 
 ### Check user's profile.<span style="color:#0080B0">[sprint 2]</span>
+
 #### Actor
+
 - A person who wants to watch his/her profile or other user's profile.
+
 #### Precondition
+
 - The user is at the main page of the user. (Other stories let you know how to get to another user's main page.) 
+
 #### Scenario
+
 1. The actor can watch profile at the top of the page.
 2. The actor can watch the user's post list.
 3. The actor can watch '+' button if the user is himself/herself.
-4-1. The actor can also enter the same page by clicking `posts` tab at the side bar if he/she want to enter his/her profile page. 
-4-2. If the actor is at the user's repository list page so can watch the user's profile but cannot watch the user's post list, the actor click link at the user's profile like '25 posts' and simply moves to the main page of the user.
+   4-1. The actor can also enter the same page by clicking `posts` tab at the side bar if he/she want to enter his/her profile page. 
+   4-2. If the actor is at the user's repository list page so can watch the user's profile but cannot watch the user's post list, the actor click link at the user's profile like '25 posts' and simply moves to the main page of the user.
+
 #### Exceptions
+
 - None
+
 #### Acceptance Test
+
 - Check there is profile and posts correctly.
 - Check there is profile and posts of the actor if clicks `posts` tab at the side bar.
 
 
 ### Change account information <span style="color:#0080B0">[sprint 2]</span>
+
 #### Actor
+
 - A person who wants to change account information
+
 #### Precondition
+
 - The user should be signed-in and at the main page.
+
 #### Scenario
+
 1. The actor click 'settings' in side bar of the page.
 2. The actor can see various buttons like change email, change password, change display name and bio.
 3. The actor clicks one of them and corresponding text changes to input field.
 4. The actor writes text he/she want and clicks the button again to save the changes.
+
 #### Exceptions
+
 - The user tries to change to unvalid information.
-    - Alert 'You cannot change {field name} to {field value}'
+  - Alert 'You cannot change {field name} to {field value}'
 
 ### Upload travel photos <span style="color:#00B000">[sprint 3]</span>
 
@@ -206,12 +245,12 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Exceptions
 
-- There is no existing comment in the photo.
-  - Instead of a comment, show a placeholder text(‘Add a comment…’) and make sure the user can add a comment in the same way via clicking on the placeholder.
+- There is no existing tag in the photo.
+  - Instead of a tag, show a placeholder text(‘Add a tag…’) and make sure the user can add a tag in the same way via clicking on the placeholder.
 
 #### Acceptance test
 
- - Pop-up photo and edit comment. Pop-up again. There must be edited comment.
+ - Pop-up photo and edit comment. Pop-up again. There must be edited tag.
 
 ### Delete an existing photo <span style="color:#00B000">[sprint 3]</span>
 
@@ -239,32 +278,28 @@ Rev. 1.0 2021-10-15 - initial version
 
  - Given delete button click and check all photos. Given confirm button click. The photos must not be in anywhere.
 
-
-### Make a custom label <span style="color:#B000B0">[sprint 4]</span>
+### Add a label to a repo [sprint 4]
 
 #### Actor
 
-- An user who wants to make a custom label
+- An user who wants to add a personal label to a repo in order to categorize the photos
 
 #### Precondition
 
-- The user has to be a member of the repo.
-- There is not the same label already.
+- The user has to be a member of that repo.
 
 #### Scenario
 
-1. The user enters the repository page.
-2. From the ‘Labels’ section, the user clicks on the '+' button for adding a label.
-3. The user inputs the new label name and confirms.
-4. The new label appears.
+1. The user enters the repo.
+2. The user clicks on the '+ New Label' link on the 'Labels' section.
+3. A prompt shows up: 'Enter a new label name:', and the user inputs a new label name, and hits `Enter`.
+4. The new label name is added beside existing labels at the Labels section. Also, new row for the label appears at the bottom of existing rows for other labels.
 
 #### Exceptions
 
- - A label with the same name is already existed : warn the user.
-
 #### Acceptance test
 
- * to be added
+- After adding the label, the new label should show up at the label list of Mine page.
 
 
 ### Assign a custom label to existing photos <span style="color:#B000B0">[sprint 4]</span>
@@ -293,7 +328,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
+ * After adding the custom label, the added label should show up when we hover mouse over the modified photo.
 
 ### Upload a post <span style="color:#00B000">[sprint 3]</span>
 
@@ -332,7 +367,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
+ * The user should be redirected to the `PostDetail` page of the created post and should be able to see the post properly.
 
 ### View a post <span style="color:#00B000">[sprint 3]</span>
 
@@ -363,31 +398,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
-
-### Add a label to a repo <span style="color:#B000B0">[sprint 4]</span>
-
-#### Actor
-
-- An user who wants to add a personal label to a repo in order to categorize the photos
-
-#### Precondition
-
-- The user has to be a member of that repo.
-
-#### Scenario
-
-1. The user enters the repo.
-2. The user clicks on the '+ New Label' link on the 'Labels' section.
-3. A prompt shows up: 'Enter a new label name:', and the user inputs a new label name, and hits `Enter`.
-4. The new label name is added beside existing labels at the Labels section. Also, new row for the label appears at the bottom of existing rows for other labels.
-
-#### Exceptions
-
-
-#### Acceptance test
-
- * to be added
+ * The user should be able to see the title, content, and photos of the post. Also, they should be able to see the comments on the post.
 
 ### 2. Storage Management with Travel Mates
 
@@ -407,9 +418,9 @@ Rev. 1.0 2021-10-15 - initial version
 2. User clicks on the “+” button on user's repository list page.
 3. Repository create page contains collaborators, repository name, fork, place field and repository visibility.
 4. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field(corresponding page pops up). When the user checks the user, the user is added to the repository.
-5-1. If the user arrived this page by clicking on the fork button of the post of other person, the fork field is visible and place field should be the forked place. The fork field should specify the name of that repository. 
-5-2. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty and fork field is invisible. User can search for the place by clicking button next to the place input.
-6. There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
+   5-1. If the user arrived this page by clicking on the fork button of the post of other person, the fork field is visible and place field should be the forked place. The fork field should specify the name of that repository. 
+   5-2. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty and fork field is invisible. User can search for the place by clicking button next to the place input.
+5. There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
 
 #### Exceptions
 
@@ -437,6 +448,7 @@ Rev. 1.0 2021-10-15 - initial version
 2. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
 
 #### Exceptions
+
 - Concurrency issues: the other group member has already invited A just at the time when the user was trying to add A
 
 #### Acceptance Test
@@ -509,11 +521,13 @@ Rev. 1.0 2021-10-15 - initial version
 1. User clicks on the “Edit”/”Delete” button on the specific discussion page.
 2. Edit: User sees the title and content field change to the input field. There is a back edit button and a confirm button. User can commit the changes  by clicking the confirm button.
 3. Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
-   
+
 #### Exceptions
+
 - Edit: The user does not fill out all the required fields.
 
 #### Acceptance test
+
 - Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
 - Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
 
@@ -951,6 +965,7 @@ There's no appropriate results: the search tab shows just empty each part: place
 2. If the user clicks the link, the user moves into the friend's repository list page.
 
 #### Exceptions
+
 - No common repository exists : shows '0 repository' and empty list and warning message.
 
 #### Acceptance test
