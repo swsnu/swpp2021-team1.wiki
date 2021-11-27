@@ -122,6 +122,8 @@ status_code priority : 405 > 401 > 403 > 404 > 400 > 410 > 411
 
 [View Detail](https://app.moqups.com/lKxvXrZUaaJxWTiS75hmSxT134ner2GU/edit/page/a1d1341ad)
 
+![image](https://user-images.githubusercontent.com/62324495/143670062-bcaed43a-d4a1-4b51-b2b1-54201c2669be.png)
+
 ### Component Description
 
 #### Container
