@@ -235,6 +235,12 @@ User can add, delete, reorder travel places.
 User can classify photos by places.  
 User can find edited travel route at the `RoutePreview`.  
 
+20. `LabelSection`
+
+Page for classify photos with custom labels.  
+User can add, delete labels and edit label name.  
+User can classify photos by labels. (Many-to-Many)  
+
 
 #### PopUp
 
