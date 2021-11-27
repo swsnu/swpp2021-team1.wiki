@@ -156,7 +156,8 @@ Each button chages tab to Group/Mine/Settings.
 7. `RepositoryCreate`
 
 Creating repository.  
-User can select repository name, travel period, place and collaborators.  
+User can select repository name, travel period, travel region and collaborators.  
+If user was redirected to this page by fork route, travel region would be locked.  
 User can invite collaborators by clicking add collaborator button to pops up AddCollaborator.  
 There is validation check for repository name, travel period.  
 Redirect to RepositoryDetail if confirm create.
@@ -221,6 +222,19 @@ User can add comment or edit/delete comment.
 Total post list page.  
 Same as post preview page except it display all of the post for the repository.
 
+18. `RoutePreview`
+
+Summary of travel route.  
+User can redirect to detailed place page, fork route, and experience travel.  
+User can thumbnail image of travel places when mouse over on the place on the map.  
+
+19. `PlaceDetail`
+
+Detailed page of travel places.  
+User can add, delete, reorder travel places.  
+User can classify photos by places.  
+User can find edited travel route at the `RoutePreview`.  
+
 
 #### PopUp
 
@@ -252,6 +266,17 @@ User preview which photos he/she selected.
 
 Pop up for focusing photos.  
 User can edit tags by writing on input fields below.  
+
+6. `SearchPlace`
+
+Pop up for searching places.  
+User can select places or region for travel.  
+
+7. `Travel`
+
+Pop up for experiencing travel.  
+User can recall travel by watching random photos of each travel places.  
+User can also find corresponding places on the map.  
 
 #### Component
 
@@ -291,6 +316,12 @@ Rendered by PostPreview / PostList.
 
 This component helps to select photos during creating post.  
 Rendered by PostCreate.  
+
+7. `Place`
+
+This component represent a place and photos belonging to the place.  
+This component is draggable.  
+Rendered by PlaceDetail.  
 
 ## Services
 
