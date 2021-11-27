@@ -9,6 +9,7 @@
 - Rev. 1.1 2021-10-30 - add account setting story, add check user's profile, editing create repository story, editing all of friends story
 - Rev. 1.2 2021-11-13 - edit viewing exist photo not to show the uploader and date, change the term 'photo comment' into 'photo tag', change photo delete scenario to delete multiple photos, delete multiple photo delete scenario, change discussion edit scenario
 - Rev. 1.3 2021-11-16 - delete the feature comparing the plan route and the real route, delete the feature adding a icon image to a custom label. 
+- Rev. 1.4 2021-11-27 - edit the details of user stories related to travel route to fit the implementation. add acceptance tests for user stories related to photo and travel route.
 
 ## Project Abstract
 
@@ -160,7 +161,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
+ - Given a browsed photo file and click confirm button. There must be a new photo at the last of the photo section.
 
 ### View an existing photo <span style="color:#00B000">[sprint 3]</span>
 
@@ -180,11 +181,11 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Exceptions
 
- * to be added
+ - none
 
 #### Acceptance test
 
- * to be added
+ - Given repository with more then one photos. There must be photos in the Group Tab.
 
 ### Edit a tag of an existing photo <span style="color:#00B000">[sprint 3]</span>
 
@@ -210,7 +211,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
+ - Pop-up photo and edit comment. Pop-up again. There must be edited comment.
 
 ### Delete an existing photo <span style="color:#00B000">[sprint 3]</span>
 
@@ -232,11 +233,11 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Exceptions
 
- * to be added
+ - none
 
 #### Acceptance test
 
- * to be added
+ - Given delete button click and check all photos. Given confirm button click. The photos must not be in anywhere.
 
 
 ### Make a custom label <span style="color:#B000B0">[sprint 4]</span>
@@ -419,32 +420,6 @@ Rev. 1.0 2021-10-15 - initial version
 
 - Given the user has filled out all the required fields to create the repository. When the user clicks on the “create” button, the user is successfully redirected to the newly created repository page.
 
-### Attach Place label to the Photo <span style="color:#B000B0">[sprint 4]</span>
-
-#### Actors
-
-- a member in the same group travelers that has been invited to the corresponding repository
-
-#### Precondition
-
-- The member has to be a registered user and logged in. 
-
-- The member has to be invited to the repository and therefore a member of that group travelers.
-
-#### Scenario
-
-1. User clicks on the + button of one places label.
-2. All of the photos have empty circle on the right side. The user can check the photos to add to the corresponding label by clicking on the photos. After user choose all the photos, he/she clicks + button once again, and then the photos are successfully added to the place label.
-3. User can register the new place label by clicking on the “new” button on the places field.
-
-#### Exceptions
-
-- The user does not check any photo.
-
-#### Acceptance test
-
-- Given the user has clicked + button after he/she has checked the photos. Then the user should see the newly added photos in the corresponding place label field.
-
 ### Invite Additional Group Member <span style="color:#0080B0">[sprint 2]</span>
 
 #### Actors
@@ -597,7 +572,31 @@ Rev. 1.0 2021-10-15 - initial version
 
 ### 3. Visualization and Treating the Travel Route
 
-### Add New Place on Travel Route that Already Visited. <span style="color:#B000B0">[sprint 4]</span>
+### Watching Classified Contents with Travel Routes of the Repository <span style="color:#B000B0">[sprint 4]</span>
+
+#### Actor
+
+- Those who want to looking back travel memories based on travel routes.
+
+#### Precondition
+
+- User has logged in.
+- User is at the repository of the travel he/she want.
+
+#### Scenario
+
+1. User clicks Group Tab.
+2. User can find travel route and representative photos of travel places float above the places.
+
+#### Exceptions
+
+ - none
+
+#### Acceptance test
+
+ - Given place route. There must be red lines and sparkle icons on the google map.
+
+### Add New Place on Travel Route. <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -611,63 +610,24 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "History" button bottom right to the "Route" text.
-2. Tab will changed to 'history tab'.
-3. User clicks "Edit" button at the history tab.
-4. The page with list of places pops up.
+1. User clicks "View Detail" button bottom right to the "Route" text.
+2. User can find place lists at the page.
+3. User clicks "+" button.
+4. The page for searching places pops up.
 5. User types place's name what he/she wants to add in the search bar at the top.
 6. Recommandation based on typed place name will be dropped down from search bar.
-7. If user selects one of recommandation, the search bar is populated with the name of the place and drop down list will be rolled up.
-8. User clicks "+" button next to search bar. If drop down list hadn't rolled up, drop down list will be rolled up.
-9. New place that was in the search bar is added in the list with "time" input field.
-10. User can write visited time on the input field if they want.
-11. User shuts down the page and travel route will be modified.
+7. If user selects one of recommandation and click confirm, pop up closed.
+8. User can find new places at the bottom of the list.
 
 #### Exception
 
-- User clicks "+" button with invalid place name.
-  - System alert 'Cannot find such place' and search bar cleared.
+- none
 
 #### Acceptance test
 
- * to be added
+ - Given new place. There must be new place at the bottom of the list with appropriate name.
 
-### Add New Place on Travel Route that Want to Visit. <span style="color:#B000B0">[sprint 4]</span>
-
-#### Actor
-
-- Those who want to add places where they want to visit on their travel route.
-
-#### Precondition
-
-- User has logged in.
-- User is on the repository page of the travel.
-- User is the group member of the repository.
-
-#### Scenario
-
-1. User clicks "Plan" button next to the "History" button.
-2. Tab will changed to 'plan tab'.
-3. User clicks "Edit" button at the history tab.
-4. The page with list of places pops up.
-5. User types place's name what he/she wants to add in the search bar at the top.
-6. Recommandation based on typed place name will be dropped down from search bar.
-7. If user selects one of recommandation, the search bar is populated with the name of the place and drop down list will be rolled up.
-8. User clicks "+" button next to search bar. If drop down list hadn't rolled up, drop down list will be rolled up.
-9. New place that was in the search bar is added in the list with "time" input field.
-10. User can write visited time on the input field if they want.
-11. User shuts down the page and travel route will be modified.
-
-#### Exception
-
-- User clicks "+" button with invalid place name.
-  - System alert 'Cannot find such place' and search bar cleared.
-
-#### Acceptance test
-
- * to be added
-
-### Edit New Place on Travel Route on Specific Tab. <span style="color:#B000B0">[sprint 4]</span>
+### Edit New Place on Travel Route. <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -682,25 +642,26 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "Edit" button at the history tab.
-2. The page with list of places pops up.
+1. User clicks "Edit" button at the Place Detail page.
+2. Not-assigned photo list appear at the top of the page.
 3. User can reorder places in the list with drag-drop.
-4. User can delete places in the list by clicking "X" button next to the places.
-5. User can modify visited time by writing another text in the time input field.
-6. User shut down the page and travel route will be modified.
+4. User can delete places in the list by clicking trash can icon next to the places.
+5. User can select photos and click ↑ or ↓ button next to the places.
+6. Each button throw up photos from the place to not-assigned photo list or take off photos to the place from not-assigned-photo list.
+7. User click confirm button and travel route will be modified.
 
 #### Exception
 
 - Other user already modified path before the user complete modifying path.
-  - System alert 'Travel route had been modified. Refresh the page please.' and route not be modified.
+  - They are overwritten in the order in which they were modified first.
 
 #### Exceptions
 
- * to be added
+ - none
 
 #### Acceptance test
 
- * to be added
+ - Move one photo to place A to place B. The photo must not be in place A and must be in place B.
 
 ### Fork Other Repository's Travel Route <span style="color:#B000B0">[sprint 4]</span>
 
@@ -715,10 +676,9 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "History" or "Plan" tab depending on which path he/she want to copy.
-2. User clicks "Fork" button below the "Route" text.
-3. System redirects to repository create page.
-4. The repository create page indicates at the top which repository's travel route user copied to.
+1. User clicks "Fork" button below the "Route" text.
+2. System redirects to repository create page.
+3. The repository create page indicates at the top which repository's travel route user copied to.
 
 #### Exception
 
@@ -729,31 +689,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
-
-### Watching Classified Contents with Travel Routes of the Repository <span style="color:#B000B0">[sprint 4]</span>
-
-#### Actor
-
-- Those who want to looking back travel memories based on travel routes.
-
-#### Precondition
-
-- User has logged in.
-- User is at the repository of the travel he/she want.
-
-#### Scenario
-
-1. User clicks history tab.
-2. User can find travel route and representative photos of travel places float above the places.
-
-#### Exceptions
-
- * to be added
-
-#### Acceptance test
-
- * to be added
+ - Given fork button click. The page must redirected to create repository page with locked region.
 
 ### Experience the Travel <span style="color:#B000B0">[sprint 4]</span>
 
@@ -769,7 +705,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "Journey" button next to the "Route" text.
+1. User clicks "Travel" button next to the "Route" text.
 2. System picks a few random pictures from each place on the travel route and sorts them in chronological order.
 3. The page darkens and the first picture appears.
 4. User can click on a picture to go to the next picture or click the "x" button in the upper right corner to exit "Journey" immediately.
@@ -785,7 +721,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
+ - Given "Travel" button click. There must be a google map and photo.
 
 ### 4. Function as SNS
 
