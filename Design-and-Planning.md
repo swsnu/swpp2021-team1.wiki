@@ -8,7 +8,9 @@
 ### Document Revision History  
 - Rev. 1.0 2021-10-24 - initial version
 - Rev. 1.1 2021-11-13 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 3.
-- Rev. 1.2 2021-11-27 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 4. <- 다들 해당하는 파트 수정해주세요.
+- Rev. 1.2 2021-11-18 - edit `put` method in photo API.
+- Rev. 1.3 2021-11-27 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 4. <- 다들 해당하는 파트 수정해주세요.
+
 ## System Architecture  
 
 ![image](https://user-images.githubusercontent.com/62324495/139525315-2f090be4-1e0a-48bc-b82d-6f82d0104b35.png)
