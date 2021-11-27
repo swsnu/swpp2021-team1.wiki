@@ -349,81 +349,88 @@ Rendered by PlaceDetail.
 ### Axios Design
 ![Axios Diagram](https://i.imgur.com/gxH1KRI.jpg)
 
-### States
+  ### States
 
-| Model      | State             | Description                                                  |
-| ---------- | ----------------- | ------------------------------------------------------------ |
-| Auth       | isLoading         | Pending server's response.                                   |
-|            | hasError          | Occurs error during communicate with server.                 |
-|            | account           | User's account info. `null` if user doesn't sign in          |
-| Repos      | isLoading         | Pending server's response.                                   |
-|            | hasError          | Occurs error during communicate with server.                 |
-|            | currentRepo       | Currently viewing repository                                 |
-|            | repoList          | Currently viewing user's repository list                     |
-| Photo      | isLoading         | Pending server's response.                                   |
-|            | hasError          | Occurs error during communicate with server.                 |
-|            | currentPhoto      | Currently viewing photo.                                     |
-|            | photoList         | Currently viewing repository's photo list.                   |
-| Discussion | isLoading         | Pending server's response.                                   |
-|            | hasError          | Occurs error during communicate with server.                 |
-|            | currentDiscussion | Currently viewing discussion.                                |
-|            | discussionList    | Currently viewing user's / repository's discussion list      |
-| Post       | loading           | Loading Status (`"idle" | "pending" | "succeeded" | "failed"`) |
-|            | currentPost       | Post the user is currently viewing.                          |
-|            | entities          | List of posts of current user/repository.                    |
-|Route       |isLoading          | Pending server's response.                                   |
-|            |isQueryLoading     |Pending server's query response.                              |
-|            |hasError           |Occurs error during communicate with server.                  |
-|            |hasConcurrentError |Occurs concurrent error during editing route.                 |
-|            |currentRoute       |Currently viewing route.                                      |
-|            |queryResult        |Result for place search.                                      |
+  | Model      | State              | Description                                                  |
+  | ---------- | ------------------ | ------------------------------------------------------------ |
+  | Auth       | isLoading          | Pending server's response.                                   |
+  |            | hasError           | Occurs error during communicate with server.                 |
+  |            | account            | User's account info. `null` if user doesn't sign in          |
+  | Repos      | isLoading          | Pending server's response.                                   |
+  |            | hasError           | Occurs error during communicate with server.                 |
+  |            | currentRepo        | Currently viewing repository                                 |
+  |            | repoList           | Currently viewing user's repository list                     |
+  | Photo      | isLoading          | Pending server's response.                                   |
+  |            | hasError           | Occurs error during communicate with server.                 |
+  |            | currentPhoto       | Currently viewing photo.                                     |
+  |            | photoList          | Currently viewing repository's photo list.                   |
+  | Discussion | isLoading          | Pending server's response.                                   |
+  |            | hasError           | Occurs error during communicate with server.                 |
+  |            | currentDiscussion  | Currently viewing discussion.                                |
+  |            | discussionList     | Currently viewing user's / repository's discussion list      |
+  | Post       | loading            | Loading Status (`"idle" | "pending" | "succeeded" | "failed"`) |
+  |            | currentPost        | Post the user is currently viewing.                          |
+  |            | entities           | List of posts of current user/repository.                    |
+  | Route      | isLoading          | Pending server's response.                                   |
+  |            | isQueryLoading     | Pending server's query response.                             |
+  |            | hasError           | Occurs error during communicate with server.                 |
+  |            | hasConcurrentError | Occurs concurrent error during editing route.                |
+  |            | currentRoute       | Currently viewing route.                                     |
+  |            | queryResult        | Result for place search.                                     |
+  | Labels     | loading            | Loading Status (`"idle" | "pending" | "succeeded" | "failed"`) |
+  |            | entities           | List of labels of current user on the current repository.    |
 
-### Actions
+  ### Actions
 
-| Model      | Action             | Function                                                     |
-| ---------- | ------------------ | ------------------------------------------------------------ |
-| Auth       | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
-|            | handleError        | Set hasError false after handling errors.                    |
-|            | signIn             | Request server to user can sign in with email and password.  |
-|            | signUp             | Request server to user can sign up with the user informations. |
-|            | fetchUser          |                                                              |
-| Repos      | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
-|            | handleError        | Set hasError false after handling errors.                    |
-|            | fetchRepositories  | Get repository list of `username`.                           |
-|            | createRepository   | Add new repository and put to the server database.           |
-|            | editRepository     | Edit repository name, period, place, settings of `repoID`.   |
-|            | removeRepository   | Delete repository of `repoID`.                               |
-|            | addCollaborators   | Modify collaborator list of `repoID`.                        |
-|            | fetchRepository    | Load repository info from server by `repoID` and set current repository. |
-| Photo      | fetchPhotos        | fetch `repo_id`'s photo list.                                |
-|            | uploadPhotos       | upload `repo_id`'s photos.                                   |
-|            | editPhotos         | change list of `photo_id`s' photo tag.                       |
-|            | removePhotos       | delete list of `photo_id`s' photos.                          |
-| Discussion | fetchDiscussions   | fetch `repo_id`'s discussion list.                           |
-|            | createDiscussion   | create `repo_id`'s discussion.                               |
-|            | fetchDiscussion    | fetch `discussion_id`'s discussion.                          |
-|            | editDiscussion     | change `discussion_id`'s discussion to `discussion` object.  |
-|            | removeDiscussion   | delete `discussion_id`'s discussion.                         |
-|            | createComment      | create `discussion_id`'s comment.                            |
-|            | editComment        | edit `comment_id`'s comment.                                 |
-|            | removeComment      | delete `comment_id`'s comment.                               |
-| Post       | fetchPostComments  | fetch comment list of `post_id`                              |
-|            | newPostComment     | create comment on `post_id`                                  |
-|            | postCommentEdited  | edit comment `comment_id`, on `post_id`                      |
-|            | postCommentDeleted | delete comment `comment_id` on `post_id`                     |
-|            | fetchUserPosts     | fetch post list of `username`                                |
-|            | fetchRepoPosts     | fetch post list of `repo_id`                                 |
-|            | newRepoPost        | create new post on `repo_id`                                 |
-|            | fetchSinglePost    | fetch detail of post `post_id`                               |
-|            | postEdited         | edit post `post_id`                                          |
-|            | postDeleted        | delete post `post_id`                                        |
-|Route       |fetchRoute          | fetch `repo_id`'s route.                                     |
-|            |addPlace            | add place_id to route.                                       |
-|            |editPlaces          | edit places to route.                                        |
-|            |searchRegion        | get region search result of `querystring`.                   |
-|            |searchPlace         | get place search result of `querystring`.                    |
-|            |editRegion          | set `repo_id`'s region to place_id.                          |
-|            |forkRoute           | set `repo_id`'s route to `forked_repo_id`'s route.           |
+  | Model      | Action             | Function                                                     |
+  | ---------- | ------------------ | ------------------------------------------------------------ |
+  | Auth       | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
+  |            | handleError        | Set hasError false after handling errors.                    |
+  |            | signIn             | Request server to user can sign in with email and password.  |
+  |            | signUp             | Request server to user can sign up with the user informations. |
+  |            | fetchUser          |                                                              |
+  | Repos      | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
+  |            | handleError        | Set hasError false after handling errors.                    |
+  |            | fetchRepositories  | Get repository list of `username`.                           |
+  |            | createRepository   | Add new repository and put to the server database.           |
+  |            | editRepository     | Edit repository name, period, place, settings of `repoID`.   |
+  |            | removeRepository   | Delete repository of `repoID`.                               |
+  |            | addCollaborators   | Modify collaborator list of `repoID`.                        |
+  |            | fetchRepository    | Load repository info from server by `repoID` and set current repository. |
+  | Photo      | fetchPhotos        | fetch `repo_id`'s photo list.                                |
+  |            | uploadPhotos       | upload `repo_id`'s photos.                                   |
+  |            | editPhotos         | change list of `photo_id`s' photo tag.                       |
+  |            | removePhotos       | delete list of `photo_id`s' photos.                          |
+  | Discussion | fetchDiscussions   | fetch `repo_id`'s discussion list.                           |
+  |            | createDiscussion   | create `repo_id`'s discussion.                               |
+  |            | fetchDiscussion    | fetch `discussion_id`'s discussion.                          |
+  |            | editDiscussion     | change `discussion_id`'s discussion to `discussion` object.  |
+  |            | removeDiscussion   | delete `discussion_id`'s discussion.                         |
+  |            | createComment      | create `discussion_id`'s comment.                            |
+  |            | editComment        | edit `comment_id`'s comment.                                 |
+  |            | removeComment      | delete `comment_id`'s comment.                               |
+  | Post       | fetchPostComments  | fetch comment list of `post_id`                              |
+  |            | newPostComment     | create comment on `post_id`                                  |
+  |            | postCommentEdited  | edit comment `comment_id`, on `post_id`                      |
+  |            | postCommentDeleted | delete comment `comment_id` on `post_id`                     |
+  |            | fetchUserPosts     | fetch post list of `username`                                |
+  |            | fetchRepoPosts     | fetch post list of `repo_id`                                 |
+  |            | newRepoPost        | create new post on `repo_id`                                 |
+  |            | fetchSinglePost    | fetch detail of post `post_id`                               |
+  |            | postEdited         | edit post `post_id`                                          |
+  |            | postDeleted        | delete post `post_id`                                        |
+  | Route      | fetchRoute         | fetch `repo_id`'s route.                                     |
+  |            | addPlace           | add place_id to route.                                       |
+  |            | editPlaces         | edit places to route.                                        |
+  |            | searchRegion       | get region search result of `querystring`.                   |
+  |            | searchPlace        | get place search result of `querystring`.                    |
+  |            | editRegion         | set `repo_id`'s region to place_id.                          |
+  |            | forkRoute          | set `repo_id`'s route to `forked_repo_id`'s route.           |
+  | Labels     | `loadLabels`       | fetch the list of labels for current repo + user             |
+  |            | `newLabel`         | add a new label for current repo + user                      |
+  |            | `editLabel`        | edit name of an existing label                               |
+  |            | `deleteOneLabel`   | delete an existing label                                     |
+  |            | `setLabelsIdle`    | set the `loading` state to `"idle"` so that the labels can be re-loaded |
 
 
 ## Views
