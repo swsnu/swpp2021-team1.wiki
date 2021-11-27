@@ -7,8 +7,8 @@
   
 ### Document Revision History  
 - Rev. 1.0 2021-10-24 - initial version
-- Rev. 1.1 2021-11-13 - add states/actions for sprint 3, edit component relation, add component description, add API for sprint 3, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views,
-
+- Rev. 1.1 2021-11-13 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 3.
+- Rev. 1.2 2021-11-27 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 4. <- 다들 해당하는 파트 수정해주세요.
 ## System Architecture  
 
 ![image](https://user-images.githubusercontent.com/62324495/139525315-2f090be4-1e0a-48bc-b82d-6f82d0104b35.png)
