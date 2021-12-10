@@ -45,7 +45,7 @@
 | /api/users/:username/                                        | DELETE |                              -                               |                              -                               |
 |                                                              |  PUT   |  { username, bio, visibility, real_name, email, password }   | { username, bio, profile_picture?, visibility, real_name, email } |
 |                                                              |  GET   |                              -                               | { username, bio, profile_picture?, visibility, real_name?, email?, friends? : list( { username, profile_picture?, bio } ) } |
-| /api/users/:username/profile-picture/                        |  POST  |                     FILES[image] : file                      |                              -                               |
+| /api/users/:username/profile-picture/                        |  POST  |                     FILES[image] : file                      |                              { profile_picture }                              |
 |                                                              | DELETE |                              -                               |                              -                               |
 | /api/users/:username/friends/                                |  GET   |                              -                               |         list( { username, profile_picture?, bio } )          |
 | /api/users/:username/<br/>friends/:username/                 |  POST  |                              -                               |         list( { username, profile_picture?, bio } )          |
