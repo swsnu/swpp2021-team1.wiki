@@ -10,6 +10,7 @@
 - Rev. 1.1 2021-11-13 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 3.
 - Rev. 1.2 2021-11-18 - edit `put` method in photo API.
 - Rev. 1.3 2021-11-27 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 4.
+- Rev. 1.4 2021-12-11 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 5. edit system architecture description.
 
 ## System Architecture  
 
