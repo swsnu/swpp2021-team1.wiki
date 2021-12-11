@@ -14,11 +14,7 @@
 
 ## System Architecture  
 
-![image](https://user-images.githubusercontent.com/62324495/139525315-2f090be4-1e0a-48bc-b82d-6f82d0104b35.png)
-
-- client-server pattern : The application uses the proxy for frontend and backend communication, thereby, the client-server pattern.
-- MVT pattern : The Django model decides the DB(SQLite)'s schema, and the Django view processes the information. The frontend serves as an overall template. Therefore, the application follows the MVT pattern.
-- Flux pattern : Redux manages and updates the state, so the inner side of the frontend follows the Flux pattern.
+![image](https://user-images.githubusercontent.com/62324495/145669646-1b409be3-80dc-4c86-b245-5a154bfcc59d.png)
 
 ## Backend
 
