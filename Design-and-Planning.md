@@ -145,7 +145,7 @@ User can sign up if he/she doesn't have account by clicking Sign Up button.
 2. `Sidebar`
 
 The sidebar offers navigation between pages. The user can move to posts, repositories, explore, notifications via the sidebar menu.
-At the bottom of the sidebar, it shows the current logged-in user's full name and their profile picture in a small area. The sidebar saves the login session here, and therefore works as a global session manager for the app.
+At the bottom of the sidebar, it shows the current logged-in user's full name and their profile picture in a small area. The sidebar saves the login session here, and therefore works as a global session manager for the app(including notification session).
 When clicking on the user info, a dropdown menu containing 'Settings' and 'Sign out' shows up. By clicking on 'Settings', the user can move to the Account Settings page. Also, they can sign out of the app by clicking on 'Sign out'.
 
 3. `Profile`
@@ -264,6 +264,32 @@ Page for classify photos with custom labels.
 User can add, delete labels and edit label name.  
 User can classify photos by labels. (Many-to-Many)  
 
+21. `RepositoryHeader`
+
+Header of repository page.  
+User can turn on/off button at the right-side of title.  
+Then, the repository appears in other users' feed.  
+
+22. `NotificationList`
+
+List of notifications for the user.  
+User can click notifications to redirect and check it.  
+
+23. `Feed`
+
+Feed tab for the user.  
+User can check recent posts/repositories of friends or trends or etc.  
+
+24. `Search`
+
+Search tab for find user or repository.  
+User can find user by name.  
+User can find repository by name.  
+User can find repository by region.  
+
+25. `Explore`
+Explore page.  
+Render Search and Feed tab.  
 
 #### PopUp
 
@@ -352,6 +378,32 @@ This component represent a place and photos belonging to the place.
 This component is draggable.  
 Rendered by PlaceDetail.  
 
+8. `Notification`
+
+This component represent notification that does not need to response.  
+Rendered by NotificationList.  
+
+9. `NotificationResponse`
+
+This component represent notification that user must have to response.  
+Rendered by NotificationList.  
+
+10. `FeedEntry`
+
+This component represent each entries for feed.  
+Rendered by Feed.  
+
+11. `FeedEntryRepoPost`
+
+This component is special case of FeedEntry.  
+It represent feed post with repository type.  
+Rendered by Feed.  
+
+12. `RepositorySearch`
+
+This component represent each entry of search result for repository.  
+Rendered by Search.  
+
 ## Services
 
 ### Axios Design
@@ -387,6 +439,14 @@ Rendered by PlaceDetail.
   |            | queryResult        | Result for place search.                                     |
   | Labels     | loading            | Loading Status (`"idle" | "pending" | "succeeded" | "failed"`) |
   |            | entities           | List of labels of current user on the current repository.    |
+  | Notices    | isLoading          | Pending server's response.                                   |
+  |            | hasError           | Occurs error during communicate with server.                 |
+  |            | notifications      | List of notifications of the user.                           |
+  |            | count              | Number of new notifications of the user.                     |
+  | Search     | isLoading          | Pending server's response.                                   |
+  |            | userResult         | List of user search result.                                  |
+  |            | repositoryResult   | List of repository search result.                            |
+  |            | searchInfo         | Recently searched query and mode.                            |
 
   ### Actions
 
@@ -434,11 +494,20 @@ Rendered by PlaceDetail.
   |            | searchPlace        | get place search result of `querystring`.                    |
   |            | editRegion         | set `repo_id`'s region to place_id.                          |
   |            | forkRoute          | set `repo_id`'s route to `forked_repo_id`'s route.           |
-  | Labels     | `loadLabels`       | fetch the list of labels for current repo + user             |
-  |            | `newLabel`         | add a new label for current repo + user                      |
-  |            | `editLabel`        | edit name of an existing label                               |
-  |            | `deleteOneLabel`   | delete an existing label                                     |
-  |            | `setLabelsIdle`    | set the `loading` state to `"idle"` so that the labels can be re-loaded |
+  | Labels     | loadLabels         | fetch the list of labels for current repo + user             |
+  |            | newLabel           | add a new label for current repo + user                      |
+  |            | editLabel          | edit name of an existing label                               |
+  |            | deleteOneLabel     | delete an existing label                                     |
+  |            | setLabelsIdle      | set the `loading` state to `"idle"` so that the labels can be re-loaded |
+  | Notices    | fetchSession       | fetch session for notifications. - number of new notifications. |
+  |            | fetchNotifications | fetch all notifications for user                             |
+  |            | responseNotification | response `yes` or `no` answer to specific `notification_id` |
+  | Search     | saveSearchInfo     | save search info to `searchInfo` state.                      |
+  |            | searchUser         | search user by name and save result.                         |
+  |            | searchRepostiory   | search repository by name and save result.                   |
+  |            | searchRegion       | search repository by region and save result.                 |
+
+
 
 
 ## Views
