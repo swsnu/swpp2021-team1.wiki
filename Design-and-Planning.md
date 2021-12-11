@@ -29,7 +29,7 @@
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
 
-![image](https://user-images.githubusercontent.com/62324495/143667963-8f66c790-71fc-4227-b086-adcf5cccef44.png)
+![image](https://user-images.githubusercontent.com/62324495/145668359-ee9f1573-6609-4287-9dc1-0db37cce5218.png)
 
 ### API
 
