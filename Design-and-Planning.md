@@ -24,7 +24,7 @@
 ### Model ER-Diagram
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/aebb67364)
 
-![image](https://user-images.githubusercontent.com/62324495/143667878-07956692-871f-479a-ad02-9cb6b6a7eab1.png)
+![image](https://user-images.githubusercontent.com/62324495/145668277-d82e3e8c-58e7-4e2a-a8d0-89cdb873d5ba.png)
 
 ### Django Model Schema
 [View Detail](https://app.moqups.com/qXu3pfH3aO5Pa467voJqiOJHYINiiBmI/view/page/a4aa60ece)
