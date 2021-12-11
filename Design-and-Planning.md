@@ -518,14 +518,14 @@ _Note_|FrontEnd : PhotoList, FocusedPhoto & BackEnd : /api/photos
 _Note_|FrontEnd : Detail page(create, list, detail) & BackEnd :/api/discussions
 **Comment** | Managing comment for both posts and discussions / Managing ‘Likes’ | 1 | 3 |  김도현,<br/> 송수빈
 _Note_|FrontEnd : Comment(create, list), Likes(do, undo, counts) & BackEnd : /api/comments/
-**Label** | Creating labels and attaching labels to photos / Providing short flip comment for each photos | 5 | 4 |  
+**Label** | Creating labels and attaching labels to photos / Providing short flip comment for each photos | 5 | 4 |  김도현,<br/> 송수빈
 _Note_|FrontEnd : Label(list, detail), Place(list, detail) & BackEnd : /api/labels/mine, /api/labels/places
-**Route** | Using external map API / Providing drag&drop route editor for travel route / Route presentation **Challenging** | 5 | 4 |  
-**Fork**| Fork other repo’s route | 2 | 4 |  
-**Feed** | Feed content | 4 | 5 |  
-**Search**| ExploreTab for searching others’ posts and repositories | 3 | 5 |  
+**Route** | Using external map API / Providing drag&drop route editor for travel route / Route presentation **Challenging** | 5 | 4 |  김진영,<br/> 이유나
+**Fork**| Fork other repo’s route | 2 | 4 |  김진영, <br/> 이유나
+**Feed** | Feed content | 4 | 5 |  송수빈, <br/> 이유나
+**Search**| ExploreTab for searching others’ posts and repositories | 3 | 5 |  김진영,<br/>이유나
 _Note_|FrontEnd : ExploreTab, Search & BackEnd : /api/explore
-**Notification**| Managing notifications | 4 | 5 |  
+**Notification**| Managing notifications | 4 | 5 |  김도현, <br/> 김진영
 _Note_|FrontEnd : NoticeList(sending, approving) & BackEnd : /api/notifications
 **Wrap-up**| Design, Testing, Report, Presentation | - | 1~5 |
 
