@@ -170,8 +170,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Exceptions
 
-- The user tries to change to unvalid information.
-  - Alert 'You cannot change {field name} to {field value}'
+- The user inputs invalid email/full name/password.
+  - Disable the Submit button and indicate to the user what is wrong.
 
 #### Acceptance Test
 
