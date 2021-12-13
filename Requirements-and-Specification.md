@@ -162,10 +162,10 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. The actor click 'settings' in side bar of the page.
-2. The actor can see various buttons like change email, change password, change display name and bio.
-3. The actor clicks one of them and corresponding text changes to input field.
-4. The actor writes text he/she want and clicks the button again to save the changes.
+1. The actor clicks his/her name on the bottom and also clicks the 'settings' button.
+2. The actor can see input spaces for email, password, full name and bio. Also can see selection for the account visibility.
+3. The actor clicks one of them and corresponding text changes to input field or selects for the account visibility.
+4. The actor writes text he/she want and clicks the 'save changes' button to save the changes.
 
 #### Exceptions
 
@@ -263,7 +263,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. The user clicks delete on photo secion, and enters the delete mode.
+1. The user clicks delete on photo session, and enters the delete mode.
 2. The user can hit checkbox of the photos which he/she want to delete.
 3. The user hit commit button.
 4. An alert — ‘Are you sure to delete this photo? Proceed / Cancel’ — pops up. The user clicks on ‘Proceed’.
