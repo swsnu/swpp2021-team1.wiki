@@ -173,6 +173,10 @@ Rev. 1.0 2021-10-15 - initial version
 - The user tries to change to unvalid information.
   - Alert 'You cannot change {field name} to {field value}'
 
+#### Acceptance Test
+
+- Try to change email, password, full name and bio of an account. And check if the information is changed correctly.
+
 ### Upload travel photos <span style="color:#00B000">[sprint 3]</span>
 
 #### Actor
@@ -187,7 +191,7 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. The user enters the repository they want.
-2. The user clicks the ‘Upload’ button placed in the upper-right side of the ‘Photos’ section.
+2. The user clicks the ‘+’ button placed in the upper-right side of the ‘Photos’ section.
 3. File selector window pops up, and the user selects photos from their local storage. (The user can only select image files. *e.g.*, `.jpg`, `.png`, …
 4. The uploaded images get added to the photos grid in the ‘Photos’ section.
 
