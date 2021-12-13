@@ -84,14 +84,14 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. The actor enters the login page.
-2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window promprting user info shows up.
+2. The actor clicks on the 'Sign up' button on the main page. Then, a pop-up window prompting user info shows up.
 3. The actor enters their email address, desired password, username, display name, and bio.
-4. The actor clicks the 'Confirm' button. Then the user is alerted 'Welcome to ReJourN', and redirected to the main page.
+4. The actor clicks the 'Confirm' button. Then the user signs up successfully and redirected to the main page as logged in.
 
 #### Exceptions
 
-- The user tries to sign up with an existing email or username.
-  - Alert 'Existing email', or 'Existing username'
+- The user tries to sign up with an existing username.
+  - When the user clicks duplicate check button, the alert 'You cannot use the name.' shows up.
 
 #### Acceptance Test
 
@@ -111,13 +111,13 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. The user enters the login page.
-2. The user enters their email address and password in the fields.
+2. The user enters the username and password in the fields.
 3. The user hits 'Sign in', then the user is redirected to the main page.
 
 #### Exceptions
 
 - The entered email or password is wrong
-  - Alert 'Email or password is wrong.'
+  - Alert 'Log in failed'
 
 #### Acceptance Test
 
@@ -136,10 +136,9 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. The actor can watch profile at the top of the page.
-2. The actor can watch the user's post list.
-3. The actor can watch '+' button if the user is himself/herself.
-   4-1. The actor can also enter the same page by clicking `posts` tab at the side bar if he/she want to enter his/her profile page. 
-   4-2. If the actor is at the user's repository list page so can watch the user's profile but cannot watch the user's post list, the actor click link at the user's profile like '25 posts' and simply moves to the main page of the user.
+2. The actor can watch the user's post list when he/she clicks the 'show posts' button. The actor can also enter his/her post list page by clicking `posts` tab at the side bar.
+3. The actor can watch the user's repository list when he/she clicks the 'show repos' button. The actor can also enter his/her post list page by clicking `repositories` tab at the side bar.
+4. The actor can click '+' button if the he/she is on the own post list page and upload a new post.
 
 #### Exceptions
 
@@ -149,7 +148,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 - Check there is profile and posts correctly.
 - Check there is profile and posts of the actor if clicks `posts` tab at the side bar.
-
+- Check there is profile and repositories of the actor if clicks `repositories` tab at the side bar.
 
 ### Change account information <span style="color:#0080B0">[sprint 2]</span>
 
