@@ -11,6 +11,7 @@
 - Rev. 1.2 2021-11-13 - edit viewing exist photo not to show the uploader and date, change the term 'photo comment' into 'photo tag', change photo delete scenario to delete multiple photos, delete multiple photo delete scenario, change discussion edit scenario
 - Rev. 1.3 2021-11-16 - delete the feature comparing the plan route and the real route, delete the feature adding a icon image to a custom label. 
 - Rev. 1.4 2021-11-27 - edit the details of user stories related to travel route to fit the implementation. add acceptance tests for user stories related to photo and travel route.
+- Rev. 1.5 2021-12-13 - edit the details of user stories entirely for detail parts.
 
 ## Project Abstract
 
