@@ -220,7 +220,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 1. The user browses between existing photos by scrolling up and down in the ‘Photos’ section.
 2. The user finds an interesting photo, and clicks on that photo to zoom it up.
-3. Then the user enters the focus view — The background goes darker, and the selected photo is zoomed in and placed in the center. The user can view details of the photo at below — comment(description on photo), date uploaded, place taken
+3. Then the user enters the focus view — The background goes darker, and the selected photo is zoomed in and placed in the center. The user can view details of the photo at below — tag(description on photo).
 
 #### Exceptions
 
@@ -229,6 +229,7 @@ Rev. 1.0 2021-10-15 - initial version
 #### Acceptance test
 
  - Given repository with more then one photos. There must be photos in the Group Tab.
+ - If the user clicks a photo, the photo should be zoomed up and the tag should appear successfully.
 
 ### Edit a tag of an existing photo <span style="color:#00B000">[sprint 3]</span>
 
@@ -244,17 +245,17 @@ Rev. 1.0 2021-10-15 - initial version
 
 1. The user clicks on the photo from the grid on the ‘repository page > Photos’ section, and enters the focus mode.
 2. The user clicks on the existing tag in the details field.
-3. The tag text changes into an input field. Then the user can edit the content of the tag.
+3. The user changes the tag text in the input field. Then the user can edit the content of the tag.
 4. The user hits the close button. Then the tag automatically save.
 
 #### Exceptions
 
 - There is no existing tag in the photo.
-  - Instead of a tag, show a placeholder text(‘Add a tag…’) and make sure the user can add a tag in the same way via clicking on the placeholder.
+  - Instead of a tag, show a placeholder text(‘Explain your photo’) and make sure the user can add a tag in the same way via clicking on the placeholder.
 
 #### Acceptance test
 
- - Pop-up photo and edit comment. Pop-up again. There must be edited tag.
+ - Make a photo pop up and edit tag. Make it Pop up again. There must be the edited tag.
 
 ### Delete an existing photo <span style="color:#00B000">[sprint 3]</span>
 
@@ -271,8 +272,7 @@ Rev. 1.0 2021-10-15 - initial version
 1. The user clicks delete on photo session, and enters the delete mode.
 2. The user can hit checkbox of the photos which he/she want to delete.
 3. The user hit commit button.
-4. An alert — ‘Are you sure to delete this photo? Proceed / Cancel’ — pops up. The user clicks on ‘Proceed’.
-5. The photo is deleted. Focus view is closed, and the photo disappears from the grid.
+4. The photo is deleted and the photo disappears from the grid.
 
 #### Exceptions
 
@@ -281,6 +281,7 @@ Rev. 1.0 2021-10-15 - initial version
 #### Acceptance test
 
  - Given delete button click and check all photos. Given confirm button click. The photos must not be in anywhere.
+ - Check if the posts containing the deleted photo also doesn't have the photo anymore.
 
 ### Add a label to a repo [sprint 4]
 
@@ -294,7 +295,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. The user enters the repo.
+1. The user enters the repo and clicks 'Mine' tab.
 2. The user clicks on the '+ New Label' link on the 'Labels' section.
 3. A prompt shows up: 'Enter a new label name:', and the user inputs a new label name, and hits `Enter`.
 4. The new label name is added beside existing labels at the Labels section. Also, new row for the label appears at the bottom of existing rows for other labels.
