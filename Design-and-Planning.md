@@ -417,6 +417,7 @@ Rendered by Search.
   | Auth       | isLoading          | Pending server's response.                                   |
   |            | hasError           | Occurs error during communicate with server.                 |
   |            | account            | User's account info. `null` if user doesn't sign in          |
+  |            | currentUser        | Currently viewing user's account information.                |
   | Repos      | isLoading          | Pending server's response.                                   |
   |            | hasError           | Occurs error during communicate with server.                 |
   |            | currentRepo        | Currently viewing repository                                 |
@@ -457,7 +458,10 @@ Rendered by Search.
   |            | handleError        | Set hasError false after handling errors.                    |
   |            | signIn             | Request server to user can sign in with email and password.  |
   |            | signUp             | Request server to user can sign up with the user informations. |
-  |            | fetchUser          |                                                              |
+  |            | addFriends         | Make `username` and `fusername` friends.                     |
+  |            | unFriends          | Unfriend `username` and `fusername`.                         |
+  |            | switchCurrentUser  | Fetch user information by `username` to switch `currentUser`. |
+  |            | fetchSession       | Fetch current logged in user's session information from server. |
   | Repos      | toBeLoaded         | Set isLoading true to notify communication with the server is required. |
   |            | handleError        | Set hasError false after handling errors.                    |
   |            | fetchRepositories  | Get repository list of `username`.                           |
@@ -466,47 +470,48 @@ Rendered by Search.
   |            | removeRepository   | Delete repository of `repoID`.                               |
   |            | addCollaborators   | Modify collaborator list of `repoID`.                        |
   |            | fetchRepository    | Load repository info from server by `repoID` and set current repository. |
-  | Photo      | fetchPhotos        | fetch `repo_id`'s photo list.                                |
-  |            | uploadPhotos       | upload `repo_id`'s photos.                                   |
-  |            | editPhotos         | change list of `photo_id`s' photo tag.                       |
-  |            | removePhotos       | delete list of `photo_id`s' photos.                          |
-  | Discussion | fetchDiscussions   | fetch `repo_id`'s discussion list.                           |
-  |            | createDiscussion   | create `repo_id`'s discussion.                               |
-  |            | fetchDiscussion    | fetch `discussion_id`'s discussion.                          |
-  |            | editDiscussion     | change `discussion_id`'s discussion to `discussion` object.  |
-  |            | removeDiscussion   | delete `discussion_id`'s discussion.                         |
-  |            | createComment      | create `discussion_id`'s comment.                            |
-  |            | editComment        | edit `comment_id`'s comment.                                 |
-  |            | removeComment      | delete `comment_id`'s comment.                               |
-  | Post       | fetchPostComments  | fetch comment list of `post_id`                              |
-  |            | newPostComment     | create comment on `post_id`                                  |
-  |            | postCommentEdited  | edit comment `comment_id`, on `post_id`                      |
-  |            | postCommentDeleted | delete comment `comment_id` on `post_id`                     |
-  |            | fetchUserPosts     | fetch post list of `username`                                |
-  |            | fetchRepoPosts     | fetch post list of `repo_id`                                 |
-  |            | newRepoPost        | create new post on `repo_id`                                 |
-  |            | fetchSinglePost    | fetch detail of post `post_id`                               |
-  |            | postEdited         | edit post `post_id`                                          |
-  |            | postDeleted        | delete post `post_id`                                        |
-  | Route      | fetchRoute         | fetch `repo_id`'s route.                                     |
-  |            | addPlace           | add place_id to route.                                       |
-  |            | editPlaces         | edit places to route.                                        |
-  |            | searchRegion       | get region search result of `querystring`.                   |
-  |            | searchPlace        | get place search result of `querystring`.                    |
-  |            | editRegion         | set `repo_id`'s region to place_id.                          |
-  |            | forkRoute          | set `repo_id`'s route to `forked_repo_id`'s route.           |
-  | Labels     | loadLabels         | fetch the list of labels for current repo + user             |
-  |            | newLabel           | add a new label for current repo + user                      |
-  |            | editLabel          | edit name of an existing label                               |
-  |            | deleteOneLabel     | delete an existing label                                     |
-  |            | setLabelsIdle      | set the `loading` state to `"idle"` so that the labels can be re-loaded |
-  | Notices    | fetchSession       | fetch session for notifications. - number of new notifications. |
-  |            | fetchNotifications | fetch all notifications for user                             |
-  |            | responseNotification | response `yes` or `no` answer to specific `notification_id` |
-  | Search     | saveSearchInfo     | save search info to `searchInfo` state.                      |
-  |            | searchUser         | search user by name and save result.                         |
-  |            | searchRepostiory   | search repository by name and save result.                   |
-  |            | searchRegion       | search repository by region and save result.                 |
+  | Photo      | fetchPhotos        | Fetch `repo_id`'s photo list.                                |
+  |            | uploadPhotos       | Upload `repo_id`'s photos.                                   |
+  |            | editPhotos         | Change list of `photo_id`s' photo tag.                       |
+  |            | removePhotos       | Delete list of `photo_id`s' photos.                          |
+  |            | assigneLabel       | Assign `labe_id` to list of `photo_id`s' photos.             |
+  | Discussion | fetchDiscussions   | Fetch `repo_id`'s discussion list.                           |
+  |            | createDiscussion   | Create `repo_id`'s discussion.                               |
+  |            | fetchDiscussion    | Fetch `discussion_id`'s discussion.                          |
+  |            | editDiscussion     | Change `discussion_id`'s discussion to `discussion` object.  |
+  |            | removeDiscussion   | Delete `discussion_id`'s discussion.                         |
+  |            | createComment      | Create `discussion_id`'s comment.                            |
+  |            | editComment        | Edit `comment_id`'s comment.                                 |
+  |            | removeComment      | Delete `comment_id`'s comment.                               |
+  | Post       | fetchPostComments  | Fetch comment list of `post_id`                              |
+  |            | newPostComment     | Create comment on `post_id`                                  |
+  |            | postCommentEdited  | Edit comment `comment_id`, on `post_id`                      |
+  |            | postCommentDeleted | Delete comment `comment_id` on `post_id`                     |
+  |            | fetchUserPosts     | Fetch post list of `username`                                |
+  |            | fetchRepoPosts     | Fetch post list of `repo_id`                                 |
+  |            | newRepoPost        | Create new post on `repo_id`                                 |
+  |            | fetchSinglePost    | Fetch detail of post `post_id`                               |
+  |            | postEdited         | Edit post `post_id`                                          |
+  |            | postDeleted        | Delete post `post_id`                                        |
+  | Route      | fetchRoute         | Fetch `repo_id`'s route.                                     |
+  |            | addPlace           | Add place_id to route.                                       |
+  |            | editPlaces         | Edit places to route.                                        |
+  |            | searchRegion       | Get region search result of `querystring`.                   |
+  |            | searchPlace        | Get place search result of `querystring`.                    |
+  |            | editRegion         | Set `repo_id`'s region to place_id.                          |
+  |            | forkRoute          | Set `repo_id`'s route to `forked_repo_id`'s route.           |
+  | Labels     | loadLabels         | Fetch the list of labels for current repo + user             |
+  |            | newLabel           | Add a new label for current repo + user                      |
+  |            | editLabel          | Edit name of an existing label                               |
+  |            | deleteOneLabel     | Delete an existing label                                     |
+  |            | setLabelsIdle      | Set the `loading` state to `"idle"` so that the labels can be re-loaded |
+  | Notices    | fetchSession       | Fetch session for notifications. - number of new notifications. |
+  |            | fetchNotifications | Fetch all notifications for user                             |
+  |            | responseNotification | Response `yes` or `no` answer to specific `notification_id` |
+  | Search     | saveSearchInfo     | Save search info to `searchInfo` state.                      |
+  |            | searchUser         | Search user by name and save result.                         |
+  |            | searchRepostiory   | Search repository by name and save result.                   |
+  |            | searchRegion       | Search repository by region and save result.                 |
 
 
 
