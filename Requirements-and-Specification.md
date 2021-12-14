@@ -729,20 +729,18 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "Fork" button below the "Route" text.
-2. System redirects to repository create page.
-3. The repository create page indicates at the top which repository's travel route user copied to.
+1. The user clicks "Fork" button next the "Route" text.
+2. The page redirects to repository create page.
+3. The region input space is filled with the name of repository forked. 
 
 #### Exception
 
 - Owner of the repository delete the repository before clicking fork.
   - System alert 'Repository had been deleted." and redirect user to the user's profile page.
-    Owner of the repository modified the travel route before clicking fork.
-  - System alert 'Travel route had been modified. Please refresh the page." and doesn't redirect to other page.
 
 #### Acceptance test
 
- - Given fork button click. The page must redirected to create repository page with locked region.
+ - Given fork button click. The page must redirected to create repository page with the region.
 
 ### Experience the Travel <span style="color:#B000B0">[sprint 4]</span>
 
@@ -755,6 +753,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 - User has logged in.
 - User is at the repository of the journey he/she want to experience.
+- The repository has enough many photos and an enough long route.
 
 #### Scenario
 
@@ -762,7 +761,6 @@ Rev. 1.0 2021-10-15 - initial version
 2. System picks a few random pictures from each place on the travel route and sorts them in chronological order.
 3. The page darkens and the first picture appears.
 4. User can click on a picture to go to the next picture or click the "x" button in the upper right corner to exit "Journey" immediately.
-5. If user clicks on a last picture, "Journey" exit and can see that he/she stays on the page before pressing the "Journey".
 
 #### Exception
 
@@ -774,53 +772,24 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- - Given "Travel" button click. There must be a google map and photo.
+ - Given "Travel" button click. The google map and photos should appear in order appropriately.
 
 ### 4. Function as SNS
 
-### Looking around feed while not logged-in <span style="color:#B07000">[sprint 5]</span>
+### Looking around the feed <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor
 
-- Not logged-in user who wants to take a look at feed
+- User who wants to take a look at his/her own feed.
 
 #### Precondition
 
-- The user is not signed in.
-- The user selected to pass the log-in page or enter into feed page directly.
+- The user has to be logged in.
 
 #### Scenario
 
-1. The user scrolls up and down, see the posts one by one.
-2. The user can see posts that is public, was uploaded in recent 24 hours and have been gotten the most numerous likes.
-3. In each post in the feed, the user can scroll left and right to see all photos with descriptions attached to the post.
-4. The user can check how many likes the posts have been gotten below the photos.
-5. When click the like button, the user sees an alert which asks for log-in. If the user says yes, then the page redirects to log-in page. Else if the user says no or close the alert, the page just remains.
-6. When click the post (photos or descriptions), the user can read all contents and comments.
-7. When click the comment add space, the user sees an alert which asks for log-in. If the user says yes, then the page redirects to log-in page. Else if the user says no or close the alert, the page just remains.
-8. When click the profile photo above the post, the user moves into the profile page of the post uploader.
-9. When click the repository name above the post, the user moves into the repository main page.
-
-#### Exceptions
-
-- There's no new posts anymore : user can just see the logo image and a warning message on the feed.
-
-#### Acceptance test
-
- * to be added
-
-### Looking around feed while logged-in <span style="color:#B07000">[sprint 5]</span>
-
-#### Actor
-
-- User who wants to take a look at feed
-
-#### Precondition
-
-- The user has to be signed in.
-
-#### Scenario
-
+1. The user clicks 'Explore' button on the left side of the main page.
+2. The user clicks 'Feed' tab.
 1. The user scrolls up and down, see the posts one by one.
 2. The user can see posts of friend's repositories and the user's repository.
 3. If the user scrolls down enough to posts of friend's and the user's are over than The user can see posts that is public, was uploaded in recent 24 hours and have been gotten the most numerous likes.
