@@ -790,18 +790,15 @@ Rev. 1.0 2021-10-15 - initial version
 
 1. The user clicks 'Explore' button on the left side of the main page.
 2. The user clicks 'Feed' tab.
-1. The user scrolls up and down, see the posts one by one.
-2. The user can see posts of friend's repositories and the user's repository.
-3. If the user scrolls down enough to posts of friend's and the user's are over than The user can see posts that is public, was uploaded in recent 24 hours and have been gotten the most numerous likes.
-4. In each post in the feed, the user can scroll left and right to see all photos with descriptions attached to the post.
-5. The user can check how many likes the posts have been gotten below the photos.
-6. When click the like button, the user leaves a 'like reaction' to the post.
-7. When click the post (photos or descriptions), the page redirects to post detail page and the user can read all contents and comments.
-8. When click the comment add space, the user can input comment texts.
-9. When click + button after inputting comment texts, the comment is uploaded and the page refreshes automatically.
-10. The user can also click the like button in the post detail page.
-11. When click the profile photo above the post, the user moves into the profile page of the post uploader.
-12. When click the repository name above the post, the user moves into the repository main page.
+3. The user scrolls up and down, see the posts one by one.
+4. The user can see posts of friend's repositories and the user's repository.
+ 4-1. In each post in the feed, the user can click the left and right side to see all photos with descriptions attached to the post.
+ 4-2. When click the title, the page redirects to post detail page and the user can read all contents and comments.
+ 4-3. When click the profile photo above the post, the user moves into the profile page of the post uploader.
+ 4-4. When click the repository name above the post, the user moves into the repository main page.
+5. The user can see the alarm sentences that some of his/her friend traveled to somewhere.
+ 5-1. When click the repository name, the user moves into the repository main page.
+ 5-2. When click the 'travel' button, the user can see photos in order just as the user story 'Experience the Travel'.
 
 #### Exceptions
 
@@ -809,72 +806,35 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- * to be added
+ - Given the feed page, the all posts and the alarm components should operate properly.
 
-### Searching while not logged-in <span style="color:#B07000">[sprint 5]</span>
-
-#### Actor
-
-- Not logged-in user who wants to search especial travel place/person/repository
-
-#### Precondition
-
-- The user is not signed in.
-
-- The user selected to pass the log-in page or enter into feed page directly.
-
-#### Scenario
-
-1. The user clicks the 'search' tab and moves into the search page.
-2. The user clicks the 'search bar' and a cursor appears in it.
-3. While the user types something in the search bar, a drop list appears and show the predicted result divided into three parts: place/person/repository
-4. If the user click one of the predicted result, than text in the search bar becomes completed.
-5. If the user click the search button then the result shows up. The result lists are divided into three parts place/person/repository. If too many results exist, there is 'show more button'
-6. The user can click the top of three parts so that fold the parts and unfold it.
-7. The user can move into appropriate profile page or repository main page after clicking person/repository results.
-8. If the user clicks place result, the text in the search bar changes into the place name and search tab just shows result of repositories about travels in that place.
-
-- search results are all public contents.
-
-#### Exceptions
-
-There's no appropriate results: the search tab shows just empty each part: place (no results) / person (no results) / repository (no results)
-
-#### Acceptance test
-
- * to be added
-
-### Searching while logged-in <span style="color:#B07000">[sprint 5]</span>
+### Search Contents <span style="color:#B07000">[sprint 5]</span>
 
 #### Actor 
 
-- Not logged-in user who wants to search especial travel place/person/repository
+- Not logged-in user who wants to search especial travel region/person/repository
 
 #### Precondition
 
-- The user has to be signed in.
+- The user has to be logged in.
 
 #### Scenario
 
-1. The user clicks the 'search' tab and moves into the search page.
-2. The user clicks the 'search bar' and a cursor appears in it.
-3. While the user types something in the search bar, a drop list appears and show the predicted result diveded into three parts: place/person/repository
-4. The user can check one of checkboxs named 'search among friends', 'search among my repositories', 'search among all' next to the search bar. Each of checkboxs mean search range.
-5. If the user click one of the predicted result, than text in the search bar becomes completed.
-6. If the user click the search button then the result shows up. The result lists are divided into three parts place/person/repository. If too many results exist, there is 'show more button'
-7. The user can click the top of three parts so that fold the parts and unfold it.
-8. The user can move into appropriate profile page or repository main page after clicking person/repository results.
-9. If the user clicks place result, the text in the search bar changes into the place name and search tab just shows result of repositories about travels in that place.
+1. The user clicks the 'Explore' tab on the left side of the main page and moves into the search tab.
+2. The user selects what to search among 'User', 'Repository', and 'Region'.
+3. The user clicks the 'search bar' and a cursor appears in it.
+4. The user types something in the search bar and clicks the 'Search' button then the result shows up. The result is about a category that the user selected.
+5. The user can move into appropriate profile page or repository main page after clicking person/repository/region results.
 
-- search results are all public contents.
+* Search results are all public or the friends' contents.
 
 #### Exceptions
 
-- There's no appropriate results: the search tab shows just empty each part: place (no results) / person (no results) / repository (no results)
+- There's no appropriate results: the search tab shows just an empty space.
 
 #### Acceptance test
 
- * to be added
+ - given some search queries, the appropriate results should be showed up.
 
 ### Being friend with another user <span style="color:#0080B0">[sprint 2]</span>
 
@@ -890,17 +850,17 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Scenario
 
 1. The user enters another user's profile page with clicking profile image or searching user name.
-2. The user can see profiles on the left side of the page.
-3. When click the 'add friend' button below the profiles, a notification is sended to that user.
-4. If that user allows the message in the notification or friend page, two users become friends.
+2. The user can see profiles on the middle of the page.
+3. When click the 'Add friend' button below the profiles, a notification is sent to that user.
+4. If that user allows the message in the own notification, two users become friends.
 
 #### Exceptions
 
-- That user declines the message: a notification lets the user know the friend ask was declined.
+- That user declines the message: the friend request is just rejected.
 
 #### Acceptance test
 
-- Given the user has clicked the 'add' button, the notification is sent to the friend and is seen at the notification field of the friend's main page.
+- Given the user has clicked the 'Add friend' button, the notification is sent to the friend and is seen at the notification field of the receiver's main page.
 
 ### Checking my friends <span style="color:#0080B0">[sprint 2]</span>
 
@@ -914,19 +874,18 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 #### Scenario
 
-1. The user enters the own profile page.
+1. The user enters the own profile page by signing in or clicking the 'Posts' tab.
 2. The user clicks the link like '100 friends' in his/her profile.
 3. Then friend list pops up.
-4. The user can also search a friend at the friend list.
-5. The user can click a friend's profile picture at friend list to moves to the friend's profile page.
+4. The user can click a friend's profile picture at friend list to moves to the friend's profile page.
 
 #### Exceptions
 
-- No friend exists: list says 'no friend'
+- No friend exists: Just a empty space pops up.
 
 #### Acceptance test
 
- * to be added
+ - Given an account with some friends, the friend list should appear properly if click the 'n friends' link.
 
 ### Unfriending <span style="color:#0080B0">[sprint 2]</span>
 
@@ -940,12 +899,9 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 #### Scenario
 
-1. The user enters the own profile page.
-2. The user clicks the link like '100 friends' in his/her profile page.
-3. Then friends list pops up.
-4. The user can press 'unfriend' button on the right side of each friend item.
-5. The user can also search a friend at friends list.
-6. Then the user can press 'unfriend' button on the right side of friend item shown up after searching.
+1. The user enters the the friend's profile page.
+2. The user clicks the 'Unfriend' link.
+3. Two users are no more friend.
 
 #### Exceptions
 
@@ -954,31 +910,6 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Acceptance test
 
 - Given the user pressed 'unfriend' button, when the user clicks the 'friends' tab again, the unfriended friend is not shown in the list.
-
-### Checking common repository with friend <span style="color:#0080B0">[sprint 2]</span>
-
-#### Actor
-
-- User who wants to check common repositories with a certain friend
-
-#### Precondition
-
-- The user has to be signed in.
-- The user has to have a friend.
-- The user is at the frined's profile.
-
-#### Scenario
-
-1. The user can see link like '10 repositories' at the profile.
-2. If the user clicks the link, the user moves into the friend's repository list page.
-
-#### Exceptions
-
-- No common repository exists : shows '0 repository' and empty list and warning message.
-
-#### Acceptance test
-
-- When the user clicks the 'n repositories(n>0)', the repository list is shown, and each repository has to be actually comment among the two users.
 
 ### Checking another user's friends <span style="color:#0080B0">[sprint 2]</span>
 
@@ -994,8 +925,8 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Scenario
 
 1. The user enters another user's profile page.
-2. The user pops up 'friends list'.
-3. Another user's friend list without unfriend button shows up.
+2. The user clicks the 'n friends'.
+3. Another user's friend list shows up.
 
 #### Exceptions
 
@@ -1004,37 +935,13 @@ There's no appropriate results: the search tab shows just empty each part: place
 
 #### Acceptance test
 
- * to be added
-
-### Checking how popular a repository is <span style="color:#00B000">[sprint 3]</span>
-
-#### Actor
-
-- User who wants to check how popular a repository is
-
-#### Precondition
-
-- The user has to be signed in.
-- The repository allows to see the statistics
-
-#### Scenario
-
-1. The user enters the repository he/she wants by searching or repository tab.
-2. The user can see statistics including total number of likes in the repository / total number of comments in the repository / number of forks of the repository on the bottom of the repository main page.
-
-#### Exceptions
-
-- The repository does not allow to see the statistics : the statistics part in the page just not appears
-
-#### Acceptance test
-
- * to be added
+ - Given an account who has some friends, another user should be able to check who is friend with the account when clicking the 'n friends'.
 
 ### Making a post with the travel route <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor 
 
-- User who wants to upload/share travel route in the own repository
+- User who wants show the own repository on the friends' feed.
 
 #### Precondition
 
@@ -1043,47 +950,17 @@ There's no appropriate results: the search tab shows just empty each part: place
 #### Scenario
 
 1. The user enters a own repository main page.
-2. The user clicks the ‘upload as post’ button placed in the right side of the route.
-3. Then the page redirects to post create page with route component.
-4. The user can write a text below the route.
-5. If the user click create button, then a post containing the travel route is uploaded.
-6. If the user click back button, the page redirects to the repository main page.
+2. The user turn on the switch button placed next to the loud speaker icon.
+3. Then the user's friends can see the travel information and 'travel' button on their feed page.
+4. The user turn off the switch button, then the friends cannot see it anymore.
 
 #### Exceptions
 
-- The route changes while writing the post and then the create button is clicked : alert 'the route has been changed' appears and refresh with newly changed route and original text.
+ None
 
 #### Acceptance test
 
- * to be added
-
-### Seeing a travel route post in the feed <span style="color:#B07000">[sprint 5]</span>
-
-#### Actor
-
-- User who wants to see a travel route post in the feed
-
-#### Precondition
-
-- The user doesn't have to be signed in.
-- The travel route post is public or opened to friends.
-
-#### Scenario
-
-1. The user enters the feed page and find a travel route post among posts.
-2. The user can check how many likes the posts have been gotten below the photos.
-3. When click the like button, the user sees an alert which asks for log-in if not logged-in. (If the user says yes, then the page redirects to log-in page. Else if the user says no or close the alert, the page just remains.) The user leaves like reaction to the post if logged-in.
-4. When click the post (route), the user can read all contents and comments.
-5. When click the comment add space, the user sees log-in an alert which asks for log-in if not logged-in. (If the user says yes, then the page redirects to log-in page. Else if the user says no or close the alert, the page just remains.) The user can input comment and add a comment with 'leave a comment' button if logged-in.
-6. When click the representative photos of each location in the route, the photo becomes larger, and then if the user clicks the other part, the photo changes back.
-
-#### Exceptions
-
- * to be added
-
-#### Acceptance test
-
- * to be added
+ 
 
 ### Checking my notifications <span style="color:#B07000">[sprint 5]</span>
 
