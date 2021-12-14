@@ -14,7 +14,7 @@
 
 ## System Architecture  
 
-![image](https://user-images.githubusercontent.com/62324495/145669646-1b409be3-80dc-4c86-b245-5a154bfcc59d.png)
+![image](https://user-images.githubusercontent.com/62324495/146015066-516573e8-bc38-4487-99dc-16786cc6d69c.png)
 
 ## Backend
 
