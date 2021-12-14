@@ -422,18 +422,17 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks on the “Fork” button of the post of other person on the post page.
-2. User clicks on the “+” button on user's repository list page.
-3. Repository create page contains collaborators, repository name, fork, place field and repository visibility.
-4. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field(corresponding page pops up). When the user checks the user, the user is added to the repository.
-   5-1. If the user arrived this page by clicking on the fork button of the post of other person, the fork field is visible and place field should be the forked place. The fork field should specify the name of that repository. 
-   5-2. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty and fork field is invisible. User can search for the place by clicking button next to the place input.
-5. There is a back create button and a create button. User goes to the repository-group page by clicking the create button. User goes to the previous page that he/she was used to be by clicking the back button.
+1. The user clicks on the “Fork” button of a repository page or the user clicks on the “+” button on user's repository list page.
+2. Repository create page contains collaborators, repository name, place field and repository visibility.
+3. User can search for the collaborators by name when clicking the '+' button on the ‘Collaborators’ field(corresponding page pops up). When the user searches and selects the other user, then the other user gets a notice for invitation to new repository.
+   4-1. If the user arrived this page by clicking on the fork button of the post of other person, place field shows the name of that repository and the forked place. 
+   4-2. If the user arrived this page by clicking on the create button on the repositories page, all of the fields should be empty. The user can search for the place by clicking 'Search' button next to the place input.
+5. There is a 'Create Repository' button. User goes to the repository-group page by clicking the create button.
 
 #### Exceptions
 
 - The user does not fill every fields.
-  - Corresponding fields turn to red and some messages appear below the fields.
+  - The 'Create Repository' button is inactivated.
 
 #### Acceptance Test
 
@@ -448,51 +447,52 @@ Rev. 1.0 2021-10-15 - initial version
 #### Precondition
 
 - The member has to be a registered user and logged in. 
-- The member has to be invited to the repository and therefore a member of that group travelers.
+- The member has to be a member of that repository.
+- The member should try to invite his/her friend.
 
 #### Scenario
 
-1. User clicks on the “invite” button on the Collaborators field on the repository-group page.
-2. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user checks the user, the user is added to the repository.
+1. User clicks the 'Setting' tab of the repository page.
+2. User can search for the collaborators by name when clicking the + button on the ‘Collaborators’ field. When the user selects an user, The selected user gets a notice about the invitation.
 
 #### Exceptions
 
-- Concurrency issues: the other group member has already invited A just at the time when the user was trying to add A
+ None
 
 #### Acceptance Test
 
-- The invited user should be added to the repository members right after the “invite” button is clicked.
+- The invited user can check the invitation notice on the notification page.
 
-### See Repository Members Posts <span style="color:#00B000">[sprint 3]</span>
+### See Repository Members' Posts <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
-- a member in the same group travelers that has been invited to the corresponding repository
+- A user who wants to see posts in a specific repository.
 
 #### Precondition
 
 - The member has to be a registered user and logged in.
-
-- The member has to be invited to the repository and therefore a member of that group travelers.
+- The member has to be have a permission to see the repository ( the member is a collaborator of the repo / the repo is visible to anyone / etc )
 
 #### Scenario
 
-1. User clicks on one of the posts.
-2. The user is redirected to the post page.
+1. User enters the repo page.
+2. User clicks on one of the posts.
+3. The user is redirected to the post detail page.
 
 #### Exceptions
 
- * to be added
+ None
 
 #### Acceptance test
 
-- The user should see the post detail page.
+- The user should see the post detail page and comments after being redirected.
 
 ### Post Discussion <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
-- a member in the same group travelers that has been invited to the corresponding repository
+- a member in the corresponding repository
 
 #### Precondition
 
@@ -500,17 +500,18 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks on the “Create” button on the discussion field on the repository-group page.
-2. Discussion create page contains title, content field.
-3. There is a back create button and a create button. User goes to the newly created discussion page by clicking the create button. User is redirected to the group page that he/she was used to be by clicking the back button.
+1. The user clicks on the “+” button on the discussion section on the repository-group page. Or the user clicks the 'view detail' button on the discussion section and then clicks 'New Discussion' button.
+2. Discussion create page containing title, content field appears.
+3. User goes to the newly created discussion page by clicking the 'confirm' button.
 
 #### Exceptions
 
-- The user does not fill out all the required fields.
+- The user does not fill out all the required fields(title and content field).
+   - The 'confirm' button is inactivated.
 
 #### Acceptance test
 
-- Given the user has filled out all the required fields to post the discussion. When the user clicks on the “create” button, the user is successfully redirected to the newly posted discussion page.
+- Given the user has filled out all the required fields to post the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the newly posted discussion page.
 
 ### Edit/Delete Discussion <span style="color:#00B000">[sprint 3]</span>
 
@@ -526,20 +527,21 @@ Rev. 1.0 2021-10-15 - initial version
 
 ##### Scenario
 
-1. User clicks on the “Edit”/”Delete” button on the specific discussion page.
-2. Edit: User sees the title and content field change to the input field. There is a back edit button and a confirm button. User can commit the changes  by clicking the confirm button.
-3. Delete: User sees the alert message, “Are you sure? Your discussion will be deleted”. User goes to the discussion list page by clicking the confirm button.
+1. The user clicks on the “Edit”/”Delete” button on the specific discussion page.
+2. Edit: The user sees the title and content field change to the input field. There is a confirm button. User can commit the changes by clicking the confirm button.
+3. Delete: The discussion is deleted and the user goes to the discussion list page.
 
 #### Exceptions
 
 - Edit: The user does not fill out all the required fields.
+   - The 'confirm' button is inactivated.
 
 #### Acceptance test
 
 - Edit: Given the user has filled out all the required fields to edit the discussion. When the user clicks on the “confirm” button, the user is successfully redirected to the edited discussion page. All the comments should remain without any change.
-- Delete: Given the user confirmed the alert message. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
+- Delete: Given the user deleted a discussion. The user is redirected to the discussion list page. The user should not see the discussion that has just been deleted.
 
-### Post Comments to the Discussion <span style="color:#00B000">[sprint 3]</span>
+### Post Comments to a Discussion <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
@@ -548,49 +550,73 @@ Rev. 1.0 2021-10-15 - initial version
 #### Precondition
 
 - The member has to be a registered user and logged in. 
-
 - The member has to be invited to the repository and therefore a member of that group travelers.
 
 #### Scenario
 
 1. User fill in the input field of the new comment on the specific discussion page.
-2. User clicks on the “Post” button after writing some comment.
+2. User clicks on the “Post comment” button after writing some comment.
 
 #### Exceptions
 
 - The user does not fill out the comment input field.
+   - The 'Post comment' button is inactivated.
 
 #### Acceptance test
 
-- Given the user has filled out the new comment field to post the comment. When the user clicks on the “Post” button, the user should see the comment added on the comment lists.
+- Given the user has filled out the new comment field to post the comment. When the user clicks on the “Post comment” button, the user should see the comment added on the comment lists.
+
+### Post Comments to Post <span style="color:#00B000">[sprint 3]</span>
+
+#### Actors
+
+- An user who wants to comment on a specific post.
+
+#### Precondition
+
+- The user has to be a registered user and logged in. 
+- The user has to have a permission to see the post ( the user is a collaborator of the post repo / the repo is visible to anyone / etc )
+
+#### Scenario
+
+1. User fill in the input field of the new comment on the specific post page.
+2. User clicks on the “Post comment” button after writing some comment.
+
+#### Exceptions
+
+- The user does not fill out the comment input field.
+   - The 'Post comment' button is inactivated.
+
+#### Acceptance test
+
+- Given the user has filled out the new comment field to post the comment. When the user clicks on the “Post comment” button, the user should see the comment added on the comment lists.
 
 ### Edit/Delete Comment <span style="color:#00B000">[sprint 3]</span>
 
 #### Actors
 
-- a member in the same group travelers that has been invited to the corresponding repository
+- An user who wants to edit/delete a comment.
 
 #### Precondition
 
-- The member has to be a registered user and logged in. 
-- The member has to be invited to the repository and therefore a member of that group travelers. 
+- The user has to be a registered user and logged in.
 - The user is the author of the comment.
 
 #### Scenario
 
 1. User clicks on the “Edit”/”Delete” button of the comment.
-2. Edit: User sees the prompt for editing comment, with the initial content of the original comment. User clicks on the confirm button after changing some content and the comment is edited.
+2. Edit: User sees input space for the comment, with the initial content of the original comment. User clicks on the 'Commit' button after changing some content and the comment is edited.
 3. Delete: User clicks on the “Delete” button and the comment is simply deleted.
 
 #### Exceptions
 
 - Edit: The user does not fill out the comment input field.
+   - Even if the user clicks the 'Commit' button, nothing changes.
 
 #### Acceptance test
 
-- Edit: Given the user has edited the content in prompt. When the user clicks on the “confirm” button, the user sees the discussion page again, with the edited comment.
-
-- Delete: Given the user clicked on the “Delete” button. The comment is immediatly deleted and the user should not see the comment.
+- Edit: Given the user has edited the content in the input space. When the user clicks on the 'Commit' button, the user sees the discussion page again, with the edited comment.
+- Delete: Given the user clicked on the “Delete” button. The comment is immediately deleted and the user should not see the comment.
 
 ### 3. Visualization and Treating the Travel Route
 
@@ -603,22 +629,25 @@ Rev. 1.0 2021-10-15 - initial version
 #### Precondition
 
 - User has logged in.
-- User is at the repository of the travel he/she want.
+- User is at the repository page of the travel he/she want.
 
 #### Scenario
 
-1. User clicks Group Tab.
-2. User can find travel route and representative photos of travel places float above the places.
+1. The user clicks Group Tab.
+2. The user can find the travel route. And hovering the cursor over places, representative photos of travel places and the place name float.
 
 #### Exceptions
 
- - none
+ - There is no photo corresponding a specific place.
+    - Even if the user hovers the cursor over the place, there's no photo floated.
+ - There is no place in the route yet.
+    - No route appears on the map.
 
 #### Acceptance test
 
- - Given place route. There must be red lines and sparkle icons on the google map.
+ - Given a route. There must be red lines and sparkle icons on the google map. And if the user hovers the cursor over each place, appropriate photos or place name should float.
 
-### Add New Place on Travel Route. <span style="color:#B000B0">[sprint 4]</span>
+### Add a New Place on a Travel Route. <span style="color:#B000B0">[sprint 4]</span>
 
 #### Actor
 
@@ -632,18 +661,19 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "View Detail" button bottom right to the "Route" text.
-2. User can find place lists at the page.
-3. User clicks "+" button.
+1. The user clicks "View Detail" button next to the 'Route' text.
+2. The user can find place lists at the page.
+3. The user clicks "+" button.
 4. The page for searching places pops up.
-5. User types place's name what he/she wants to add in the search bar at the top.
-6. Recommandation based on typed place name will be dropped down from search bar.
-7. If user selects one of recommandation and click confirm, pop up closed.
+5. The user types place's name what he/she wants to add in the search bar at the top.
+6. Recommendations based on the typed place name will appear as dropped down from the search bar.
+7. If the user selects one of the recommendation and click confirm, pop up closed.
 8. User can find new places at the bottom of the list.
 
 #### Exception
 
-- none
+- There's no place result for the given place name.
+    - No recommendation appears.
 
 #### Acceptance test
 
@@ -664,7 +694,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. User clicks "Edit" button at the Place Detail page.
+1. The user clicks "Edit" button at the Place Detail page.
 2. Not-assigned photo list appear at the top of the page.
 3. User can reorder places in the list with drag-drop.
 4. User can delete places in the list by clicking trash can icon next to the places.
@@ -675,7 +705,7 @@ Rev. 1.0 2021-10-15 - initial version
 #### Exception
 
 - Other user already modified path before the user complete modifying path.
-  - They are overwritten in the order in which they were modified first.
+  - They are overwritten in the order in which they were modified last.
 
 #### Exceptions
 
@@ -683,7 +713,8 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- - Move one photo to place A to place B. The photo must not be in place A and must be in place B.
+ - After move a place to the other location, the order of the travel route should be changed.
+ - After move photos, the result should be saved properly.
 
 ### Fork Other Repository's Travel Route <span style="color:#B000B0">[sprint 4]</span>
 
