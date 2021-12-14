@@ -960,7 +960,7 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Acceptance test
 
- 
+ - Given a 'travel-able' repository, if a collaborator of the repository turns on the switch, then all friends of the collaborators should check and travel on their feed page.
 
 ### Checking my notifications <span style="color:#B07000">[sprint 5]</span>
 
@@ -975,18 +975,19 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. The user enters the own profile page.
-2. There is a notification list below the profile part.
-3. If the user click the top of notification list then it pops up bigger in the page and the if the user clicks outside of the notification list, the list changes back.
-4. The notification shows likes / comments / friend ask / fork / new posts in the own repository. They are shown as grouped with post / repository if possible.
-5. If the user click the notification, the user moves into corresponding appropriate page among post page, repository main page, friends tab.
+2. The user clicks the 'Notifications' tab. The number of new notifications is showed next to the tab button if there is new notifications.
+3. The notification shows comments of own posts / discussions, friend request / invitation to a repository, and fork / new posts / new discussion in own repositories. They are shown as grouped with post / repository if possible.
+  4-1. If the user click the notification, the user moves into corresponding appropriate page among post / discussion page, repository main page, and other user's profile page.
+  4-2. The user can accept or decline to friend request / invitation to a repository notifications.
+5. The notifications older than 2 weeks are deleted automatically.
 
 #### Exceptions
 
-- A notification does not exist anymore when clicked : alert "the notification does not exist anymore" and the page refreshes.
+- A notification does not exist when clicked : The "There are no notifications." .
 
 #### Acceptance test
 
- * to be added
+- Given some notifications, the user should be able to check all notifications properly and accept or decline to friend request / invitation to a repository.
 
 ## User Interface Requirements
 
