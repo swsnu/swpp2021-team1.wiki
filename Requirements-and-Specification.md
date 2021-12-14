@@ -296,16 +296,18 @@ Rev. 1.0 2021-10-15 - initial version
 #### Scenario
 
 1. The user enters the repo and clicks 'Mine' tab.
-2. The user clicks on the '+ New Label' link on the 'Labels' section.
-3. A prompt shows up: 'Enter a new label name:', and the user inputs a new label name, and hits `Enter`.
-4. The new label name is added beside existing labels at the Labels section. Also, new row for the label appears at the bottom of existing rows for other labels.
+2. The user clicks on the 'Edit..' and selects 'New label...'.
+3. A prompt shows up: 'Name of new label:', and the user inputs a new label name, and hits `Enter`.
+4. The new label name is added beside existing labels at the Labels section.
 
 #### Exceptions
+
+ - User tries to add a label named null string.
+   - The enter button is inactivated.
 
 #### Acceptance test
 
 - After adding the label, the new label should show up at the label list of Mine page.
-
 
 ### Assign a custom label to existing photos <span style="color:#B000B0">[sprint 4]</span>
 
@@ -320,16 +322,16 @@ Rev. 1.0 2021-10-15 - initial version
 
 #### Scenario
 
-1. The user enters the repository page.
-2. From the ‘Labels’ section, the user navigates to the label they want to assign to the photos.
-3. The user clicks on the `+` button inside the section of the label. Then, selection is activated for the photos in ‘Photos’ section.
+1. The user enters the repository page and click the 'mine' tab.
+2. The user navigates to the label they want to assign to the photos.
+3. The user clicks `Edit..` and selects 'Assign labels'. Then, selection is activated for the photos in ‘Photos’ section.
 4. The user clicks on the photos they want to assign the label. They can toggle selected/unselected state for each photo by clicking on the photo.
-5. When finished selecting photos, the user again clicks on the `+` button.
+5. When finished selecting photos, the user clicks on `Done` and selects the 'A' label.
 6. The selected photos appear on the photo view section of the label.
 
 #### Exceptions
 
- * to be added
+   None.
 
 #### Acceptance test
 
@@ -351,28 +353,29 @@ Rev. 1.0 2021-10-15 - initial version
 
 1. The user clicks on the ‘POSTS’ tab.
 2. The user clicks on the `+` button in the posts section. Then the user is redirected to post create page.
-3. The user clicks on the `+` button in the ‘Journey’ field. then the user selects a journey(repository) they want to post about, from a dropdown menu. Then, photos in the repository show up in the ‘Photos’ field below.
-4. The user inspects the photos and the labels(displayed in the right bottom side of each photo) of them, and decide which photos to include in the post. If the user wants to see the photo bigger: they right-click on the photo, a context menu appears, the user selects 'View image' from the context menu. Then the background goes dark and the image is shown in focus mode(as in viewing photos in the repo page). If the user clicks on the 'X' mark on the upper-right side of the photo, or clicks elsewhere than the photo area, focus mode is closed and the user is back to the post create page.
+3. The user clicks the ‘Select Repository...’ field. then the user selects a repository they want to post about from the drop-down menu. Then, photos in the repository show up in the ‘Photos’ field below.
+4. The user inspects the photos and the labels(displayed in the right bottom side of each photo) of them, and decide which photos to include in the post. 
 5. The user clicks on the checkbox placed on the upper right side on each photo. The user does this ‘selecting’ on all photos they want to include in the post.
+6. If the user wants to see the selected photo bigger: they click on the photo, then the background goes dark and the image is shown in focus mode(as in viewing photos in the repo page). If the user clicks on the 'X' mark on the upper-right side of the photo, or clicks elsewhere than the photo area, focus mode is closed and the user is back to the post create page. The user can edit the comment that will be showed in the post on the focus mode.
 6. The user types in some text they want to post, in the ‘Text’ input field.
 7. The user clicks on the ‘Create’ button on the bottom. Then the user is redirected to the post page they just created.
 
 ##### **Scenario 2**
 
 1. The user enters a repo.
-2. The user right-clicks on a photo, and a context menu appears. The user selects 'Multiple Select' from the menu.
-3. The user clicks on photos they want to select. Then each photo is interlaced with blue to denote that it is selected.
-4. The user right-clicks on one of the photos they selected. A context menu appears. The user selects 'Create a post' from the menu.
-5. The user is redirected to post create page. In the 'Photos' section, the photos that the user has selected is marked as selected --- The checkbox on these photos are already checked. If they want, they can add more photos via clicking on checkboxes on other photos.
-6. Same as 6~7 from Scenario 1.
+2. The user clicks the 'view more' button in the post section.
+3. The user clicks the '+' button.
+4. The user is redirected to post create page. In the 'Photos' section, the photos that the user has selected is marked as selected --- The checkbox on these photos are already checked. If they want, they can add more photos via clicking on checkboxes on other photos.
+5. Same as 6~7 from Scenario 1.
 
 #### Exceptions
 
- * to be added
+ * The user is not a collaborator of the repository.
+   - There's no '+' button in the post list page of the repo.
 
 #### Acceptance test
 
- * The user should be redirected to the `PostDetail` page of the created post and should be able to see the post properly.
+ * The user should be redirected to the `PostDetail` page of the created post after creating the post and should be able to see the post properly.
 
 ### View a post <span style="color:#00B000">[sprint 3]</span>
 
@@ -388,22 +391,22 @@ Rev. 1.0 2021-10-15 - initial version
 
 ##### **Scenario 1 : Access a self-written post from the ‘POSTS’ tab**
 
-1. The user clicks on the ‘POSTS’ tab.
+1. The user clicks on the ‘POSTS’ tab. The user can see posts that they made themselves.
 2. The user clicks on the thumbnail photo of the post they want to view. Then the user is redirected to the post view page.
 
 ##### **Scenario 2 : Access a post from a repo page**
 
 1. The user enters the repo page.
-2. The user clicks on the thumbnail photo of the post, in the ‘Posts’ section. The user is redirected to the post view page.
+2. The user clicks on the thumbnail photo of the post in the ‘Posts’ section. The user is redirected to the post view page.
 
 #### Exceptions
 
 - The user tries to access a post they have no access permission.
-  - Show an alert: ‘You have no permission to view this post.’ and redirect to previous page
+  - Show an alert: ‘404 Error : Post Not Found :(’.
 
 #### Acceptance test
 
- * The user should be able to see the title, content, and photos of the post. Also, they should be able to see the comments on the post.
+ * The user should be able to see the title, content, and photos of the post after entering the post detail page. Also, they should be able to see the comments on the post.
 
 ### 2. Storage Management with Travel Mates
 
