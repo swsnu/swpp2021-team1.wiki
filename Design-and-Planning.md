@@ -288,6 +288,7 @@ User can find repository by name.
 User can find repository by region.  
 
 25. `Explore`
+
 Explore page.  
 Render Search and Feed tab.  
 
