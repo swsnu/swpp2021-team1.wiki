@@ -552,6 +552,10 @@ Rendered by Search.
 
 ![image](https://user-images.githubusercontent.com/80395847/146192354-a5372cb1-165c-46c2-a16b-326c07f752b3.png)
 
+Travel 
+
+![image](https://user-images.githubusercontent.com/80395847/146192977-fb79c396-7cc3-406f-a6c5-0213d9371c0a.png)
+
 ### Post Detail Page !!!
 
 ![image](https://user-images.githubusercontent.com/80395847/146192551-e66287d0-7984-4c2c-87a1-02947f680806.png)
