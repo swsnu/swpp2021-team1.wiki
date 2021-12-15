@@ -518,35 +518,35 @@ Rendered by Search.
 
 ## Views
 
-### Sign In Page (`/signin`)
+### Sign In Page (`/signin`) !!!
 
-![Imgur](https://i.imgur.com/DHWls1z.png)
+![image](https://user-images.githubusercontent.com/80395847/146186639-6e39ec65-4a10-4c7d-ab7b-85630f3e15f0.png)
 
-### Sign Up Page (`/signin` - popup)
+### Sign Up Page (`/signin` - popup) !!!
 
-![Imgur](https://i.imgur.com/t4peCck.png)
+![image](https://user-images.githubusercontent.com/80395847/146186714-a6542c7b-0a06-4164-a367-b5d518725151.png)
 
-### User Main Page (`/main/:username`)
+### User Main Page (`/main/:username`) !!!
 
-![Imgur](https://i.imgur.com/HQkUHHn.png)
+![image](https://user-images.githubusercontent.com/80395847/146186828-9c8fe620-15b2-4efc-be6a-c5556c75689e.png)
 
-### User Setting Page (`/main/:username/settings`)
+### User Setting Page (`/main/:username/settings`) !!!
 
-![Userr Setting Page](https://i.imgur.com/1Rwxd9z.png)
+![image](https://user-images.githubusercontent.com/80395847/146188223-d145ee27-ff0c-4edf-a477-718c42ba0214.png)
 
-### Friend List
+### Friend List !!!
 
-![Imgur](https://i.imgur.com/4tecj3x.png)
+![image](https://user-images.githubusercontent.com/80395847/146188145-9ef32e0f-0e81-4fb3-b033-779c70822413.png)
 
-### User Repository List Page (`/main/:username/repos`)
+### User Repository List Page (`/main/:username/repos`) !!!
 
-![Imgur](https://i.imgur.com/wat66qc.png)
+![image](https://user-images.githubusercontent.com/80395847/146187956-84335158-4784-4be1-8d7d-f8182a04ee1e.png)
 
-### Create Repository Page (`/repos/create`)
+### Create Repository Page (`/repos/create`) !!!
 
-![Imgur](https://i.imgur.com/G5RNUum.png)
+![image](https://user-images.githubusercontent.com/80395847/146187698-2834ec36-08b1-430a-befc-288e08bee4e2.png)
 
-![Imgur](https://i.imgur.com/2Pmr5RQ.png)
+![image](https://user-images.githubusercontent.com/80395847/146187873-4e12adec-1e70-46de-9580-53bb8d17024c.png)
 
 ### Repository Detail Page (`/repos/:repo_id`)
 
@@ -571,6 +571,19 @@ Rendered by Search.
 
 ![Imgur](https://i.imgur.com/0aIg8Jw.png)
 
+### Search Page (`/explore` - search tab) !!!
+
+![image](https://user-images.githubusercontent.com/80395847/146187401-4538240d-27d7-43ac-a431-0f09f227f31e.png)
+
+### Repository Setting Page (`/repos/[:repo_id]` - setting tab) !!!
+
+![image](https://user-images.githubusercontent.com/80395847/146189211-f6245584-c835-41af-ba99-ab5f0508c887.png)
+
+### Place Detail Page (`/repos/[:repo_id]/place`) !!!
+
+![image](https://user-images.githubusercontent.com/80395847/146189211-f6245584-c835-41af-ba99-ab5f0508c887.png)
+
+![image](https://user-images.githubusercontent.com/80395847/146189923-e205673e-3d11-4bc7-bfc4-62f96e376d54.png)
 
 ## Implementation Plan
 
