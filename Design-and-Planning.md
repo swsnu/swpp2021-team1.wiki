@@ -601,7 +601,7 @@ Travel
 ![image](https://user-images.githubusercontent.com/80395847/146192174-4a652c9e-a67f-44bf-a646-1804c90713b3.png)
 
 ### Feed ( ) !!!
-![image](https://user-images.githubusercontent.com/80395847/146192813-ec41a481-2e6f-42ed-bd7c-49e629d79de2.png)
+![image](https://user-images.githubusercontent.com/80395847/146203022-e09ab7d5-3758-46da-b9ce-d530a84afba3.png)
 
 
 ## Implementation Plan
