@@ -563,9 +563,13 @@ Rendered by Search.
 
 ![Imgur](https://i.imgur.com/6tgz6od.png)
 
-### Discussion Detail Page (`/repos/:repo_id/discussion/:discussion_id`)
+### Discussion Detail Page (`/repos/:repo_id/discussion/:discussion_id`) !!!
 
-![Imgur](https://i.imgur.com/j3MjgzC.png)
+![image](https://user-images.githubusercontent.com/80395847/146190680-e0222aaf-5f8d-445b-8132-105ff6cbb4b8.png)
+
+### Discussion List Page (`/repos/:repo_id/discussion`) !!!
+
+![image](https://user-images.githubusercontent.com/80395847/146190930-611b253a-7e1f-468b-950e-bd014e4ef3f1.png)
 
 ### Create Discussion Page (`/repos/:repo_id/discussion/create`)
 
@@ -581,9 +585,14 @@ Rendered by Search.
 
 ### Place Detail Page (`/repos/[:repo_id]/place`) !!!
 
-![image](https://user-images.githubusercontent.com/80395847/146189211-f6245584-c835-41af-ba99-ab5f0508c887.png)
+![image](https://user-images.githubusercontent.com/80395847/146190101-875a2450-67cf-43f4-bfc2-c91c94526a1b.png)
 
 ![image](https://user-images.githubusercontent.com/80395847/146189923-e205673e-3d11-4bc7-bfc4-62f96e376d54.png)
+
+### Label Page (`/repos/[:repo_id]` - mine tab) !!!
+
+![image](https://user-images.githubusercontent.com/80395847/146190331-a292359d-2f7c-4fe7-af6a-b301313161a8.png)
+
 
 ## Implementation Plan
 
