@@ -548,20 +548,20 @@ Rendered by Search.
 
 ![image](https://user-images.githubusercontent.com/80395847/146187873-4e12adec-1e70-46de-9580-53bb8d17024c.png)
 
-### Repository Detail Page (`/repos/:repo_id`)
+### Repository Detail Page (`/repos/:repo_id`) !!!
 
-![Imgur](https://i.imgur.com/Pfevqvs.png)
+![image](https://user-images.githubusercontent.com/80395847/146192354-a5372cb1-165c-46c2-a16b-326c07f752b3.png)
 
-### Post Detail Page
+### Post Detail Page !!!
 
-![Imgur](https://i.imgur.com/exWvFmr.png)
+![image](https://user-images.githubusercontent.com/80395847/146192551-e66287d0-7984-4c2c-87a1-02947f680806.png)
 
-### Create Post Page
+### Create Post Page !!!
 
 - `/main/:username/create` : When entered from the user main page
 - `/repos/:repo_id/posts/create` : When entered from the repository detail page
 
-![Imgur](https://i.imgur.com/6tgz6od.png)
+![image](https://user-images.githubusercontent.com/80395847/146191701-fc2c06d3-d343-4015-a868-82788fc0ebd4.png)
 
 ### Discussion Detail Page (`/repos/:repo_id/discussion/:discussion_id`) !!!
 
@@ -569,11 +569,11 @@ Rendered by Search.
 
 ### Discussion List Page (`/repos/:repo_id/discussion`) !!!
 
-![image](https://user-images.githubusercontent.com/80395847/146190930-611b253a-7e1f-468b-950e-bd014e4ef3f1.png)
+![image](https://user-images.githubusercontent.com/80395847/146191081-3e99e777-ac45-4ed5-b249-c9b086152493.png)
 
-### Create Discussion Page (`/repos/:repo_id/discussion/create`)
+### Create Discussion Page (`/repos/:repo_id/discussion/create`) !!!
 
-![Imgur](https://i.imgur.com/0aIg8Jw.png)
+![image](https://user-images.githubusercontent.com/80395847/146191390-f76c6f09-74ff-4cd0-b9f1-d18d3954c9e5.png)
 
 ### Search Page (`/explore` - search tab) !!!
 
@@ -592,6 +592,12 @@ Rendered by Search.
 ### Label Page (`/repos/[:repo_id]` - mine tab) !!!
 
 ![image](https://user-images.githubusercontent.com/80395847/146190331-a292359d-2f7c-4fe7-af6a-b301313161a8.png)
+
+### Notification (`/notification`) !!!
+![image](https://user-images.githubusercontent.com/80395847/146192174-4a652c9e-a67f-44bf-a646-1804c90713b3.png)
+
+### Feed ( ) !!!
+![image](https://user-images.githubusercontent.com/80395847/146192813-ec41a481-2e6f-42ed-bd7c-49e629d79de2.png)
 
 
 ## Implementation Plan
