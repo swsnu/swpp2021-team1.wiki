@@ -528,7 +528,7 @@ Rendered by Search.
 
 ### User Main Page (`/main/:username`) !!!
 
-![image](https://user-images.githubusercontent.com/80395847/146186828-9c8fe620-15b2-4efc-be6a-c5556c75689e.png)
+![image](https://user-images.githubusercontent.com/80395847/146193755-4b1d564c-7dea-4f56-9b50-096e72e217c3.png)
 
 ### User Setting Page (`/main/:username/settings`) !!!
 
