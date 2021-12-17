@@ -10,7 +10,8 @@
 - Rev. 1.1 2021-11-13 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 3.
 - Rev. 1.2 2021-11-18 - edit `put` method in photo API.
 - Rev. 1.3 2021-11-27 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 4.
-- Rev. 1.4 2021-12-11 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan, add page views for sprint 5. edit system architecture description.
+- Rev. 1.4 2021-12-11 - add states/actions, edit component relation, add component description, add API, edit ER-Diagram/Django Model Schema, edit implementation plan for sprint 5. edit system architecture description.
+- Rev. 1.5 2021-12-15 - add and modify page views to final version.
 
 ## System Architecture  
 
@@ -510,7 +511,7 @@ Rendered by Search.
   |            | responseNotification | Response `yes` or `no` answer to specific `notification_id` |
   | Search     | saveSearchInfo     | Save search info to `searchInfo` state.                      |
   |            | searchUser         | Search user by name and save result.                         |
-  |            | searchRepostiory   | Search repository by name and save result.                   |
+  |            | searchRepository   | Search repository by name and save result.                   |
   |            | searchRegion       | Search repository by region and save result.                 |
 
 
