@@ -408,9 +408,6 @@ Rendered by Search.
 
 ## Services
 
-### Axios Design
-![Axios Diagram](https://i.imgur.com/gxH1KRI.jpg)
-
   ### States
 
   | Model      | State              | Description                                                  |
